@@ -1,0 +1,12 @@
+plant_homophonic_italian split2 15 {'seconds': 32.8, 'bits_o1': 6.537, 'bits_o2': 6.583, 'bits_random_o1': 6.933}
+plant_homophonic_italian split2 20 {'seconds': 31.4, 'bits_o1': 6.474, 'bits_o2': 6.545, 'bits_random_o1': 6.953}
+plant_homophonic_italian split2 23 {'seconds': 31.2, 'bits_o1': 6.421, 'bits_o2': 6.495, 'bits_random_o1': 6.947}
+plant_homophonic_italian split2 26 {'seconds': 29.0, 'bits_o1': 6.452, 'bits_o2': 6.53, 'bits_random_o1': 6.975}
+plant_homophonic_italian split2 30 {'seconds': 27.7, 'bits_o1': 6.376, 'bits_o2': 6.458, 'bits_random_o1': 6.954}
+plant_homophonic_italian split2 40 {'seconds': 26.7, 'bits_o1': 6.331, 'bits_o2': 6.456, 'bits_random_o1': 6.938}
+plant_homophonic_italian split2 60 {'seconds': 23.3, 'bits_o1': 6.322, 'bits_o2': 6.484, 'bits_random_o1': 6.952}
+  bits_unit_unigram 7.693
+  bits_unit_ngram2 6.216
+  bits_unit_ngram3 6.373
+  read italian {'gain': -1.1, 'gap_to_ngram': 1.51, 'nativeness': 1.539}
+wrote plant_homophonic_italian__split2__f0 285.1 s

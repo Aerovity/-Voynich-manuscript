@@ -1,0 +1,190 @@
+{
+ "text": "plant_homophonic_latin",
+ "kind": "plants",
+ "seg": "split2",
+ "fold": 0,
+ "join": "page",
+ "V": 994,
+ "n_train_units": 21409,
+ "n_dev_units": 6695,
+ "n_dev_unk": 0,
+ "dialects": false,
+ "shuffle_units": false,
+ "restarts": 4,
+ "ils_iters": 40,
+ "pages_sha256": "7b22d3db34ae1d14d15dd44b418f54992f2371cd2bf24171054aa86835a16b26",
+ "seed": 408,
+ "git_commit": "d3652d2e49509bb6c9f285cb339b25d6002220c7",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "bits_unit_unigram": 8.139334317586448,
+ "bits_unit_ngram3": 7.039295430685236,
+ "bits_unit_ngram2": 6.781287252120584,
+ "K_curve": [
+  {
+   "K": 15,
+   "seconds": 31.5,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -193973.235530254
+   ],
+   "ils_accepted": [
+    10
+   ],
+   "bits_o1": 6.973527557723363,
+   "bits_o2": 7.049387319405952,
+   "bits_random_o1": 7.337690995267924,
+   "bits_random_o2": 7.395208466945074
+  },
+  {
+   "K": 20,
+   "seconds": 31.2,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -193257.204734897
+   ],
+   "ils_accepted": [
+    5
+   ],
+   "bits_o1": 6.9653673665833145,
+   "bits_o2": 7.056121800883743,
+   "bits_random_o1": 7.293779836362614,
+   "bits_random_o2": 7.385322845665996
+  },
+  {
+   "K": 23,
+   "seconds": 29.7,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -193030.2396824703
+   ],
+   "ils_accepted": [
+    4
+   ],
+   "bits_o1": 6.940832367463187,
+   "bits_o2": 7.0747162864481075,
+   "bits_random_o1": 7.338137378857659,
+   "bits_random_o2": 7.4728717696186
+  },
+  {
+   "K": 26,
+   "seconds": 29.4,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -192206.1426402286
+   ],
+   "ils_accepted": [
+    7
+   ],
+   "bits_o1": 6.887346528407925,
+   "bits_o2": 7.031740673601324,
+   "bits_random_o1": 7.337129504984166,
+   "bits_random_o2": 7.494047667653017
+  },
+  {
+   "K": 30,
+   "seconds": 26.8,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -191565.6448695878
+   ],
+   "ils_accepted": [
+    5
+   ],
+   "bits_o1": 6.914869190986684,
+   "bits_o2": 7.080637939252894,
+   "bits_random_o1": 7.309252653496228,
+   "bits_random_o2": 7.487693492091965
+  },
+  {
+   "K": 40,
+   "seconds": 24.5,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -190113.44668190402
+   ],
+   "ils_accepted": [
+    2
+   ],
+   "bits_o1": 6.890966018435428,
+   "bits_o2": 7.105344757055132,
+   "bits_random_o1": 7.337761433571746,
+   "bits_random_o2": 7.577971385319752
+  },
+  {
+   "K": 60,
+   "seconds": 21.4,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -187328.57938869772
+   ],
+   "ils_accepted": [
+    1
+   ],
+   "bits_o1": 6.868472379437172,
+   "bits_o2": 7.1396594755063285,
+   "bits_random_o1": 7.388591660125147,
+   "bits_random_o2": 7.698063691650494
+  }
+ ],
+ "reading": {
+  "latin": {
+   "J": 5.194428562000821,
+   "gain": -0.7454893751032712,
+   "gain_ci95": [
+    -0.8040522140080246,
+    -0.6727727128815758
+   ],
+   "gap_to_ngram": 1.1586144103810634,
+   "gap_to_ngram_ci95": [
+    1.0804191648117265,
+    1.2208754076062989
+   ],
+   "nativeness": 1.353679008791326,
+   "restart_scores": [
+    -17051.76489461356,
+    -17341.19417959565,
+    -17844.95757214054,
+    -17290.391562346238,
+    -17161.013809151656,
+    -17792.10856405308,
+    -17673.31189722265,
+    -16775.499626698584
+   ],
+   "gain_minus_shuffle": 0.74193756884201,
+   "J_uni": 4.44893918689755,
+   "J_ngram": 4.035814151619758,
+   "class_map": {
+    "0": "a",
+    "1": "a",
+    "10": "u",
+    "11": "u",
+    "12": "s",
+    "13": "c",
+    "14": "s",
+    "15": "n",
+    "16": "s",
+    "17": "d",
+    "18": "e",
+    "19": "i",
+    "2": "l",
+    "20": "i",
+    "21": "e",
+    "22": "n",
+    "23": "m",
+    "24": "i",
+    "25": "e",
+    "3": "r",
+    "4": "p",
+    "5": "u",
+    "6": "s",
+    "7": "i",
+    "8": "o",
+    "9": "t"
+   }
+  }
+ },
+ "wall_seconds": 290.29483556747437
+}

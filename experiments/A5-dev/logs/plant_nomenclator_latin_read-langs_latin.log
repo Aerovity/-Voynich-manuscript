@@ -1,0 +1,12 @@
+plant_nomenclator_latin split2 15 {'seconds': 32.2, 'bits_o1': 6.991, 'bits_o2': 7.06, 'bits_random_o1': 7.301}
+plant_nomenclator_latin split2 20 {'seconds': 31.7, 'bits_o1': 6.964, 'bits_o2': 7.091, 'bits_random_o1': 7.326}
+plant_nomenclator_latin split2 23 {'seconds': 30.4, 'bits_o1': 6.986, 'bits_o2': 7.128, 'bits_random_o1': 7.304}
+plant_nomenclator_latin split2 26 {'seconds': 27.8, 'bits_o1': 6.964, 'bits_o2': 7.096, 'bits_random_o1': 7.331}
+plant_nomenclator_latin split2 30 {'seconds': 27.0, 'bits_o1': 6.95, 'bits_o2': 7.137, 'bits_random_o1': 7.326}
+plant_nomenclator_latin split2 40 {'seconds': 24.6, 'bits_o1': 6.941, 'bits_o2': 7.184, 'bits_random_o1': 7.352}
+plant_nomenclator_latin split2 60 {'seconds': 18.7, 'bits_o1': 6.943, 'bits_o2': 7.234, 'bits_random_o1': 7.324}
+  bits_unit_unigram 8.133
+  bits_unit_ngram2 6.805
+  bits_unit_ngram3 7.064
+  read latin {'gain': -0.916, 'gap_to_ngram': 1.201, 'nativeness': 1.44}
+wrote plant_nomenclator_latin__split2__f0 284.8 s

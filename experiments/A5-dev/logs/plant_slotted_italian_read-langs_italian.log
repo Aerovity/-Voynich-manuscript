@@ -1,0 +1,12 @@
+plant_slotted_italian split2 15 {'seconds': 33.8, 'bits_o1': 5.749, 'bits_o2': 5.704, 'bits_random_o1': 6.727}
+plant_slotted_italian split2 20 {'seconds': 33.6, 'bits_o1': 5.706, 'bits_o2': 5.67, 'bits_random_o1': 6.759}
+plant_slotted_italian split2 23 {'seconds': 33.0, 'bits_o1': 5.708, 'bits_o2': 5.701, 'bits_random_o1': 6.698}
+plant_slotted_italian split2 26 {'seconds': 32.9, 'bits_o1': 5.702, 'bits_o2': 5.69, 'bits_random_o1': 6.705}
+plant_slotted_italian split2 30 {'seconds': 31.9, 'bits_o1': 5.725, 'bits_o2': 5.734, 'bits_random_o1': 6.648}
+plant_slotted_italian split2 40 {'seconds': 31.4, 'bits_o1': 5.726, 'bits_o2': 5.792, 'bits_random_o1': 6.641}
+plant_slotted_italian split2 60 {'seconds': 30.1, 'bits_o1': 5.749, 'bits_o2': 5.81, 'bits_random_o1': 6.476}
+  bits_unit_unigram 7.5
+  bits_unit_ngram2 5.866
+  bits_unit_ngram3 5.825
+  read italian {'gain': -0.435, 'gap_to_ngram': 1.895, 'nativeness': 1.326}
+wrote plant_slotted_italian__split2__f0 258.9 s

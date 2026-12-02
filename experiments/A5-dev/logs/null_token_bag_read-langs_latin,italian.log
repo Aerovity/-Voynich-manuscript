@@ -1,0 +1,13 @@
+null_token_bag split2 15 {'seconds': 29.8, 'bits_o1': 6.301, 'bits_o2': 6.371, 'bits_random_o1': 6.5}
+null_token_bag split2 20 {'seconds': 29.1, 'bits_o1': 6.298, 'bits_o2': 6.413, 'bits_random_o1': 6.468}
+null_token_bag split2 23 {'seconds': 29.0, 'bits_o1': 6.31, 'bits_o2': 6.481, 'bits_random_o1': 6.479}
+null_token_bag split2 26 {'seconds': 27.3, 'bits_o1': 6.305, 'bits_o2': 6.487, 'bits_random_o1': 6.516}
+null_token_bag split2 30 {'seconds': 25.1, 'bits_o1': 6.298, 'bits_o2': 6.516, 'bits_random_o1': 6.561}
+null_token_bag split2 40 {'seconds': 20.5, 'bits_o1': 6.338, 'bits_o2': 6.639, 'bits_random_o1': 6.545}
+null_token_bag split2 60 {'seconds': 17.8, 'bits_o1': 6.318, 'bits_o2': 6.709, 'bits_random_o1': 6.566}
+  bits_unit_unigram 7.325
+  bits_unit_ngram2 6.475
+  bits_unit_ngram3 6.971
+  read latin {'gain': -1.275, 'gap_to_ngram': 1.155, 'nativeness': 1.506}
+  read italian {'gain': -1.545, 'gap_to_ngram': 1.425, 'nativeness': 1.716}
+wrote null_token_bag__split2__f0 319.4 s

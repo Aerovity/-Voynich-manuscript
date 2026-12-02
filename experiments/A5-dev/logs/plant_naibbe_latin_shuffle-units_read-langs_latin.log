@@ -1,0 +1,12 @@
+plant_naibbe_latin split2 15 {'seconds': 20.2, 'bits_o1': 7.922, 'bits_o2': 8.03, 'bits_random_o1': 7.865, 'purity': 0.217, 'inverse_purity': 0.22, 'ari': 0.053}
+plant_naibbe_latin split2 20 {'seconds': 28.3, 'bits_o1': 7.947, 'bits_o2': 8.128, 'bits_random_o1': 7.872, 'purity': 0.308, 'inverse_purity': 0.218, 'ari': 0.085}
+plant_naibbe_latin split2 23 {'seconds': 36.9, 'bits_o1': 7.962, 'bits_o2': 8.187, 'bits_random_o1': 7.879, 'purity': 0.287, 'inverse_purity': 0.233, 'ari': 0.091}
+plant_naibbe_latin split2 26 {'seconds': 36.5, 'bits_o1': 7.972, 'bits_o2': 8.243, 'bits_random_o1': 7.878, 'purity': 0.308, 'inverse_purity': 0.223, 'ari': 0.082}
+plant_naibbe_latin split2 30 {'seconds': 35.9, 'bits_o1': 7.987, 'bits_o2': 8.327, 'bits_random_o1': 7.89, 'purity': 0.314, 'inverse_purity': 0.184, 'ari': 0.086}
+plant_naibbe_latin split2 40 {'seconds': 35.0, 'bits_o1': 8.019, 'bits_o2': 8.455, 'bits_random_o1': 7.909, 'purity': 0.37, 'inverse_purity': 0.174, 'ari': 0.096}
+plant_naibbe_latin split2 60 {'seconds': 33.2, 'bits_o1': 8.059, 'bits_o2': 8.642, 'bits_random_o1': 7.953, 'purity': 0.454, 'inverse_purity': 0.173, 'ari': 0.108}
+  bits_unit_unigram 7.857
+  bits_unit_ngram2 8.296
+  bits_unit_ngram3 8.693
+  read latin {'gain': -1.528, 'gap_to_ngram': 1.148, 'nativeness': 1.588, 'letter_acc_dev': 0.06}
+wrote plant_naibbe_latin__split2__f0__shuf 267.7 s

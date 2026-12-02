@@ -1,0 +1,54 @@
+# Pre-registration A5: language-free test for a homophonic cipher over a small alphabet (class induction)
+# Written by the PI on 2026-12-02. Known before writing: A4b (two-part token cipher killed for 13 language
+# models), A3 screening, and the A5 development run on PLANTS AND NULLS ONLY
+# (experiments/A5-dev/results.md). The class model has never been run on a manuscript page. Note: the null
+# texts used in development are built from the manuscript's fit pages (shuffles and Markov copies), so
+# their values (D_cls -0.38 to -0.10) were seen; the manuscript's own value was not.
+id: A5
+kind: statistic, then decoder
+hypothesis: >
+  The text is a homophonic cipher over a small alphabet in ANY language: there is a partition of the
+  two-part units (roles W, P, S) into at most 30 classes (the letters) under which a class model predicts
+  held-out text much better than a unit n-gram model can. No language model is used in step 1.
+data:
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only; all loci of a page joined into one line
+  split: fit only; inner split by bifolio (seed 408, k=5), folds 0 and 1; segmentation (split2, mode eva, lam 1.0) fitted on the training pages; units under 5 training occurrences pooled per role
+seed: 408
+step1:
+  model: voynich.solvers.classes.induce_classes (order-1 induction, exchange algorithm with iterated local search, 4 restarts, defaults as in experiments/A5-dev/run_classes.py), scored on held-out pages with the order-2 class model (heldout_bits_per_unit)
+  K: [15, 20, 23, 26, 30]
+  statistic: D_cls = (minimum over K of class-model held-out bits per unit) - min(unit bigram, unit trigram held-out bits per unit); Witten-Bell unit n-grams from the harness
+  cells:   # 4
+    untied_keep: all fit pages, one dialect
+    untied_drop: the same with the first and last token of every locus removed
+    tied_keep: class transitions shared, emissions per Currier dialect (A, B; pages without a label form a third group)
+    tied_drop: the same with line-edge tokens removed
+  rule: >
+    A cell passes when, on fold 0 AND fold 1, D_cls(manuscript) < -0.70 AND D_cls(manuscript) is at least
+    0.30 below the lowest D_cls among the 10 null texts run through the same cell and fold (the nulls
+    have the manuscript's size and token inventory, so this guards against a size effect).
+  reported_not_decisive: the K curve; D_cls of the manuscript minus D_cls of its own within-line token shuffles (how much of the class structure lives across token boundaries)
+controls:   # same code and settings, paragraph loci only
+  must_pass: the 4 Naibbe plants (Latin, Italian; 2 cipher seeds) and the German and English Naibbe plants, untied, folds 0 and 1 = 12 runs (D_cls < -0.70); the two-dialect plant, tied, folds 0 and 1
+  must_not_pass: the 8 library plants (homophonic, nomenclator, verbose, slotted; Latin and Italian), fold 0; a Naibbe plant with units shuffled within pages, fold 0; the 10 nulls (they enter the rule)
+  reported: the Latin and Italian Naibbe plants with tokens shuffled within lines, fold 0 (how much of D_cls survives when only the inside of tokens is kept)
+power: at least 11 of the 12 must-pass runs pass and none of the 9 must-not-pass plant runs passes; otherwise no_power and the manuscript is not run
+step2_only_if_step1_passes: >
+  For each passing cell: the class sequence at the best K is mapped to letters with the homophonic solver
+  (many-to-one allowed) against each of the 13 nospace order-3 models of A4, folds 0 and 1. A language
+  passes when the upper end of the 95 percent interval of D = J - J_ngram (computed on class symbols) is
+  below +0.40 AND nativeness is at most 1.18 on both folds (development: right language -0.08 to +0.11
+  and 0.98 to 1.16; wrong language +0.77 to +1.60 and 1.21 to 1.49). Passing language cells go to the
+  validation split (classes and key refitted on all fit, at most 3 cells, at most 3 calls each), then to
+  red-team and replicator. If step 1 passes and no language passes, the result is "small-alphabet
+  structure, language unknown" and goes to red-team as such.
+verdicts:
+  killed: power holds and no cell passes step 1 (limited to homophonic ciphers of the Naibbe type, i.e. many strings per letter with one or two letters per token; says nothing about plain homophonic or nomenclator ciphers, which score above zero on this statistic)
+  no_power: the controls fail
+  candidate_structure: a cell passes step 1
+flexibility: 4 cells x 5 values of K; the class map costs U x log2(K) bits (U = number of units) and is charged against the held-out gain in bits when a cell passes
+never: no decoded manuscript text is printed, glossed or judged by eye at any stage (CLAUDE.md rule 1)
+compute: about 60 text-runs x 5 values of K, a few minutes each; Modal through voynich.modal_jobs.runner if local runs would exceed 5 minutes; PI approval up to 3 USD
+validation_calls: 0 in step 1; step 2 as stated
+locked_uses: 0

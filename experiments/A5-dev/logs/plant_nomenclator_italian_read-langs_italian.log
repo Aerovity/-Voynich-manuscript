@@ -1,0 +1,12 @@
+plant_nomenclator_italian split2 15 {'seconds': 32.6, 'bits_o1': 6.555, 'bits_o2': 6.578, 'bits_random_o1': 7.0}
+plant_nomenclator_italian split2 20 {'seconds': 32.7, 'bits_o1': 6.483, 'bits_o2': 6.531, 'bits_random_o1': 7.007}
+plant_nomenclator_italian split2 23 {'seconds': 32.4, 'bits_o1': 6.455, 'bits_o2': 6.541, 'bits_random_o1': 6.994}
+plant_nomenclator_italian split2 26 {'seconds': 30.7, 'bits_o1': 6.454, 'bits_o2': 6.551, 'bits_random_o1': 7.023}
+plant_nomenclator_italian split2 30 {'seconds': 30.1, 'bits_o1': 6.425, 'bits_o2': 6.527, 'bits_random_o1': 6.994}
+plant_nomenclator_italian split2 40 {'seconds': 28.9, 'bits_o1': 6.357, 'bits_o2': 6.48, 'bits_random_o1': 7.002}
+plant_nomenclator_italian split2 60 {'seconds': 29.3, 'bits_o1': 6.298, 'bits_o2': 6.458, 'bits_random_o1': 6.979}
+  bits_unit_unigram 7.743
+  bits_unit_ngram2 6.281
+  bits_unit_ngram3 6.454
+  read italian {'gain': -0.785, 'gap_to_ngram': 1.278, 'nativeness': 1.453}
+wrote plant_nomenclator_italian__split2__f0 260.4 s

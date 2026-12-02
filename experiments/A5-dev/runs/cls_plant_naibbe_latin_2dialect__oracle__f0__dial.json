@@ -1,0 +1,264 @@
+{
+ "text": "plant_naibbe_latin_2dialect",
+ "kind": "plants",
+ "seg": "oracle",
+ "fold": 0,
+ "join": "page",
+ "V": 353,
+ "n_train_units": 22621,
+ "n_dev_units": 6893,
+ "n_dev_unk": 0,
+ "dialects": true,
+ "shuffle_units": false,
+ "restarts": 4,
+ "ils_iters": 40,
+ "pages_sha256": "79e843225728bff408d59242141bf4bf472548dce70c2e0b6685368444184072",
+ "seed": 408,
+ "git_commit": "fcb27e804eeaa4a96497976c000fcba348225275",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "bits_unit_unigram": 7.942059683935295,
+ "bits_unit_ngram3": 7.898738470175254,
+ "bits_unit_ngram2": 7.415497423143451,
+ "truth_classes": {
+  "K": 22,
+  "bits_o1": 6.569059032956331,
+  "bits_o2": 6.199375972855849,
+  "train_ll": -205231.22241216598
+ },
+ "K_curve": [
+  {
+   "K": 15,
+   "seconds": 16.8,
+   "n_restarts_done": 4,
+   "restart_logliks": [
+    -192376.39286382656,
+    -192320.4825435709,
+    -194490.92103962862,
+    -192391.7737981335
+   ],
+   "ils_accepted": [
+    10,
+    4,
+    11,
+    7
+   ],
+   "bits_o1": 6.49769692944721,
+   "bits_o2": 6.209552582993076,
+   "bits_o1_same_classes_pooled_emission": 6.592711668850129,
+   "bits_random_o1": 6.996452217121504,
+   "bits_random_o2": 7.066736315186506,
+   "purity": 0.933203660315636,
+   "inverse_purity": 0.9916891384112109,
+   "ari": 0.9389662997848015,
+   "n_classes_used": 15,
+   "n_letters": 21,
+   "restart_purity": [
+    0.9414261084832678,
+    0.933203660315636,
+    0.4934353034790681,
+    0.9244949383316388
+   ],
+   "restart_inverse_purity": [
+    0.9905397639361655,
+    0.9916891384112109,
+    0.43596657972680253,
+    0.9905839706467442
+   ]
+  },
+  {
+   "K": 20,
+   "seconds": 38.5,
+   "n_restarts_done": 4,
+   "restart_logliks": [
+    -191858.42540760039,
+    -191836.75269102762,
+    -191814.92838505193,
+    -191836.24342043162
+   ],
+   "ils_accepted": [
+    15,
+    14,
+    12,
+    9
+   ],
+   "bits_o1": 6.483587259672117,
+   "bits_o2": 6.146751290034514,
+   "bits_o1_same_classes_pooled_emission": 6.578614870002144,
+   "bits_random_o1": 7.024783535227514,
+   "bits_random_o2": 7.1594625331582655,
+   "purity": 0.9880641881437602,
+   "inverse_purity": 0.9928385128862561,
+   "ari": 0.9949615090600216,
+   "n_classes_used": 20,
+   "n_letters": 21,
+   "restart_purity": [
+    0.9885504619601255,
+    0.9885504619601255,
+    0.9880641881437602,
+    0.9885504619601255
+   ],
+   "restart_inverse_purity": [
+    0.9695415764112992,
+    0.9701162636488219,
+    0.9928385128862561,
+    0.9375801246629238
+   ]
+  },
+  {
+   "K": 23,
+   "seconds": 40.0,
+   "n_restarts_done": 3,
+   "restart_logliks": [
+    -191724.499510113,
+    -191717.5564863222,
+    -191866.63245121806
+   ],
+   "ils_accepted": [
+    9,
+    13,
+    7
+   ],
+   "bits_o1": 6.487773112284173,
+   "bits_o2": 6.183599017037421,
+   "bits_o1_same_classes_pooled_emission": 6.58251808273023,
+   "bits_random_o1": 7.026577285830712,
+   "bits_random_o2": 7.210093145397355,
+   "purity": 0.9916007249900535,
+   "inverse_purity": 0.9225056363555988,
+   "ari": 0.9302944061637157,
+   "n_classes_used": 23,
+   "n_letters": 21,
+   "restart_purity": [
+    0.9880641881437602,
+    0.9916007249900535,
+    0.9746253481278458
+   ],
+   "restart_inverse_purity": [
+    0.8537199946951948,
+    0.9225056363555988,
+    0.803545378188409
+   ]
+  },
+  {
+   "K": 26,
+   "seconds": 39.2,
+   "n_restarts_done": 2,
+   "restart_logliks": [
+    -191605.4792297395,
+    -191616.72911495206
+   ],
+   "ils_accepted": [
+    16,
+    9
+   ],
+   "bits_o1": 6.497189948172103,
+   "bits_o2": 6.241956346124498,
+   "bits_o1_same_classes_pooled_emission": 6.590881385533137,
+   "bits_random_o1": 7.053618874108594,
+   "bits_random_o2": 7.265607890816568,
+   "purity": 0.9925290659122055,
+   "inverse_purity": 0.7908580522523319,
+   "ari": 0.8419183344913101,
+   "n_classes_used": 26,
+   "n_letters": 21,
+   "restart_purity": [
+    0.9925290659122055,
+    0.9912028645948455
+   ],
+   "restart_inverse_purity": [
+    0.7908580522523319,
+    0.8659652535254851
+   ]
+  },
+  {
+   "K": 30,
+   "seconds": 37.3,
+   "n_restarts_done": 2,
+   "restart_logliks": [
+    -191511.8487841299,
+    -191618.9534140933
+   ],
+   "ils_accepted": [
+    17,
+    3
+   ],
+   "bits_o1": 6.508804552700518,
+   "bits_o2": 6.304043016664946,
+   "bits_o1_same_classes_pooled_emission": 6.6021284072337965,
+   "bits_random_o1": 7.064971806161661,
+   "bits_random_o2": 7.322171160165829,
+   "purity": 0.9867379868264002,
+   "inverse_purity": 0.7631846514300871,
+   "ari": 0.8036834913585764,
+   "n_classes_used": 30,
+   "n_letters": 21,
+   "restart_purity": [
+    0.9867379868264002,
+    0.979753326554971
+   ],
+   "restart_inverse_purity": [
+    0.7631846514300871,
+    0.7285707970469917
+   ]
+  },
+  {
+   "K": 40,
+   "seconds": 35.3,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -191083.4911565935
+   ],
+   "ils_accepted": [
+    20
+   ],
+   "bits_o1": 6.549011359941075,
+   "bits_o2": 6.477631122004295,
+   "bits_o1_same_classes_pooled_emission": 6.639132554205479,
+   "bits_random_o1": 7.082539075572837,
+   "bits_random_o2": 7.450977342235806,
+   "purity": 0.9822289023473764,
+   "inverse_purity": 0.6525352548516865,
+   "ari": 0.7180498103856782,
+   "n_classes_used": 40,
+   "n_letters": 21,
+   "restart_purity": [
+    0.9822289023473764
+   ],
+   "restart_inverse_purity": [
+    0.6525352548516865
+   ]
+  },
+  {
+   "K": 60,
+   "seconds": 31.0,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -190803.35109896862
+   ],
+   "ils_accepted": [
+    6
+   ],
+   "bits_o1": 6.689898914246654,
+   "bits_o2": 6.920050196830242,
+   "bits_o1_same_classes_pooled_emission": 6.776399262757024,
+   "bits_random_o1": 7.164765831123819,
+   "bits_random_o2": 7.686359622835979,
+   "purity": 0.8298041642721365,
+   "inverse_purity": 0.4043145749524778,
+   "ari": 0.40626178235374,
+   "n_classes_used": 60,
+   "n_letters": 21,
+   "restart_purity": [
+    0.8298041642721365
+   ],
+   "restart_inverse_purity": [
+    0.4043145749524778
+   ]
+  }
+ ],
+ "reading": {},
+ "wall_seconds": 271.8937187194824
+}

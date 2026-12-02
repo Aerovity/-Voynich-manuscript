@@ -1,0 +1,196 @@
+{
+ "text": "plant_verbose_italian",
+ "kind": "plants",
+ "seg": "split2",
+ "fold": 0,
+ "join": "page",
+ "V": 531,
+ "n_train_units": 22914,
+ "n_dev_units": 7071,
+ "n_dev_unk": 0,
+ "dialects": false,
+ "shuffle_units": false,
+ "restarts": 4,
+ "ils_iters": 40,
+ "pages_sha256": "3f44793f8aa9740b66bca01fea67cb2e9cfc5857d974d19d0a8d74aeacdb1f04",
+ "seed": 408,
+ "git_commit": "b1e9bca59214e010591bfd5435a95733cbc874fc",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "bits_unit_unigram": 7.813290560649082,
+ "bits_unit_ngram3": 7.456870371879059,
+ "bits_unit_ngram2": 6.966897078738592,
+ "K_curve": [
+  {
+   "K": 15,
+   "seconds": 30.7,
+   "n_restarts_done": 3,
+   "restart_logliks": [
+    -208758.44525591793,
+    -208756.43513251666,
+    -209510.35705239276
+   ],
+   "ils_accepted": [
+    8,
+    10,
+    2
+   ],
+   "bits_o1": 6.51314354439623,
+   "bits_o2": 6.5214198582365555,
+   "bits_random_o1": 6.922444513477056,
+   "bits_random_o2": 6.9853572028949324
+  },
+  {
+   "K": 20,
+   "seconds": 30.2,
+   "n_restarts_done": 2,
+   "restart_logliks": [
+    -208300.99034042825,
+    -207955.1881655189
+   ],
+   "ils_accepted": [
+    9,
+    6
+   ],
+   "bits_o1": 6.473642008334102,
+   "bits_o2": 6.4814930945986715,
+   "bits_random_o1": 6.97567739886185,
+   "bits_random_o2": 7.099656962011661
+  },
+  {
+   "K": 23,
+   "seconds": 29.5,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -207595.49596234324
+   ],
+   "ils_accepted": [
+    10
+   ],
+   "bits_o1": 6.4573697427606,
+   "bits_o2": 6.476559175528825,
+   "bits_random_o1": 6.960019021873367,
+   "bits_random_o2": 7.109730408669482
+  },
+  {
+   "K": 26,
+   "seconds": 27.1,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -207441.42305563705
+   ],
+   "ils_accepted": [
+    8
+   ],
+   "bits_o1": 6.474460557469209,
+   "bits_o2": 6.548155798966726,
+   "bits_random_o1": 6.984538115794401,
+   "bits_random_o2": 7.177821969467735
+  },
+  {
+   "K": 30,
+   "seconds": 25.5,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -207011.33149314416
+   ],
+   "ils_accepted": [
+    7
+   ],
+   "bits_o1": 6.453763344811148,
+   "bits_o2": 6.500765414028215,
+   "bits_random_o1": 7.007857627998182,
+   "bits_random_o2": 7.22676272197416
+  },
+  {
+   "K": 40,
+   "seconds": 24.7,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -206052.0207300561
+   ],
+   "ils_accepted": [
+    6
+   ],
+   "bits_o1": 6.448879955428502,
+   "bits_o2": 6.581746235408407,
+   "bits_random_o1": 7.022762252777195,
+   "bits_random_o2": 7.327008551040319
+  },
+  {
+   "K": 60,
+   "seconds": 16.1,
+   "n_restarts_done": 1,
+   "restart_logliks": [
+    -203451.9087376237
+   ],
+   "ils_accepted": [
+    1
+   ],
+   "bits_o1": 6.368968059090008,
+   "bits_o2": 6.541113071261234,
+   "bits_random_o1": 7.081869855767948,
+   "bits_random_o2": 7.488377765640657
+  }
+ ],
+ "reading": {
+  "italian": {
+   "J": 5.18676645113892,
+   "gain": -0.7195327478266833,
+   "gain_ci95": [
+    -0.7769151005160911,
+    -0.6633489899952167
+   ],
+   "gap_to_ngram": 1.1401468132906052,
+   "gap_to_ngram_ci95": [
+    1.099657224286773,
+    1.1830570215288863
+   ],
+   "nativeness": 1.4168086144288032,
+   "restart_scores": [
+    -17171.977817066538,
+    -17405.795957220136,
+    -18647.534698194417,
+    -18458.3095552639,
+    -16891.149234670243,
+    -18481.03600516962,
+    -18596.996667669984,
+    -17542.91376869011
+   ],
+   "gain_minus_shuffle": 1.1605819009997527,
+   "J_uni": 4.467233703312237,
+   "J_ngram": 4.046619637848315,
+   "class_map": {
+    "0": "a",
+    "1": "s",
+    "10": "i",
+    "11": "e",
+    "12": "e",
+    "13": "t",
+    "14": "a",
+    "15": "i",
+    "16": "e",
+    "17": "a",
+    "18": "i",
+    "19": "i",
+    "2": "g",
+    "20": "u",
+    "21": "m",
+    "22": "e",
+    "23": "n",
+    "24": "t",
+    "25": "r",
+    "3": "o",
+    "4": "a",
+    "5": "l",
+    "6": "c",
+    "7": "a",
+    "8": "d",
+    "9": "u"
+   }
+  }
+ },
+ "wall_seconds": 297.4804058074951
+}

@@ -1,0 +1,14 @@
+plant_naibbe_latin_s409 oracle 15 {'seconds': 19.7, 'bits_o1': 6.555, 'bits_o2': 6.141, 'bits_random_o1': 7.118, 'purity': 0.957, 'inverse_purity': 0.992, 'ari': 0.974}
+plant_naibbe_latin_s409 oracle 20 {'seconds': 27.2, 'bits_o1': 6.512, 'bits_o2': 6.019, 'bits_random_o1': 7.091, 'purity': 0.998, 'inverse_purity': 0.998, 'ari': 0.999}
+plant_naibbe_latin_s409 oracle 23 {'seconds': 28.2, 'bits_o1': 6.517, 'bits_o2': 6.066, 'bits_random_o1': 7.098, 'purity': 0.998, 'inverse_purity': 0.894, 'ari': 0.925}
+plant_naibbe_latin_s409 oracle 26 {'seconds': 27.6, 'bits_o1': 6.525, 'bits_o2': 6.112, 'bits_random_o1': 7.132, 'purity': 0.997, 'inverse_purity': 0.837, 'ari': 0.866}
+plant_naibbe_latin_s409 oracle 30 {'seconds': 27.1, 'bits_o1': 6.549, 'bits_o2': 6.218, 'bits_random_o1': 7.136, 'purity': 0.996, 'inverse_purity': 0.781, 'ari': 0.826}
+plant_naibbe_latin_s409 oracle 40 {'seconds': 26.0, 'bits_o1': 6.573, 'bits_o2': 6.4, 'bits_random_o1': 7.176, 'purity': 0.988, 'inverse_purity': 0.636, 'ari': 0.643}
+plant_naibbe_latin_s409 oracle 60 {'seconds': 24.8, 'bits_o1': 6.626, 'bits_o2': 6.633, 'bits_random_o1': 7.213, 'purity': 0.969, 'inverse_purity': 0.399, 'ari': 0.432}
+  bits_unit_unigram 7.952
+  bits_unit_ngram2 7.37
+  bits_unit_ngram3 7.852
+  read latin {'gain': 0.919, 'gap_to_ngram': -0.002, 'nativeness': 0.976, 'letter_acc_dev': 0.997}
+  read italian {'gain': -0.324, 'gap_to_ngram': 1.242, 'nativeness': 1.351, 'letter_acc_dev': 0.491}
+  read german {'gain': -0.136, 'gap_to_ngram': 1.054, 'nativeness': 1.211, 'letter_acc_dev': 0.384}
+wrote plant_naibbe_latin_s409__oracle__f0 234.4 s

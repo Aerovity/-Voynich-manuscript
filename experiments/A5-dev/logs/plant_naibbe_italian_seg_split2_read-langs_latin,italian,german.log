@@ -1,0 +1,14 @@
+plant_naibbe_italian split2 15 {'seconds': 18.5, 'bits_o1': 6.484, 'bits_o2': 6.237, 'bits_random_o1': 6.962, 'purity': 0.943, 'inverse_purity': 0.986, 'ari': 0.966}
+plant_naibbe_italian split2 20 {'seconds': 25.5, 'bits_o1': 6.459, 'bits_o2': 6.186, 'bits_random_o1': 6.997, 'purity': 0.978, 'inverse_purity': 0.929, 'ari': 0.918}
+plant_naibbe_italian split2 23 {'seconds': 28.0, 'bits_o1': 6.457, 'bits_o2': 6.195, 'bits_random_o1': 7.002, 'purity': 0.983, 'inverse_purity': 0.876, 'ari': 0.87}
+plant_naibbe_italian split2 26 {'seconds': 27.6, 'bits_o1': 6.456, 'bits_o2': 6.218, 'bits_random_o1': 7.045, 'purity': 0.985, 'inverse_purity': 0.838, 'ari': 0.825}
+plant_naibbe_italian split2 30 {'seconds': 27.1, 'bits_o1': 6.476, 'bits_o2': 6.314, 'bits_random_o1': 7.04, 'purity': 0.984, 'inverse_purity': 0.713, 'ari': 0.693}
+plant_naibbe_italian split2 40 {'seconds': 25.1, 'bits_o1': 6.495, 'bits_o2': 6.47, 'bits_random_o1': 7.094, 'purity': 0.967, 'inverse_purity': 0.612, 'ari': 0.583}
+plant_naibbe_italian split2 60 {'seconds': 22.9, 'bits_o1': 6.559, 'bits_o2': 6.801, 'bits_random_o1': 7.124, 'purity': 0.898, 'inverse_purity': 0.428, 'ari': 0.378}
+  bits_unit_unigram 7.854
+  bits_unit_ngram2 7.219
+  bits_unit_ngram3 7.71
+  read latin {'gain': -0.12, 'gap_to_ngram': 0.826, 'nativeness': 1.289, 'letter_acc_dev': 0.96}
+  read italian {'gain': 0.65, 'gap_to_ngram': 0.055, 'nativeness': 1.095, 'letter_acc_dev': 0.966}
+  read german {'gain': -0.245, 'gap_to_ngram': 0.95, 'nativeness': 1.261, 'letter_acc_dev': 0.381}
+wrote plant_naibbe_italian__split2__f0 233.9 s

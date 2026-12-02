@@ -1,0 +1,12 @@
+plant_homophonic_latin split2 15 {'seconds': 31.5, 'bits_o1': 6.974, 'bits_o2': 7.049, 'bits_random_o1': 7.338}
+plant_homophonic_latin split2 20 {'seconds': 31.2, 'bits_o1': 6.965, 'bits_o2': 7.056, 'bits_random_o1': 7.294}
+plant_homophonic_latin split2 23 {'seconds': 29.7, 'bits_o1': 6.941, 'bits_o2': 7.075, 'bits_random_o1': 7.338}
+plant_homophonic_latin split2 26 {'seconds': 29.4, 'bits_o1': 6.887, 'bits_o2': 7.032, 'bits_random_o1': 7.337}
+plant_homophonic_latin split2 30 {'seconds': 26.8, 'bits_o1': 6.915, 'bits_o2': 7.081, 'bits_random_o1': 7.309}
+plant_homophonic_latin split2 40 {'seconds': 24.5, 'bits_o1': 6.891, 'bits_o2': 7.105, 'bits_random_o1': 7.338}
+plant_homophonic_latin split2 60 {'seconds': 21.4, 'bits_o1': 6.868, 'bits_o2': 7.14, 'bits_random_o1': 7.389}
+  bits_unit_unigram 8.139
+  bits_unit_ngram2 6.781
+  bits_unit_ngram3 7.039
+  read latin {'gain': -0.745, 'gap_to_ngram': 1.159, 'nativeness': 1.354}
+wrote plant_homophonic_latin__split2__f0 290.3 s

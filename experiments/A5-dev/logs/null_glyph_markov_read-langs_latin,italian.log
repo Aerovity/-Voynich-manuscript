@@ -1,0 +1,13 @@
+null_glyph_markov split2 15 {'seconds': 29.4, 'bits_o1': 6.135, 'bits_o2': 6.205, 'bits_random_o1': 6.359}
+null_glyph_markov split2 20 {'seconds': 28.5, 'bits_o1': 6.167, 'bits_o2': 6.297, 'bits_random_o1': 6.349}
+null_glyph_markov split2 23 {'seconds': 28.5, 'bits_o1': 6.161, 'bits_o2': 6.322, 'bits_random_o1': 6.369}
+null_glyph_markov split2 26 {'seconds': 26.4, 'bits_o1': 6.182, 'bits_o2': 6.352, 'bits_random_o1': 6.372}
+null_glyph_markov split2 30 {'seconds': 25.5, 'bits_o1': 6.151, 'bits_o2': 6.34, 'bits_random_o1': 6.393}
+null_glyph_markov split2 40 {'seconds': 22.0, 'bits_o1': 6.19, 'bits_o2': 6.456, 'bits_random_o1': 6.448}
+null_glyph_markov split2 60 {'seconds': 20.2, 'bits_o1': 6.229, 'bits_o2': 6.557, 'bits_random_o1': 6.462}
+  bits_unit_unigram 7.165
+  bits_unit_ngram2 6.531
+  bits_unit_ngram3 6.976
+  read latin {'gain': -1.402, 'gap_to_ngram': 1.258, 'nativeness': 1.526}
+  read italian {'gain': -1.726, 'gap_to_ngram': 1.581, 'nativeness': 1.756}
+wrote null_glyph_markov__split2__f0 281.7 s

@@ -1,0 +1,11 @@
+plant_naibbe_latin_2dialect split2 15 {'seconds': 30.7, 'bits_o1': 6.511, 'bits_o2': 6.243, 'bits_random_o1': 6.956, 'purity': 0.956, 'inverse_purity': 0.988, 'ari': 0.971}
+plant_naibbe_latin_2dialect split2 20 {'seconds': 35.4, 'bits_o1': 6.496, 'bits_o2': 6.202, 'bits_random_o1': 6.996, 'purity': 0.987, 'inverse_purity': 0.927, 'ari': 0.933}
+plant_naibbe_latin_2dialect split2 23 {'seconds': 34.8, 'bits_o1': 6.496, 'bits_o2': 6.204, 'bits_random_o1': 7.018, 'purity': 0.989, 'inverse_purity': 0.916, 'ari': 0.945}
+plant_naibbe_latin_2dialect split2 26 {'seconds': 33.3, 'bits_o1': 6.509, 'bits_o2': 6.267, 'bits_random_o1': 7.015, 'purity': 0.988, 'inverse_purity': 0.873, 'ari': 0.904}
+plant_naibbe_latin_2dialect split2 30 {'seconds': 31.0, 'bits_o1': 6.511, 'bits_o2': 6.332, 'bits_random_o1': 7.034, 'purity': 0.989, 'inverse_purity': 0.75, 'ari': 0.809}
+plant_naibbe_latin_2dialect split2 40 {'seconds': 28.5, 'bits_o1': 6.567, 'bits_o2': 6.538, 'bits_random_o1': 7.07, 'purity': 0.929, 'inverse_purity': 0.633, 'ari': 0.672}
+plant_naibbe_latin_2dialect split2 60 {'seconds': 23.4, 'bits_o1': 6.702, 'bits_o2': 7.018, 'bits_random_o1': 7.144, 'purity': 0.756, 'inverse_purity': 0.307, 'ari': 0.3}
+  bits_unit_unigram 7.911
+  bits_unit_ngram2 7.366
+  bits_unit_ngram3 7.846
+wrote plant_naibbe_latin_2dialect__split2__f0__dial 270.6 s

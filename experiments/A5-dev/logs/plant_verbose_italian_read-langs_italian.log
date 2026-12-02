@@ -1,0 +1,12 @@
+plant_verbose_italian split2 15 {'seconds': 30.7, 'bits_o1': 6.513, 'bits_o2': 6.521, 'bits_random_o1': 6.922}
+plant_verbose_italian split2 20 {'seconds': 30.2, 'bits_o1': 6.474, 'bits_o2': 6.481, 'bits_random_o1': 6.976}
+plant_verbose_italian split2 23 {'seconds': 29.5, 'bits_o1': 6.457, 'bits_o2': 6.477, 'bits_random_o1': 6.96}
+plant_verbose_italian split2 26 {'seconds': 27.1, 'bits_o1': 6.474, 'bits_o2': 6.548, 'bits_random_o1': 6.985}
+plant_verbose_italian split2 30 {'seconds': 25.5, 'bits_o1': 6.454, 'bits_o2': 6.501, 'bits_random_o1': 7.008}
+plant_verbose_italian split2 40 {'seconds': 24.7, 'bits_o1': 6.449, 'bits_o2': 6.582, 'bits_random_o1': 7.023}
+plant_verbose_italian split2 60 {'seconds': 16.1, 'bits_o1': 6.369, 'bits_o2': 6.541, 'bits_random_o1': 7.082}
+  bits_unit_unigram 7.813
+  bits_unit_ngram2 6.967
+  bits_unit_ngram3 7.457
+  read italian {'gain': -0.72, 'gap_to_ngram': 1.14, 'nativeness': 1.417}
+wrote plant_verbose_italian__split2__f0 297.5 s

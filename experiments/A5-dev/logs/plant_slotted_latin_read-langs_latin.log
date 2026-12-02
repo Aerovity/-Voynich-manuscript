@@ -1,0 +1,12 @@
+plant_slotted_latin split2 15 {'seconds': 32.1, 'bits_o1': 4.307, 'bits_o2': 4.028, 'bits_random_o1': 5.152}
+plant_slotted_latin split2 20 {'seconds': 17.6, 'bits_o1': 4.278, 'bits_o2': 3.984, 'bits_random_o1': 5.162}
+plant_slotted_latin split2 23 {'seconds': 23.2, 'bits_o1': 4.262, 'bits_o2': 3.964, 'bits_random_o1': 5.103}
+plant_slotted_latin split2 26 {'seconds': 27.0, 'bits_o1': 4.254, 'bits_o2': 3.952, 'bits_random_o1': 5.064}
+plant_slotted_latin split2 30 {'seconds': 40.7, 'bits_o1': 4.253, 'bits_o2': 3.958, 'bits_random_o1': 5.049}
+plant_slotted_latin split2 40 {'seconds': 45.4, 'bits_o1': 4.277, 'bits_o2': 3.983, 'bits_random_o1': 4.968}
+plant_slotted_latin split2 60 {'seconds': 43.4, 'bits_o1': 4.262, 'bits_o2': 3.987, 'bits_random_o1': 4.755}
+  bits_unit_unigram 5.732
+  bits_unit_ngram2 4.342
+  bits_unit_ngram3 4.063
+  read latin {'gain': -0.261, 'gap_to_ngram': 1.689, 'nativeness': 1.235}
+wrote plant_slotted_latin__split2__f0 256.7 s

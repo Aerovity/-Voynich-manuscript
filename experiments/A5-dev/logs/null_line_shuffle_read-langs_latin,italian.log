@@ -1,0 +1,13 @@
+null_line_shuffle split2 15 {'seconds': 29.4, 'bits_o1': 6.48, 'bits_o2': 6.535, 'bits_random_o1': 6.64}
+null_line_shuffle split2 20 {'seconds': 28.8, 'bits_o1': 6.461, 'bits_o2': 6.568, 'bits_random_o1': 6.661}
+null_line_shuffle split2 23 {'seconds': 28.3, 'bits_o1': 6.465, 'bits_o2': 6.628, 'bits_random_o1': 6.706}
+null_line_shuffle split2 26 {'seconds': 27.5, 'bits_o1': 6.484, 'bits_o2': 6.658, 'bits_random_o1': 6.729}
+null_line_shuffle split2 30 {'seconds': 25.7, 'bits_o1': 6.51, 'bits_o2': 6.722, 'bits_random_o1': 6.737}
+null_line_shuffle split2 40 {'seconds': 21.7, 'bits_o1': 6.529, 'bits_o2': 6.814, 'bits_random_o1': 6.777}
+null_line_shuffle split2 60 {'seconds': 16.5, 'bits_o1': 6.524, 'bits_o2': 6.895, 'bits_random_o1': 6.797}
+  bits_unit_unigram 7.506
+  bits_unit_ngram2 6.919
+  bits_unit_ngram3 7.389
+  read latin {'gain': -1.24, 'gap_to_ngram': 1.135, 'nativeness': 1.503}
+  read italian {'gain': -1.548, 'gap_to_ngram': 1.443, 'nativeness': 1.702}
+wrote null_line_shuffle__split2__f0 284.2 s
