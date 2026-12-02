@@ -1,0 +1,71 @@
+# Pre-registration A3: unit scheme x language grid (homophonic / verbose readings)
+# Written by the PI on 2026-12-02. Known before writing: A1 (killed), A2 S1/S3/S4/S5/S6, and the
+# W2-h1 smoke test (4 cells, one seed, fit inner fold 0: no cell beat its token-bag control).
+# No grid cell has been run.
+id: A3
+kind: decoder
+hypothesis: >
+  Under some deterministic rule that cuts the glyph stream into units, the text is a many-to-one
+  substitution of a natural-language text: each unit stands for one letter (or a word space), several
+  units may stand for the same letter.
+data:
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only
+  screening: fit split only, inner split by bifolio (voynich.harness.cell.inner_split, seed 408, k=5); fold 0 for the grid, folds 1-4 for the stability re-run
+  confirmation: key refitted on the whole fit split, scored on the validation split
+seed: 408
+cells:
+  schemes:   # 72 = 6 x 3 x 2 x 2
+    view: composite
+    grouping: [none, "bpe:8", "bpe:16", "bpe:32", "bpe:64", slots]
+    spacing:  # (scheme spaces, solver spaces, language-model variant)
+      - [unit, fixed, spaced]      # every token boundary is a word space
+      - [drop, none, nospace]      # boundaries carry nothing; plaintext without spaces
+      - [drop, lm, spaced]         # boundaries carry nothing; some units stand for the word space
+    line_edges: [keep, drop]       # drop = first and last token of each line removed (A2 screen S5)
+    order: [as_written, reverse_tokens]
+    rare_units: units with fewer than 5 occurrences in the training stream are pooled into one unit (fixed rule, not an option)
+    extra: if A2 screen S2 passes by its own pre-registered rule, its one null option is added as a further binary option before the grid is built; nothing else may be added
+  language_models:   # dense order-3 models built by voynich.solvers.lm_dense on the 90 percent training part of each corpus
+    candidates: [latin, italian, occitan, old_french, german, hebrew, arabic, greek]
+    vowel_less_variants: [latin, italian, occitan, old_french, german]
+    reference_only: [english, english vowel-less]     # anachronistic; reported, never eligible as the best cell
+    groups: {romance: [latin, italian, occitan, old_french], german: [german], hebrew: [hebrew], arabic: [arabic], greek: [greek], english: [english]}
+  solver: voynich.solvers.homophonic.solve, joint objective (channel_weight 1), 8 restarts, default annealing length, no null class at screening
+  total: 72 schemes x 15 models = 1080 cells
+texts:   # every text goes through every cell with the same code
+  manuscript: fit split
+  nulls: 10 meaningless texts with the fit skeleton (voynich.harness.nulls) - 4 within-line token shuffles of the fit pages, 4 within-token glyph Markov (order 2), 2 token-bag; seeds 408..
+  plants: the 8 collision-free library plants of W2-h2 (homophonic, nomenclator, verbose, slotted; Latin and Italian) and the 4 Naibbe plants of W2-h3 (Latin and Italian, 2 seeds)
+statistic: >
+  G(text, cell) = J_uni - J on the dev fold, in bits per cipher unit, as defined in
+  experiments/W2-h1/README.md (held-out code length of the units under key + language model, against
+  the unit unigram). Also recorded for every cell: gap to the unit n-gram, nativeness, key bits.
+screening_rule:   # applied identically to the manuscript and to each plant
+  for a scheme s with best eligible model L*:
+    null_excess: G(text, s, L*) - max over the 10 nulls of G(null, s, L*)  >= 0.10 bits per unit
+    language_specificity: G(text, s, L*) - median over models of other groups of G(text, s, L)  >= 0.10 bits per unit
+  a scheme passes screening when both hold; for a plant, L* must be in the group of its true language
+  stability: the 20 schemes with the largest manuscript null_excess are re-run on folds 1-4; a passing scheme must pass on at least 4 of 5 folds
+power: >
+  For every plant: does any scheme pass, and what share of its tokens does the best passing key decode
+  correctly (true key known)? A family counts as "within reach" when a plant of it passes with at
+  least 50 percent of tokens correct. The A3 verdict on the manuscript applies only to families within
+  reach. The plants are easier to see than the manuscript would be (fingerprint distance 8.7 to 26,
+  see experiments/W2-h2/summary.md); this limit is stated with the result.
+confirmation_rule: >
+  At most 5 passing schemes (largest null_excess first) go to the validation split: key refitted on all
+  of fit (8 restarts x 3 seeds, best fit objective), scored on validation; nulls regenerated with the
+  validation skeleton. "Shows life" = both screening inequalities hold on validation and the 95 percent
+  bootstrap interval (validation bifolios; leave-one-bifolio-out for any type-based quantity) of the
+  null_excess excludes 0. Anything that shows life goes to red-team and replicator before any claim.
+verdicts:
+  killed: no scheme passes screening and at least one plant family is within reach (verdict limited to those families)
+  no_power: no plant family is within reach
+  candidate: shows life on validation
+flexibility: log2(1080) = 10.1 bits for the cell choice plus the solver's key bits; reported against total gain in bits
+multiple_comparisons: the max over nulls inside null_excess is taken per cell; the number of manuscript schemes passing is compared with the number of schemes passing when each null in turn is treated as the text (leave-one-null-out)
+never: no decoded manuscript text is printed, glossed or judged by eye at any stage (CLAUDE.md rule 1)
+compute: Modal through voynich.modal_jobs.runner; estimate about 25,000 solves; PI approval up to 15 USD for the screening run
+validation_calls: at most 1 per confirmed scheme planned, hard maximum 3 per scheme, 5 schemes
+locked_uses: 0
