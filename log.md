@@ -159,3 +159,19 @@ Miscopy degradation (20 seeds x 30 lines): word accuracy at 1/5/10 percent per-t
 Independent PI round trip (scratch script, seed 7, 40 synthetic lines, 20 glyphs): mono, homophonic, verbose, fractionation, syllabic, transpose_reverse/columnar/route decode exactly; abbreviation and transpose_sort are lossy by design and match recoverable(); codebook, wordclass, nomenclator, numeral, keyswitch, positional need vocab= or inner= parameters (covered by the worker's tests, not by my generic call).
 Note for W2-h: syllabic key is 15,114 bits on this sample, so the flexibility charge will rule it out unless the gain is very large.
 LM retrain (background, started 02:16Z) finished with exit=0; models for all nine corpora in data/processed/lm; report experiments/W1-d/lm_report.json. Oddity to check later: english.norm_medical.* models have the same byte size as english.norm.* (probably a fallback when no medical file exists); harmless, English is only the wrong-language control.
+
+**2026-12-02 02:21Z · COMMIT · W1-e + LM report committed and pushed** See git log head. Paths: src/voynich/ciphers, tests/test_ciphers*.py, experiments/W1-e, experiments/W1-d/lm_report.json.
+
+**2026-12-02 02:23Z · DECISION · A2 pre-registered and split into three workers** prereg/A2.yaml committed at d76f551 before any A2 statistic was computed.
+Six screens on FIT only (no validation, no locked): S1 line key, S2 nulls, S3 lag structure, S4 space reliability, S5 line edges, S6 vertical dependence.
+Change to docs/ATTACK_PLAN.md A2: the reversal screen is dropped as a fit-only screen because n-gram entropy is invariant under reversal; reversal stays as a unit-scheme option in A3 (it only matters against a target language model). Added: lag/interleave screen (S3) and vertical dependence screen (S6).
+Dispatch as three statistician workers (one deliverable each, to stay under the 40-turn cap): A2-line (S1, S5, S6), A2-null (S2), A2-order (S3, S4). They write under src/voynich/screens/ and experiments/A2-*/ and do not import the modules still being written by W2-a, W2-u, W2-s.
+
+**2026-12-02 02:24Z · DISPATCH · A2-line, A2-null, A2-order (statistician, opus, medium)** A2-line  agent a636914e9a03225da -> src/voynich/screens/line.py, tests/test_screens_line.py, experiments/A2-line/   (S1, S5, S6)
+A2-null  agent afcf24ba9314da90e -> src/voynich/screens/nulls.py, tests/test_screens_nulls.py, experiments/A2-null/ (S2)
+A2-order agent a1ca59211a47e2ec7 -> src/voynich/screens/order.py, tests/test_screens_order.py, experiments/A2-order/ (S3, S4)
+Prereg given: prereg/A2.yaml at d76f551. FIT split only. Six workers now running (with W2-s, W2-u, W2-a).
+
+**2026-12-02 02:25Z · DECISION · A1 pre-registered; docs updated** prereg/A1.yaml committed at ab31214 before any A-to-B mapping was computed. One-to-one glyph keys only (a many-to-one map lowers entropy by merging glyphs and would prove nothing). Metric: closure = share of the A-B cross-entropy gap removed on held-out B pages. Controls: relabelled-A plant (10 permutations), within-line shuffle, unrelated source (Latin), related-not-substituted (Italian onto Latin). Validation calls: planned 1, max 3.
+A1 needs no solver from W2-s (about 25 glyphs: swap annealing inside the leaf), so it goes out as soon as a worker slot frees (cap 6).
+docs/ATTACK_PLAN.md rows A1 and A2 rewritten to match the pre-registrations; QUEUE.md rebuilt.
