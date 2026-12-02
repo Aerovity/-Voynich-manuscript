@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 07:30Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 08:30Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -37,7 +37,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| A4c-dev: solver and decision rule for manuscript-matched Naibbe plants (P-hard showed A4b and A5 have NO power there: verdicts narrowed, family open again). PLANTS AND NULLS ONLY; Modal up to 8 USD | ae5d25bc7c231529d | `experiments/A4c-dev/results.md` with a fixed rule and pinned settings |
+| A4c-dev round 2: split-half key agreement (kappa) under configs A and o4, plants in all candidate languages, size cuts. Round 1 (committed fe75d3b): only kappa separates true partial keys (Italian plants 0.75-0.87, nulls <= 0.50, wrong language <= 0.56; Latin fails on halves). PLANTS AND NULLS ONLY; Modal up to 6 USD | ae2cb47a85c621ca9 | `experiments/A4c-dev/results2.md`: one config, one threshold, margins, power per language and size |
 | A7: token-order test (`prereg/A7.yaml`, committed 3d51a00), controls and references before the manuscript | ad245d45798034cdd | `experiments/A7/{power.json,verdict.json,summary.md,table.jsonl}` |
 
 A6-dev is finished and committed (9327d1b): solver `voynich.solvers.wordint` validated on plants only (spaced order-4 reads 10 of 12; order-3 not identifiable); manuscript NOT run (decision in log.md 06:58Z).
