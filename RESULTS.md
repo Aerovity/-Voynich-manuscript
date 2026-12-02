@@ -75,3 +75,13 @@ Verdict: **killed**. No reading in the 1,080 cells for homophonic, nomenclator a
 
 Method notes kept from this: decoder pre-registrations now include a token-order-preserving null; candidates are checked by key agreement between disjoint halves; power is stated by decode accuracy.
 
+## A5 — language-free test for a small-alphabet homophonic cipher: killed (2026-12-02)
+
+Pre-registration `prereg/A5.yaml` (8c05d12). Method (new in this lab, `voynich.solvers.classes`): group the two-part units into K classes so that a class model predicts held-out text; no language model. On Naibbe plants it recovers the letters (purity 0.96 to 1.00), also for German and English plaintext.
+
+Controls: 12 of 12 Naibbe plants detected (D_cls -1.12 to -0.92); 0 of 9 other plants; 80 runs on meaningless texts -0.40 to -0.08.
+
+Manuscript (4 cells x 2 folds): D_cls -0.29 to -0.11, inside the null range in every cell; no dip of the curve near an alphabet size (best K = 15, the smallest tried). **Killed** for Naibbe-type ciphers in any language.
+
+Token order: the manuscript's class structure does not get worse when tokens are shuffled within lines (+0.06 to +0.09, i.e. slightly better), while Naibbe plants lose 0.36 to 0.48 bits per unit. So no letter stream runs across token boundaries. A meaningful text would need each token to be a self-contained item (a word enciphered inside its own boundaries, or a code group). Cost 0.51 USD.
+

@@ -1,0 +1,92 @@
+{
+ "must_pass_n": 12,
+ "must_pass_passing": 12,
+ "must_not_pass_n": 9,
+ "must_not_pass_passing": 0,
+ "controls_complete": true,
+ "power_holds": true,
+ "must_pass": {
+  "plant_naibbe_latin__untied_keep__f0": -0.9381058526727388,
+  "plant_naibbe_latin__untied_keep__f1": -0.9169413569497493,
+  "plant_naibbe_italian__untied_keep__f0": -1.0445468122615464,
+  "plant_naibbe_italian__untied_keep__f1": -1.0158714111679394,
+  "plant_naibbe_latin_s409__untied_keep__f0": -1.0839530902795529,
+  "plant_naibbe_latin_s409__untied_keep__f1": -1.0026160682257332,
+  "plant_naibbe_italian_s409__untied_keep__f0": -1.034823392681564,
+  "plant_naibbe_italian_s409__untied_keep__f1": -1.0451967511354843,
+  "plant_naibbe_german__untied_keep__f0": -0.9440026143097189,
+  "plant_naibbe_german__untied_keep__f1": -0.9561449978649961,
+  "plant_naibbe_english__untied_keep__f0": -1.1168833773366629,
+  "plant_naibbe_english__untied_keep__f1": -1.0689539294236505
+ },
+ "must_pass_dialect_tied": {
+  "plant_naibbe_latin_2dialect__tied_keep__f0": -1.203071754114604,
+  "plant_naibbe_latin_2dialect__tied_keep__f1": -1.1818542877698999
+ },
+ "must_not_pass": {
+  "plant_homophonic_latin__untied_keep__f0": 0.1549072488069081,
+  "plant_homophonic_italian__untied_keep__f0": 0.16204495212043035,
+  "plant_nomenclator_latin__untied_keep__f0": 0.15273362188972683,
+  "plant_nomenclator_italian__untied_keep__f0": 0.19256548658230965,
+  "plant_verbose_latin__untied_keep__f0": -0.3809439805129937,
+  "plant_verbose_italian__untied_keep__f0": -0.575205884527711,
+  "plant_slotted_latin__untied_keep__f0": -0.14185355818950018,
+  "plant_slotted_italian__untied_keep__f0": -0.17627505914446573,
+  "plant_naibbe_latin__unitshuf__untied_keep__f0": -0.2744069624741332
+ },
+ "reported_tokshuf": {
+  "plant_naibbe_latin__tokshuf__untied_keep__f0": -0.5791550864997852,
+  "plant_naibbe_italian__tokshuf__untied_keep__f0": -0.5608918873426951
+ },
+ "threshold": -0.7,
+ "null_ranges": {
+  "tied_drop__f0": {
+   "n": 10,
+   "min": -0.39798943885909477,
+   "median": -0.2608763185501295,
+   "max": -0.09328443657214702
+  },
+  "tied_drop__f1": {
+   "n": 10,
+   "min": -0.30366877053428976,
+   "median": -0.2761623156503812,
+   "max": -0.08279754086841784
+  },
+  "tied_keep__f0": {
+   "n": 10,
+   "min": -0.37397935486888123,
+   "median": -0.3370195469624777,
+   "max": -0.1032105568576176
+  },
+  "tied_keep__f1": {
+   "n": 10,
+   "min": -0.3738827156982847,
+   "median": -0.33806677570370347,
+   "max": -0.1307199384986717
+  },
+  "untied_drop__f0": {
+   "n": 10,
+   "min": -0.2980986825264784,
+   "median": -0.2741601178440378,
+   "max": -0.12425715548098726
+  },
+  "untied_drop__f1": {
+   "n": 10,
+   "min": -0.3473176052550784,
+   "median": -0.2205735417665471,
+   "max": -0.10152422018289986
+  },
+  "untied_keep__f0": {
+   "n": 10,
+   "min": -0.3976511918484329,
+   "median": -0.2977861536837523,
+   "max": -0.13987542934487607
+  },
+  "untied_keep__f1": {
+   "n": 10,
+   "min": -0.38380083859952574,
+   "median": -0.29721150865463253,
+   "max": -0.14676800737332218
+  }
+ }
+}

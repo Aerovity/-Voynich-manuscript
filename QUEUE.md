@@ -35,9 +35,9 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A4-search | A4 | cryptanalyst | Robust search for the two-part solver, plants and nulls only | done: class-start search, 8 of 8 full-size plants, A size 4 of 4, B size 1 of 4 |
 | A4b-run | A4 | modal-runner | Two-part token cipher with the robust search (`prereg/A4b.yaml`): controls, then the manuscript | done: killed for all pages and Currier A (0 of 78 cells; controls 8 of 8); Currier B not tested |
 | A5-dev | A5 | cryptanalyst | Language-free homophone merging (class induction, dialect-tied), plants and nulls only | done: classes recovered at purity 0.96 to 1.00, also on German and English plants |
-| A5-run | A5 | cryptanalyst | Class-structure test on the manuscript (`prereg/A5.yaml`, step 1), controls first | running |
-| A6 | A6 | cryptanalyst | Joint segmentation + key (letters emit glyph strings of variable length), if A3 plants show families out of reach | todo |
-| A7 | A7 | cryptanalyst | Nomenclator with second key; fractionation and positional numerals | todo |
+| A5-run | A5 | cryptanalyst | Class-structure test on the manuscript (`prereg/A5.yaml`, step 1), controls first | done: killed (controls 12 of 12; manuscript inside the null range; token order adds nothing) |
+| A6 | A6 | cryptanalyst | Word-internal cipher: each token one word, position-dependent tables and abbreviation, robust class-start search; plants first | todo |
+| A7 | A7 | cryptanalyst | Code groups as numbers in dictionary order (one-part code): alignment of code order with alphabetical order; plants first | todo |
 | A8 | A8 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | todo |
 | W4 | W4 | red-team, replicator | Review and replication of anything that shows life; locked test | todo |
 | W5 | W5 | PI | Short report; if a key survives: key file, `translate.py`, decoded book | todo |

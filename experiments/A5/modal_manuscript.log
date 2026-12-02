@@ -1,0 +1,11 @@
+{"job": "A5-manuscript-064959", "n": 80}
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-Zr2OPnnazpXSj8jIkpk8Or
+✓ Created objects.
+├── ✓ Uploaded PythonPackage:voynich
+└── ✓ Created Function invoke.
+Container terminated due to preemption. Your Function will be restarted with the same input. For more details, see https://modal.com/docs/guide/preemption
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-Zr2OPnnazpXSj8jIkpk8Or
+{'ok': 80}
