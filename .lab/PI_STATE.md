@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 02:17Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 04:16Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -18,34 +18,39 @@ Last updated: 2026-12-02 02:17Z. Overwritten by the PI at each wave boundary; hi
 - 02:16Z: all-models 14% (+1 since baseline), Fable 3% (+2). W0 + W1 used about 1.7M worker tokens for 1 point, so the remaining 28 points buy far more worker runs than planned. The Fable bar (PI turns) is the tighter one: keep PI turns short.
 - Modal: 0.000543 USD.
 
-## Done and committed (origin/main at c07bf7c)
+## Done and committed (origin/main at 05aef27)
 
 W0 scaffold; W1-a parser (227 pages, 39,026 tokens, 52 bifolios); W1-b manifest, vendor clones, `experiments/W1-b/reference_profile.md`; W1-f Modal gateway; `prereg/TOKENISATION.yaml` frozen.
 
-## Done, NOT yet committed
+All of W1 is committed, including W1-e cipher library (16 families, 228 tests) and the LM retrain report. prereg/A2.yaml committed at d76f551, prereg/A1.yaml at ab31214. W2-u unit schemes committed at bccad17 (no scheme near language rows; glyph streams have about 100 unit types because of rare glyph codes: A3 needs a pool-rare-units option).
 
-- W1-c1 corpora: latin 745k, italian 371k, occitan 79k, old_french 206k, english 249k (catalan skipped).
-- W1-c2 corpora: german 1.17M, hebrew 644k, arabic 704k, greek 372k (czech skipped).
-- W1-d `src/voynich/lm/ngram.py`, `scripts/train_lms.py` (re-run in background at 02:16Z on all nine corpora; log `experiments/W1-d/train_rerun.log`; report `experiments/W1-d/lm_report.json`).
-- W1-g split: fit 111 pages 19,432 tokens; validation 50 pages 8,563; locked 66 pages 11,031 (encrypted blob, key in `~/.voynich-lab/locked.key`). `data.py`, `locked.py`, `glyphs.py`, `data/split_manifest.json`.
-- PI: `docs/ATTACK_PLAN.md`, INTERFACES addition, `numba` added to `pyproject.toml`/`uv.lock`.
+Also committed: W2-s solver (53/56 plants recovered, seconds per solve), W2-a statistics (published profile reproduced; fingerprint in experiments/W2-a/fit_fingerprint.json), A2-line (no per-line key; line-edge tokens are different material -> A3 option nulls=line_edges), A2-order (no interleave; periodic transposition untested; 4 join-like space classes).
+Usage 02:51Z: all-models 15, Fable 4. Modal 0.000543 USD.
+
+A1 killed (B is not A under a glyph relabelling; same glyph values in both dialects). W2-h1 scorer committed (J in bits per cipher unit; token-bag control matters). W2-h2 plants committed: no library family reaches the fingerprint (best verbose 8.7 RMS z; nulls 3.7 to 4.7). prereg/A3.yaml committed at 05aef27 (1080 cells x manuscript + 10 nulls + 12 plants; screening rule null_excess and language_specificity >= 0.10).
+
+W2-h2 collision fix committed (all plants round-trip). W2-h3 Naibbe plants committed c1808e4 (4 plants, exact round trip, distance 12.8 to 15.2; cipher described in experiments/W2-h3/naibbe_notes.md). After A3-prep returns, re-run make_inputs with --texts for the Naibbe plants if they were not picked up.
+
+A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8abe: 1,080 cells, 1,104 input files, 23 texts. CLAUDE.md rule 14 added (never kill by name).
 
 ## Running now (agent ids for SendMessage)
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| W1-e cipher library, second attempt | a838ed3e5ac92ed51 | 11 families in `src/voynich/ciphers/` |
-| W1-g follow-up (audit scan Python-only, fix scaffold test) | a81897f6e70739147 | short report with suite counts and verify line |
-| W2-s homophonic solver + power curve | a5c5d2b8fa85b92d9 | `src/voynich/solvers/`, `experiments/W2-s/power_curve.md` |
-| W2-u unit schemes + scheme table on FIT | a0a327ed5d800ff4a | `src/voynich/units/`, `experiments/W2-u/scheme_table.md` |
-| W2-a core statistics, reference check, fingerprint | a4278b1e30251fe84 | `src/voynich/stats/`, `experiments/W2-a/reference_check.md` |
+| A3-run Modal screening grid (PI approval up to 25 USD, logged 03:59Z; solves take about 0.6 s, so cost should be near 5 USD) | a4386823ee716d2b5 | `experiments/A3/results/screen_fold0.jsonl`, `run_manifest.json` |
+| A4-run two-part token cipher on the manuscript, prereg/A4.yaml at 79d42be (PI approval up to 10 USD, logged 04:09Z) | ad45f6ddf62cde690 | `experiments/A4/results/table.jsonl`, `verdict.json`, `summary.md` |
+| A5-dev language-free homophone merging, plants and nulls only (NO manuscript) | ae7bfd45f94c75ae6 | `experiments/A5-dev/results.md`, `src/voynich/solvers/classes.py` |
+
+Done since the last update: A4-dev committed 2292aab (two-part solver reads Naibbe plants blind at 0.95 to 0.97; true readings D = J - J_ngram -0.45..-0.59, everything else +0.09..+1.63; join=page is essential; 32 restarts). A3-analysis committed 11837db.
+Usage 04:14Z: all-models 17, Fable 6. Modal ledger still 0.000543 USD (A3 and A4 costs not folded in yet).
 
 Workers often hit the 40-turn cap without reporting: check what is on disk, then resume the same agent with SendMessage and a narrowed, write-first instruction.
 
 ## Next steps, in order
 
-1. As each worker returns: log RETURN, verify (`uv run pytest -q`; `uv run python -m voynich.verify <id> --no-tests`; spot-check a number), log VERIFY, commit named paths, push, log COMMIT and PUSH.
-2. Dispatch W2-h lean harness (cryptanalyst): given a unit scheme + language model, fit a key on FIT with the solver, score held-out bits per symbol on validation against controls (within-line shuffled units, order-3 surrogate, wrong-language model), charge flexibility, and build matched plants (cipher library + corpora, shaped to `experiments/W2-a/fit_fingerprint.json`). Includes a Modal grid entry point using `solvers/job.py`. Validation use is rationed: 3 calls per pre-registered cell; the grid's screening stage scores on a held-out part of FIT (k-fold), and only cells that pass go to validation.
-3. Pre-register (PI writes `prereg/<id>.yaml`, commits before running) and run, in this order: A1 A-to-B alignment; A2 screens on FIT; A3 unit-scheme x language grid on Modal; A4 nomenclator with second key and miscopying; A5 fractionation and positional-numeral readings; A6 cribs as a consistency check; A7 refinement of anything with a held-out gain.
-4. Anything that shows life: red-team (high effort) + replicator before telling the user it is real. If a key survives: `keys/<id>.json`, `translate.py`, decoded text of every page.
-5. Keep `QUEUE.md`, `REGISTRY.md`, `RESULTS.md` current; update this file at each wave boundary.
+1. A3: when A3-run returns, check run_manifest.json counts and Modal cost (fold into .lab/ledger/modal.csv, log MODAL). Run `experiments/A3/analyze.py` on the real table, log the verdict; note which plant families are within reach (A3 uses one solver line per manuscript line, which A4-dev showed can make the search fail). Stability folds 1-4 for the top-20 only if anything passes; at most 5 schemes to validation.
+2. A4: when A4-run returns, check the control pass counts (power), the rule script, the cost; verify that the chosen runs were picked by training objective; log the verdict. A passing cell goes to validation (at most 5 cells, 3 calls each), then red-team (high effort) + replicator.
+3. A5: when A5-dev returns, read purity / letter accuracy and the separating statistic; write prereg/A5.yaml, commit, dispatch the manuscript run (class induction, dialect-tied, then mono substitution of the class sequence against the 13 models).
+4. A6 joint segmentation + key only if A3 plants show families out of reach; A7 nomenclator / fractionation; A8 cribs on survivors.
+5. If a key survives review: keys/<id>.json, translate.py, decoded text of every page.
+6. Keep QUEUE.md, REGISTRY.md, RESULTS.md, docs/ATTACK_PLAN.md current; update this file at each wave boundary.

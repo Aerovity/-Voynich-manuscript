@@ -2,3 +2,5 @@ timestamp,wave,event,weekly_pct,fable_pct,delta_weekly,delta_fable,note
 2026-12-02T01:41:53Z,W0,baseline,13,1,0,0,"launch baseline; cap 42 weekly cumulative across reset 2026-12-06T16:59Z; fable cap 30"
 2026-12-02T01:52Z,W1,pre-wave,13,2,0,1,"W0 done and pushed (02cd599); 1 Opus worker + PI setup moved all-models bar 0 points"
 2026-12-02T02:16Z,W1,mid-wave,14,3,1,2,"W0+W1 about 1.7M worker tokens moved all-models bar 1 point; Fable bar (PI) is the tighter constraint"
+2026-12-02T02:51Z,W2/A1/A2,mid-wave,15,4,2,3,"W1-e, W2-u committed; six workers in flight; Fable bar moves about as fast as all-models, keep PI turns short"
+2026-12-02T04:14Z,A3/A4/A5,mid-wave,17,6,4,5,"A3-run, A4-run, A5-dev in flight; cap 42 all-models, 30 Fable"

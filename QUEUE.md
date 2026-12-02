@@ -23,13 +23,16 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | W2-h1 | W2 | cryptanalyst | Held-out scorer (bits per cipher unit), controls, grid entry | done |
 | W2-h2 | W2 | cryptanalyst | Matched plants (4 families x 2 languages) and nulls | done: no family reaches the fingerprint |
 | W2-h3 | W2 | cryptanalyst | Naibbe-cipher plants + cipher description | done |
-| A3-prep | A3 | cryptanalyst | Scheme options, vowel-less models, grid inputs, cell list (`prereg/A3.yaml`) | running |
-| A4-dev | A4 | cryptanalyst | Two-part token solver, developed on plants and nulls only | running |
-| A3 | A3 | cryptanalyst + modal-runner | Unit scheme x language grid on Modal | todo |
-| A4 | A4 | cryptanalyst + modal-runner | Nomenclator with second key and miscopying | todo |
-| A5 | A5 | cryptanalyst | Fractionation and positional-numeral readings | todo |
-| A6 | A6 | cryptanalyst | Cribs (labels) as a consistency check on survivors | todo |
-| A7 | A7 | cryptanalyst + modal-runner | Refinement of any cell with a held-out gain | todo |
+| A3-prep | A3 | cryptanalyst | Scheme options, vowel-less models, grid inputs, cell list (`prereg/A3.yaml`) | done: 1,080 cells, 23 texts |
+| A3-analysis | A3 | statistician | Blind rule script for the grid (`experiments/A3/analyze.py`) | done |
+| A3-run | A3 | modal-runner | Unit scheme x language grid on Modal (PI approval up to 25 USD) | running |
+| A4-dev | A4 | cryptanalyst | Two-part token solver, developed on plants and nulls only | done: reads Naibbe plants blind, 0.95 to 0.97 of letters |
+| A4-run | A4 | modal-runner | Two-part token cipher on the manuscript (`prereg/A4.yaml`, 78 cells, 2 folds, controls first) | running |
+| A5-dev | A5 | cryptanalyst | Language-free homophone merging (class induction, dialect-tied), plants and nulls only | running |
+| A5 | A5 | cryptanalyst + modal-runner | Class induction on the manuscript, after `prereg/A5.yaml` | todo |
+| A6 | A6 | cryptanalyst | Joint segmentation + key (letters emit glyph strings of variable length), if A3 plants show families out of reach | todo |
+| A7 | A7 | cryptanalyst | Nomenclator with second key; fractionation and positional numerals | todo |
+| A8 | A8 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | todo |
 | W4 | W4 | red-team, replicator | Review and replication of anything that shows life; locked test | todo |
 | W5 | W5 | PI | Short report; if a key survives: key file, `translate.py`, decoded book | todo |
 
