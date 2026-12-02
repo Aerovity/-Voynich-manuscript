@@ -1,6 +1,8 @@
 # Voynich Decipherment Lab
 
-A falsification-first, pre-registered study of the Voynich manuscript (Yale, Beinecke MS 408), run by a multi-agent Claude Code lab: one principal-investigator session plans and verifies, worker agents write code and run tests.
+A pre-registered attempt to find a key that reads the Voynich manuscript (Yale, Beinecke MS 408), run by a multi-agent Claude Code lab: one principal-investigator session plans and verifies, worker agents write code and run tests.
+
+**Focus (since 2026-12-02): decoding only.** The lab searches for the manuscript's real units of writing, runs heavy solvers on candidate unit streams against period language models, uses the illustrations as consistency checks, and accepts a key only if it produces fluent text on pages it was never fitted on. The odds are long: the lab's own estimate of success is about 1 to 2 percent.
 
 **No decipherment is claimed.** Nothing here is called "deciphered", "translated" or "solved" unless every criterion in `prompt.md` §3 is met and an adversarial review has signed off.
 
@@ -22,7 +24,7 @@ Pages are split by bifolio (seed 408) into fit / validation / locked test. Every
 
 ## Data
 
-Raw transliterations (voynich.nu), comparison corpora and images are not redistributed here. `data/MANIFEST.json` lists each source with URL, size and SHA-256; `scripts/` re-fetches them.
+Raw transliterations (voynich.nu, CC0 per its roadmap page), comparison corpora and images are not redistributed here. `data/MANIFEST.json` lists each source with URL, size and SHA-256; `scripts/` re-fetches them.
 
 ## Reproduce
 

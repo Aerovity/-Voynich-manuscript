@@ -1,0 +1,319 @@
+{
+  "description": "Raw data sources. Re-create with: uv run python scripts/fetch_data.py . fetched_at = file mtime in UTC (time of download). data/raw/ is gitignored; nothing here is redistributed.",
+  "generated_at": "2026-12-02T01:55:24Z",
+  "generated_by": "W1-b",
+  "files": [
+    {
+      "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+      "path": "data/raw/ZL3b-n.txt",
+      "bytes": 411671,
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "fetched_at": "2026-12-02T01:48:59Z",
+      "fetched_by": "PI (W0); hash verified by W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/IT2a-n.txt",
+      "path": "data/raw/IT2a-n.txt",
+      "bytes": 342104,
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "fetched_at": "2026-12-02T01:49:01Z",
+      "fetched_by": "PI (W0); hash verified by W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/RF1b-e.txt",
+      "path": "data/raw/RF1b-e.txt",
+      "bytes": 362373,
+      "sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+      "fetched_at": "2026-12-02T01:49:02Z",
+      "fetched_by": "PI (W0); hash verified by W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/voyn_101.txt",
+      "path": "data/raw/voyn_101.txt",
+      "bytes": 248567,
+      "sha256": "f278a451d873c520f7ab509c4af12152698a1d3efd2353924e177a565c17ba7e",
+      "fetched_at": "2026-12-02T01:49:04Z",
+      "fetched_by": "PI (W0); hash verified by W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/software/ivtt/IVTFF_format.pdf",
+      "path": "data/raw/IVTFF_format.pdf",
+      "bytes": 1171234,
+      "sha256": "7ac9c4a82064763cac8767cca6f661cc4e1b4503ab9342acc03032ddb6939d49",
+      "fetched_at": "2026-12-02T01:49:05Z",
+      "fetched_by": "PI (W0); hash verified by W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "Documentation by René Zandbergen; site footer 'Copyright René Zandbergen, 2025'. roadmap.html#cop: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' The CC0 statement there names the transliterations only, not documents. Not redistributed by this repo."
+    },
+    {
+      "url": "https://www.voynich.nu/data/CD2a-n.txt",
+      "path": "data/raw/other/CD2a-n.txt",
+      "bytes": 132833,
+      "sha256": "edc18e6de699c50d575925d4f469685ccbbe22c9755b9b8a3b002f83253cbde5",
+      "fetched_at": "2026-12-02T01:53:44Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/FG2a-n.txt",
+      "path": "data/raw/other/FG2a-n.txt",
+      "bytes": 264787,
+      "sha256": "a1460a05ff610a406e62b4095a8f8e88c04653c1ef4aa5ad6428ddb1ac01fe06",
+      "fetched_at": "2026-12-02T01:53:45Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/GC2a-n.txt",
+      "path": "data/raw/other/GC2a-n.txt",
+      "bytes": 314916,
+      "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+      "fetched_at": "2026-12-02T01:53:46Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/VT0e-n.txt",
+      "path": "data/raw/other/VT0e-n.txt",
+      "bytes": 335205,
+      "sha256": "e13ba5e073cae54722bc095db8eb9a1aa9c7105f45a70f66a0aad236077f2426",
+      "fetched_at": "2026-12-02T01:53:48Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored).",
+      "note": "transcr.html: 'The transliteration (from LSI but mainly by Takeshi Takahashi) that is included in the Voyinch MS browser at voynichese.com.' Eva-T, v. 0e; footnote (24) 'This file has been generated automatically.'"
+    },
+    {
+      "url": "https://www.voynich.nu/data/RF1b-er.txt",
+      "path": "data/raw/other/RF1b-er.txt",
+      "bytes": 343891,
+      "sha256": "eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2",
+      "fetched_at": "2026-12-02T01:53:49Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/beta/LSI_ivtff_0d.txt",
+      "path": "data/raw/other/beta/LSI_ivtff_0d.txt",
+      "bytes": 1754295,
+      "sha256": "3f3f2af18cde10efe75c582f49b07b651c3397022fcbfa5854fecc424c121afa",
+      "fetched_at": "2026-12-02T01:53:51Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored).",
+      "note": "transcr.html: 'The Landini-Stolfi Interlinear file', Eva-T, IVTFF conversion marked 'beta'. CRLF line endings."
+    },
+    {
+      "url": "https://www.voynich.nu/data/sta/RF1b.txt",
+      "path": "data/raw/other/sta/RF1b.txt",
+      "bytes": 463638,
+      "sha256": "81c331b7d8e76761e27d350c3b37ccfbe192848e6c8a227bcb5d40fb29259b17",
+      "fetched_at": "2026-12-02T01:53:52Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/sta/STA1-families.pdf",
+      "path": "data/raw/other/sta/STA1-families.pdf",
+      "bytes": 850627,
+      "sha256": "f5cd8a7c48c9a5a892971fba491fbb324d40c6b88388738cac5c28a8e206fd8d",
+      "fetched_at": "2026-12-02T01:53:54Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "Documentation by René Zandbergen; site footer 'Copyright René Zandbergen, 2025'. roadmap.html#cop: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' The CC0 statement there names the transliterations only, not documents. Not redistributed by this repo."
+    },
+    {
+      "url": "https://www.voynich.nu/data/sta/STA1_def.pdf",
+      "path": "data/raw/other/sta/STA1_def.pdf",
+      "bytes": 1159908,
+      "sha256": "85a595aa61936fa103a0f2c11d980e9970e11f98d1f35038f9fc268cc433ada2",
+      "fetched_at": "2026-12-02T01:53:55Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/transcr.html",
+      "licence": "Documentation by René Zandbergen; site footer 'Copyright René Zandbergen, 2025'. roadmap.html#cop: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' The CC0 statement there names the transliterations only, not documents. Not redistributed by this repo."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/C-D_ivtff_0d.txt",
+      "path": "data/raw/legacy/C-D_ivtff_0d.txt",
+      "bytes": 134530,
+      "sha256": "559c6c0486bb44a5dd25bff8b888aae53f47e93dd7a7ec214fd97f09fb3d3f5e",
+      "fetched_at": "2026-12-02T01:53:56Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/CD_ivtff_1a.txt",
+      "path": "data/raw/legacy/CD_ivtff_1a.txt",
+      "bytes": 132855,
+      "sha256": "248815de8027066a4984ef49c78fad865fc09aded7e3e03faa2638f1511d1fc9",
+      "fetched_at": "2026-12-02T01:53:57Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/FG_ivtff_1e.txt",
+      "path": "data/raw/legacy/FG_ivtff_1e.txt",
+      "bytes": 265576,
+      "sha256": "4dbbcd1f21d6cddf5f7acfeefc26a6f45b440b6219a30dbabc93f8d86f143202",
+      "fetched_at": "2026-12-02T01:53:59Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/GC_ivtff_0c.txt",
+      "path": "data/raw/legacy/GC_ivtff_0c.txt",
+      "bytes": 318525,
+      "sha256": "0784a85abbb64a5ac6cffa443a40191dfaaecca86a3d1cbcac2759c2c0051950",
+      "fetched_at": "2026-12-02T01:54:01Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/GC_ivtff_1b.txt",
+      "path": "data/raw/legacy/GC_ivtff_1b.txt",
+      "bytes": 315040,
+      "sha256": "f1b637f76ebca3276c47e65f4318beaa6c097e9510abf66176fd5c27f0543dd3",
+      "fetched_at": "2026-12-02T01:54:02Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/IT_ivtff_0b.txt",
+      "path": "data/raw/legacy/IT_ivtff_0b.txt",
+      "bytes": 342261,
+      "sha256": "369920a9bf06c1b13b4237c29eac138e80c7bc8b74b0ac29242d58d613c9f6c3",
+      "fetched_at": "2026-12-02T01:54:04Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/IT_ivtff_1a.txt",
+      "path": "data/raw/legacy/IT_ivtff_1a.txt",
+      "bytes": 344691,
+      "sha256": "db624a731114f26854bbfe3a59d40827fa8911be46d086b6c558d99e557241ee",
+      "fetched_at": "2026-12-02T01:54:05Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/IVTFF_format_1_7.pdf",
+      "path": "data/raw/legacy/IVTFF_format_1_7.pdf",
+      "bytes": 451874,
+      "sha256": "a63f8a51a4bc35b9ea8fe7ed3714a1734fac828f0e0cf3ef819351947b67b147",
+      "fetched_at": "2026-12-02T01:54:07Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "Documentation by René Zandbergen; site footer 'Copyright René Zandbergen, 2025'. roadmap.html#cop: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' The CC0 statement there names the transliterations only, not documents. Not redistributed by this repo."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/IVTT_manual_1_3.pdf",
+      "path": "data/raw/legacy/IVTT_manual_1_3.pdf",
+      "bytes": 1314450,
+      "sha256": "68cc29bf87891fa0500fb1cab6493bfb85b033a21cb53b8481fc448e281b5946",
+      "fetched_at": "2026-12-02T01:54:08Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "Documentation by René Zandbergen; site footer 'Copyright René Zandbergen, 2025'. roadmap.html#cop: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' The CC0 statement there names the transliterations only, not documents. Not redistributed by this repo."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/RF1a-n.txt",
+      "path": "data/raw/legacy/RF1a-n.txt",
+      "bytes": 343977,
+      "sha256": "4aca4978d7e3c7ddb6401ecc558f35e6f5f84d1eda930b3ec89ee3a6958fa7b6",
+      "fetched_at": "2026-12-02T01:54:10Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/TT_ivtff_v0a.txt",
+      "path": "data/raw/legacy/TT_ivtff_v0a.txt",
+      "bytes": 352352,
+      "sha256": "a02d86597151d3fb62e61982008c9a324c4b39de74747796a912feaa7b45dd2e",
+      "fetched_at": "2026-12-02T01:54:11Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/ZL3a-n.txt",
+      "path": "data/raw/legacy/ZL3a-n.txt",
+      "bytes": 411710,
+      "sha256": "56419297682d338ff1a0a17f5ae251e3ee3e2c5bf05a62db04c5385ef30b36a2",
+      "fetched_at": "2026-12-02T01:54:12Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/ZL_ivtff_1b.txt",
+      "path": "data/raw/legacy/ZL_ivtff_1b.txt",
+      "bytes": 424074,
+      "sha256": "dc431a67d0ee745c3776b3b5aa94a611cfd23b5be8eb3946acc5e0613a73dbb3",
+      "fetched_at": "2026-12-02T01:54:14Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/ZL_ivtff_1c.txt",
+      "path": "data/raw/legacy/ZL_ivtff_1c.txt",
+      "bytes": 426212,
+      "sha256": "ade34f94ecb3279abe84a7e931963d4d8d88a92faeb1518ef9ae409504264f2e",
+      "fetched_at": "2026-12-02T01:54:15Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/ZL_ivtff_1r.txt",
+      "path": "data/raw/legacy/ZL_ivtff_1r.txt",
+      "bytes": 420959,
+      "sha256": "1632f3269b8b79e813bd9904daf6589cf860b22fb88a9addb47e1dedde523467",
+      "fetched_at": "2026-12-02T01:54:17Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/ZL_ivtff_2b.txt",
+      "path": "data/raw/legacy/ZL_ivtff_2b.txt",
+      "bytes": 412645,
+      "sha256": "c7ffff9e1f3ecbec174e234c04f056b2bec14f8d722726c456f108e2c7060db5",
+      "fetched_at": "2026-12-02T01:54:18Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "voynich.nu page footer: 'Copyright René Zandbergen, 2025' (transcr.html, legacy.html). voynich.nu/roadmap.html#cop 'Licences and copyright' (fetched 2026-12-02) says: 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' and 'The transliterations of the Voynich MS text, as collected in tables here, here and here, have been collected from different sources and have always been in the public domain. More specifically, they are being made available at this web site in accordance with the Creative Commons CC0 licence'. No licence file accompanies the download. Not redistributed by this repo (data/raw is gitignored)."
+    },
+    {
+      "url": "https://www.voynich.nu/data/previous/ivtt_1_3.c",
+      "path": "data/raw/legacy/ivtt_1_3.c",
+      "bytes": 66248,
+      "sha256": "85e33af7c8952075ed60f4b0ad7e10febf2daa48ae071c8b12d9b98f9d3ded81",
+      "fetched_at": "2026-12-02T01:54:19Z",
+      "fetched_by": "W1-b",
+      "linked_from": "https://www.voynich.nu/extra/legacy.html",
+      "licence": "IVTT 1.3 C source by René Zandbergen, linked from extra/legacy.html. No licence statement on the page; site terms (roadmap.html#cop): 'You are allowed to freely use material from this site. When you do, you are requested to acknowledge the source.' Downloaded as data only; never compiled or executed. Not redistributed."
+    }
+  ]
+}

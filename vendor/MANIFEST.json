@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-02T02:04:10Z",
+  "generated_by": "W1-b",
+  "policy": "Third-party code is untrusted; nothing here was executed. Only may_vendor_code=true repos may be copied into src/. vendor/* is gitignored except this file.",
+  "skipped": [
+    {
+      "url": "https://github.com/incrediblecrab/voynich-manuscript",
+      "reason": "158 MB, unlicensed (per PI instruction)"
+    }
+  ],
+  "repos": [
+    {
+      "path": "vendor/naibbe-cipher",
+      "url": "https://github.com/greshko/naibbe-cipher",
+      "commit": "5145f526b52741a6dca14201147f687e62c7162e",
+      "clone": "git clone --depth 1",
+      "licence": "modified MIT (LICENSE: MIT text + README requires citing Greshko 2025 Cryptologia)",
+      "size_bytes": 122408994,
+      "language": "Python (+ Jupyter)",
+      "may_vendor_code": true,
+      "note": "sparse checkout: 44 files with backslashes in names under figure_utils/gaskell_bowern_2022/data/cleaned/ not checked out (invalid on Windows)"
+    },
+    {
+      "path": "vendor/voynich-units",
+      "url": "https://github.com/lrozanova/voynich-units",
+      "commit": "956a7c4fc39981f4d116fa3f4edfccce6d065571",
+      "clone": "git clone --depth 1",
+      "licence": "MIT (code); data keep original terms",
+      "size_bytes": 16953456,
+      "language": "Python",
+      "may_vendor_code": true,
+      "note": ""
+    },
+    {
+      "path": "vendor/voynich-scribe",
+      "url": "https://github.com/quimqu/voynich-scribe",
+      "commit": "87ad30da0a1b18a24a4a78f308301132b55577df",
+      "clone": "git clone --depth 1",
+      "licence": "MIT",
+      "size_bytes": 18127295,
+      "language": "Python",
+      "may_vendor_code": true,
+      "note": ""
+    },
+    {
+      "path": "vendor/voynich-data",
+      "url": "https://github.com/noah-chelednik/voynich-data",
+      "commit": "ecd4c8145524d90373535ea3d1617d8190dc8208",
+      "clone": "git clone --depth 1",
+      "licence": "MIT",
+      "size_bytes": 68000301,
+      "language": "Python",
+      "may_vendor_code": true,
+      "note": ""
+    },
+    {
+      "path": "vendor/compare-only/voynich",
+      "url": "https://github.com/danielgaskell/voynich",
+      "commit": "d076a7d081f35098fa405928239595afd2e75927",
+      "clone": "git clone --depth 1",
+      "licence": "none found (no LICENSE file)",
+      "size_bytes": 20485025,
+      "language": "Python + R",
+      "may_vendor_code": false,
+      "note": "compare-only"
+    },
+    {
+      "path": "vendor/compare-only/currier-signatures",
+      "url": "https://github.com/labyrinthinesecurity/currier-signatures",
+      "commit": "5d50101b57957bc7feaa002cec01d1ce5b2b11d9",
+      "clone": "git clone --depth 1",
+      "licence": "none found (no LICENSE file)",
+      "size_bytes": 563104,
+      "language": "Python",
+      "may_vendor_code": false,
+      "note": "compare-only"
+    },
+    {
+      "path": "vendor/timm-selfcitation",
+      "url": "https://zenodo.org/records/2531632",
+      "archive_url": "https://zenodo.org/api/records/2531632/files/TorstenTimm/SelfCitationTextgenerator-v1.0.1.zip/content",
+      "commit": "9e98c91 (GitHub short hash in archive folder name)",
+      "archive_sha256": "837405dc459eb92ea8c4108847a246c25a157c34aeecbab037a47ad20a3ac00b",
+      "archive_md5": "416e9cb37e97a0d3425f352d127fa9c9",
+      "archive_bytes": 53800969,
+      "licence": "Zenodo metadata: 'other-open'; no LICENSE file in archive (voynich-units paper calls it MIT - unverified)",
+      "size_bytes": 109747365,
+      "language": "Java 1.8 (Maven); ships prebuilt text-generator.jar",
+      "may_vendor_code": false,
+      "note": "licence unclear -> treat as compare-only; jar never executed"
+    }
+  ]
+}

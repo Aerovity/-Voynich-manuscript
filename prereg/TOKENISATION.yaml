@@ -1,0 +1,48 @@
+# Frozen tokenisation conventions. Written by the PI on 2026-12-02 before any statistic
+# or decoding attempt was computed on the manuscript. Changing this file after that point
+# requires a log.md DECISION entry and re-running everything that depends on it.
+#
+# Source file: data/raw/ZL3b-n.txt
+# sha256: bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+# Parser: src/voynich/ivtff (W1-a). Literal counts: 227 pages, 5,385 loci, 39,026 tokens.
+
+canonical:            # the stream every decoding attack and the harness use
+  transliteration: ZL3b
+  uncertain_space: separator     # "," splits tokens; seps records "," so attacks can treat it as unreliable
+  alternative: first             # [a:b] -> a (the transcribers' preferred reading)
+  ligature: keep                 # {..} kept with braces: one composite glyph for the unit logic
+  rare_glyph: code               # @nnn; kept as one glyph
+  unreadable: keep               # ? kept; attacks treat it as an unknown unit
+  breaks: separator              # <-> and <~> separate tokens ...
+  break_sep: raw                 # ... and seps records "-" / "~" so a drawing intrusion is visible
+  kinds: all                     # paragraph, label, circular, radial; locus_type says which
+  include_nonexistent: false
+  drop_empty_loci: true
+  drop_empty_pages: true
+
+glyph_views:          # ways of reading a token as a sequence of glyphs (src/voynich/glyphs.py)
+  atomic: one EVA character per glyph; "{..}" and "@nnn;" each one glyph
+  composite:          # Rozanova & Temerev's collapse, applied left to right in this order
+    - [cth, T]
+    - [ckh, K]
+    - [cph, P]
+    - [cfh, F]
+    - [ch, C]
+    - [sh, S]
+    - [iin, N]
+    - [in, I]
+    - [ee, E]
+
+reference_check:      # only for comparing our pipeline with published numbers; never used for decoding
+  note: >
+    Rozanova & Temerev use paragraph loci only, delete <-> (joining the tokens on either side),
+    delete {..} with its contents, keep the first alternative, and their drivers apply four
+    slightly different cleaning rules. The statistics check reproduces their conventions as a
+    logged variant; see experiments/W1-b/reference_profile.md.
+
+split:
+  unit: bifolio (quire + "-" + $B; 52 bifolios)
+  seed: 408
+  strata: Currier language x section, by the bifolio's majority of tokens; hand is a covariate
+  shares: {fit: 0.50, validation: 0.25, locked: 0.25}   # of tokens, within each stratum
+  locked_uses_max: 8

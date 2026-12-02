@@ -1,0 +1,70 @@
+{
+  "job_id": "W1-f-smoke",
+  "hypothesis_id": "W1-f",
+  "fn": "voynich.modal_jobs.demo:sum_of_squares",
+  "git_commit": "02cd5996157186b58eb40e83f9e1fe60e9a40bc3",
+  "meta": {
+    "seed": 408,
+    "purpose": "runner smoke test; no manuscript data"
+  },
+  "n_inputs": 4,
+  "finished": "2026-12-02T01:59:12Z",
+  "outputs": [
+    {
+      "index": 0,
+      "input": {
+        "n": 10
+      },
+      "ok": true,
+      "result": {
+        "n": 10,
+        "value": 285
+      },
+      "error": null,
+      "seconds": 0.002302408218383789,
+      "task_id": "ta-01M8T7M8SBQJCSCTGWAGBXFEDR"
+    },
+    {
+      "index": 1,
+      "input": {
+        "n": 100
+      },
+      "ok": true,
+      "result": {
+        "n": 100,
+        "value": 328350
+      },
+      "error": null,
+      "seconds": 0.00010514259338378906,
+      "task_id": "ta-01M8T7M8SBQJCSCTGWAGBXFEDR"
+    },
+    {
+      "index": 2,
+      "input": {
+        "n": 1000
+      },
+      "ok": true,
+      "result": {
+        "n": 1000,
+        "value": 332833500
+      },
+      "error": null,
+      "seconds": 0.00013184547424316406,
+      "task_id": "ta-01M8T7M8SBQJCSCTGWAGBXFEDR"
+    },
+    {
+      "index": 3,
+      "input": {
+        "n": 10000
+      },
+      "ok": true,
+      "result": {
+        "n": 10000,
+        "value": 333283335000
+      },
+      "error": null,
+      "seconds": 0.0021867752075195312,
+      "task_id": "ta-01M8T7M980J7VZF9A1NZZQR5MR"
+    }
+  ]
+}

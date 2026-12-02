@@ -1,6 +1,6 @@
 # Voynich Decipherment Lab — rules for every agent
 
-**Mission.** Falsification-first study of the Voynich manuscript (Beinecke MS 408). Test every credible hypothesis family; kill most cleanly; recognise a real signal if one exists. Full spec: `prompt.md`. Interfaces and directory ownership: `docs/INTERFACES.md`. Audit trail: `log.md`. Science notebook: `RESULTS.md`.
+**Mission.** Find a key that reads the Voynich manuscript (Beinecke MS 408): a fixed, finite key plus deterministic rules that turns every page into fluent text in a real language. Since 2026-12-02 the lab works on decoding only (user decision, see `log.md`); the negative-results atlas and the wide statistics replication are dropped. The proof standard is unchanged: a key counts only if it works on pages it was not fitted on and the same solver recovers a planted cipher. Full spec: `prompt.md`. Interfaces and directory ownership: `docs/INTERFACES.md`. Frozen tokenisation and split: `prereg/TOKENISATION.yaml`. Audit trail: `log.md`. Science notebook: `RESULTS.md`.
 
 **Roles.** The Principal Investigator (PI, the main session) plans, dispatches, verifies, commits. Workers (subagents) write code, run tests, report numbers.
 
@@ -16,7 +16,9 @@
 8. **Reproducibility.** Seeds pinned (default 408). Every output records the transliteration SHA-256, the git commit and the seed.
 9. **Windows.** The project path contains spaces. Use `pathlib`; open text with `encoding="utf-8", newline=""`; pass subprocess arguments as lists, no `shell=True`; guard entry points with `if __name__ == "__main__":`; run Python as `uv run python ...` and tests as `uv run pytest`.
 10. **Worklog.** Keep `experiments/<task-id>/worklog.md`: commands run, seeds, data hashes, decisions, errors, anything abandoned. One JSON file per run; never append to shared CSVs.
-11. **Honesty.** Report failures, skipped steps and doubts plainly. A negative result is a result. If you could not finish, say exactly where you stopped.
+11. **Write as you go.** You have at most 40 turns. Save each output file as soon as it has content and keep 5 turns in reserve for your report; a worker that reads for 40 turns and writes nothing has produced nothing.
+12. **No real text in code.** Never paste passages of real literary text into code or tests (it has tripped an output filter); build test data programmatically.
+13. **Honesty.** Report failures, skipped steps and doubts plainly. A negative result is a result. If you could not finish, say exactly where you stopped.
 
 ## What you return
 

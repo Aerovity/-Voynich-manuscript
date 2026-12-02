@@ -1,0 +1,173 @@
+{
+ "file": "ZL3b-n.txt",
+ "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "git_commit": "02cd5996157186b58eb40e83f9e1fe60e9a40bc3",
+ "default": {
+  "tokens": 39026,
+  "types": 8373
+ },
+ "variants": [
+  {
+   "option": "uncertain_space",
+   "value": "join",
+   "tokens": 36278,
+   "types": 9446,
+   "d_tokens": -2748,
+   "d_types": 1073,
+   "dropped": {}
+  },
+  {
+   "option": "uncertain_space",
+   "value": "marker",
+   "tokens": 36278,
+   "types": 10023,
+   "d_tokens": -2748,
+   "d_types": 1650,
+   "dropped": {}
+  },
+  {
+   "option": "alternative",
+   "value": "second",
+   "tokens": 39026,
+   "types": 8386,
+   "d_tokens": 0,
+   "d_types": 13,
+   "dropped": {}
+  },
+  {
+   "option": "alternative",
+   "value": "drop_token",
+   "tokens": 38217,
+   "types": 7982,
+   "d_tokens": -809,
+   "d_types": -391,
+   "dropped": {
+    "alternative": 809
+   }
+  },
+  {
+   "option": "alternative",
+   "value": "keep",
+   "tokens": 39026,
+   "types": 8738,
+   "d_tokens": 0,
+   "d_types": 365,
+   "dropped": {}
+  },
+  {
+   "option": "ligature",
+   "value": "strip",
+   "tokens": 39026,
+   "types": 8363,
+   "d_tokens": 0,
+   "d_types": -10,
+   "dropped": {}
+  },
+  {
+   "option": "rare_glyph",
+   "value": "placeholder",
+   "tokens": 39026,
+   "types": 8348,
+   "d_tokens": 0,
+   "d_types": -25,
+   "dropped": {}
+  },
+  {
+   "option": "rare_glyph",
+   "value": "char",
+   "tokens": 39026,
+   "types": 8373,
+   "d_tokens": 0,
+   "d_types": 0,
+   "dropped": {}
+  },
+  {
+   "option": "rare_glyph",
+   "value": "drop_token",
+   "tokens": 38868,
+   "types": 8237,
+   "d_tokens": -158,
+   "d_types": -136,
+   "dropped": {
+    "rare_glyph": 158
+   }
+  },
+  {
+   "option": "unreadable",
+   "value": "drop_token",
+   "tokens": 38876,
+   "types": 8235,
+   "d_tokens": -150,
+   "d_types": -138,
+   "dropped": {
+    "unreadable": 150
+   }
+  },
+  {
+   "option": "breaks",
+   "value": "line_break",
+   "tokens": 39026,
+   "types": 8373,
+   "d_tokens": 0,
+   "d_types": 0,
+   "dropped": {}
+  },
+  {
+   "option": "breaks",
+   "value": "ignore",
+   "tokens": 38262,
+   "types": 8750,
+   "d_tokens": -764,
+   "d_types": 377,
+   "dropped": {}
+  },
+  {
+   "option": "kinds",
+   "value": [
+    "paragraph"
+   ],
+   "tokens": 35075,
+   "types": 7269,
+   "d_tokens": -3951,
+   "d_types": -1104,
+   "dropped": {}
+  },
+  {
+   "option": "kinds",
+   "value": [
+    "label"
+   ],
+   "tokens": 1199,
+   "types": 870,
+   "d_tokens": -37827,
+   "d_types": -7503,
+   "dropped": {}
+  },
+  {
+   "option": "kinds",
+   "value": [
+    "circular",
+    "radial"
+   ],
+   "tokens": 2752,
+   "types": 1313,
+   "d_tokens": -36274,
+   "d_types": -7060,
+   "dropped": {}
+  },
+  {
+   "option": "include_nonexistent",
+   "value": false,
+   "tokens": 39026,
+   "types": 8373,
+   "d_tokens": 0,
+   "d_types": 0,
+   "dropped": {}
+  }
+ ],
+ "reference_combination": {
+  "config": "ligature=strip rare=drop_token unreadable=drop_token alternative=first kinds={paragraph}",
+  "tokens": 34863,
+  "types": 7059
+ }
+}
