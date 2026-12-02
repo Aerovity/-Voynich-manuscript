@@ -1,0 +1,31 @@
+{
+ "plant": "plant_naibbe_latin",
+ "lm": "latin3",
+ "oracle_seg": false,
+ "join": "page",
+ "restarts": 4,
+ "iters": 3000,
+ "objective_true_key": 10393.966113138216,
+ "objective_found": 11624.99792380794,
+ "restart_scores": [
+  1756.3533722733264,
+  1728.2411768586899,
+  11624.99792380794,
+  197.83440950901422
+ ],
+ "J_uni": 7.857237687112217,
+ "J_ngram": 7.777300189733586,
+ "J_true_key": 7.368847204004655,
+ "J_found": 7.327689672281351,
+ "gain_true_key": 0.4883904831075627,
+ "gain_found": 0.5295480148308664,
+ "train_unit_letter_agreement_found_vs_true": 0.9846709924661412,
+ "V": 329,
+ "solve_seconds": 26.519705057144165,
+ "seed": 408,
+ "git_commit": "95dca6de08a52ffd73714c32be110b0383de9edb",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ }
+}

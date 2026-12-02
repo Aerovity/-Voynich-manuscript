@@ -338,3 +338,17 @@ Plant token accuracy from keys is a stub (key file format unknown at the time).
 **2026-12-02 04:05Z · DECISION · A3 analysis readings R1 to R8 confirmed before any real result was seen** VERIFY: uv run pytest -q tests/test_screen_rule.py -> 12 passed.
 The PI confirms R1 to R8 as the reading of prereg/A3.yaml. At the time of this entry the A3 Modal run has not reported and the PI has not opened any file under experiments/A3/results. R3 is the stricter reading for plants (it can only lower the measured power). R6 follows the literal "at least 4 of 5 folds".
 Power by token accuracy: the stub will be filled once A3-run fixes the key file format; until then power is reported by the pass rule alone and labelled so.
+
+**2026-12-02 04:06Z · RETURN · A4-dev: two-part token solver reads Naibbe plants blind** Agent a7518a96e578679f8: 93,853 tokens, 34 tool calls, 26 min. Report received. Plants and nulls only; the worker states no manuscript page was loaded.
+Segmentation (split2: description-length hard EM over EVA-character split points, 6 starts): right role and split point for 0.948 to 0.966 of held-out tokens; inventories found whole 89-97, prefix 134-145, suffix 120-128 (truth about 120 each on the training pages).
+Reading the plants from ciphertext alone (train on 80 percent of pages, letters right on the other 20 percent): Latin 0.954, Italian 0.972, Latin seed 409 0.949, Italian seed 409 0.966 on fold 0; fold 1 0.954 (needed 16 restarts; 8 failed), 0.972, 0.967, 0.976. Ceiling given the segmentation 0.960 to 0.979.
+Key finding: with one solver line per manuscript line (about 9 letters) every plant fails (0.12 to 0.16) although the true key scores higher: a search failure. Joining all lines of a page into one line fixes it.
+Only 15 of 88 restarts reach the reading (0.17, Wilson 0.11 to 0.26); more iterations or an order-4 model do not rescue a failed run, more restarts do. With 32 restarts the miss chance is about 0.3 percent.
+Controls (held-out gain / J minus J_ngram / nativeness): true readings +0.51..+0.72 / -0.45..-0.59 / 1.03-1.09; wrong language -0.11..+0.03 / +0.09..+0.25 / 1.19-1.28; nulls -0.10..-0.23 / +0.29..+0.48 / 1.25-1.29; out-of-family plants -0.31..+0.05 / +0.21..+1.63 / 1.22-1.34; failed search on a true plant looks like a null.
+Recommended rule: upper end of the 95 percent interval of J minus J_ngram below -0.15 bits per unit and nativeness at most 1.15 (margins 0.54 and 0.10); at least 32 restarts.
+Unfinished: folds 0 and 1 only; lexicon penalty not tuned; the Latin model has no v.
+Files: src/voynich/units/split2.py, src/voynich/solvers/twopart.py, tests/test_twopart.py (3 pass), experiments/A4-dev/.
+
+**2026-12-02 04:06Z · VERIFY · A4-dev accepted; note for A3** PI checks: uv run pytest -q tests/test_twopart.py -> 3 passed; results.md read in full: the summary table matches the per-run rows (true readings gap -0.450 to -0.588; nearest non-reading +0.093).
+This is the first attack in the lab with demonstrated power against the published cipher that imitates the manuscript: it recovers the plaintext of Naibbe plants without the key.
+Note for A3 (already running, design frozen): A3 gives the solver one line per manuscript line. A4-dev shows that short lines can make the search fail on a true cipher. A3's own plants will show whether that costs it its power; the A3 power statement must be read with this in mind, and nothing in A3 is changed.
