@@ -1,0 +1,2 @@
+plant_naibbe_hard_latin_t12 rt 1.0 reparse True hapax 0.731 types 5869.0 dist 9.77 [('len_mean', 21.37959764192804), ('types_15k', 13.669371048746067), ('edge_coupling', -11.662830026061553)]
+plant_naibbe_hard_latin_m1 rt 1.0 reparse True hapax 0.704 types 4521.0 dist 5.85 [('len_mean', 12.057590786700597), ('edge_coupling', -11.627515056514953), ('len_sd', 7.060218089999212)]

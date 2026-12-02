@@ -1,0 +1,67 @@
+{
+ "name": "plant_naibbe_hard_latin_n05",
+ "language": "latin",
+ "cfg": {
+  "n_tables": 6,
+  "noise": 0.05
+ },
+ "seed": 408,
+ "tokens": 19432,
+ "roundtrip_before_noise": 1.0,
+ "reparse_identical": true,
+ "noisy_tokens": 1004,
+ "retries": 797,
+ "fallbacks": 0,
+ "types_with_conflicting_truth": 0,
+ "fingerprint": {
+  "h1": 4.017902690344416,
+  "h2": 2.793791307553039,
+  "len_mean": 4.3390284067517495,
+  "len_sd": 1.2960433354296546,
+  "types_5k": 2074.0,
+  "types_10k": 3328.0,
+  "types_15k": 4297.0,
+  "hapax_15k": 0.5869211077495927,
+  "order_share": 0.00613389350567833,
+  "edge_coupling": 0.004714333081829933,
+  "repeat3": 0.003447920955125566
+ },
+ "distance": 9.351613747458083,
+ "max_abs_z": 26.591599592854816,
+ "z": {
+  "h1": 0.9642311689908742,
+  "h2": 0.4702988918598354,
+  "len_mean": 5.015392233425095,
+  "len_sd": -6.892854605887346,
+  "types_5k": 1.7269061888840134,
+  "types_10k": 1.0536050946572302,
+  "types_15k": 0.034693835149101696,
+  "hapax_15k": -26.591599592854816,
+  "order_share": 0.18458413998819936,
+  "edge_coupling": -11.55600306644545,
+  "repeat3": -6.586426223995581
+ },
+ "worst3": [
+  [
+   "hapax_15k",
+   -26.591599592854816
+  ],
+  [
+   "edge_coupling",
+   -11.55600306644545
+  ],
+  [
+   "len_sd",
+   -6.892854605887346
+  ]
+ ],
+ "hapax_15k": 0.5869211077495927,
+ "types_15k": 4297.0,
+ "truth_types": 5026,
+ "pages_sha256": "edcbdf46ae75ab5e6c02e719c73265d5ca4cecd5c432d6a9a8f03397c2b8272b",
+ "key_sha256": "5073250ac5ffaa0046f57bd3b0dc5a874d76e3b36b1c1387178e14a4c4386b65",
+ "skeleton_sha256": "437c1d5982e8b2ad57c52e5d16d9da16a969a027db8ee9bd8c050da55d04927b",
+ "tables_csv_sha256": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+ "git_commit": "02f43d5b08e7ac135a5b1fc72fa517a0aa2126e9",
+ "seconds": 3.7
+}

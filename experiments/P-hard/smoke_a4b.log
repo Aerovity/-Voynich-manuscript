@@ -1,0 +1,37 @@
+A4b inputs 1
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-0k5KLONCqeugGGu3JBfyEZ
+✓ Created objects.
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\greek.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\arabic.nospace.o3.npz
+├── ✓ Uploaded PythonPackage:voynich
+└── ✓ Created Function invoke.
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-0k5KLONCqeugGGu3JBfyEZ
+{"run_id": "PROBE__plant_naibbe_hard_italian_m2__italian__f1__s408", "seconds_wall": 8.658, "n_units": 118, "text_acc_dev": 0.078125}
+A4b {'smoke': 1}

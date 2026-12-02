@@ -1,0 +1,11 @@
+A5 inputs 1
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-albiDCBWIsoGAsV3zI6p9N
+✓ Created objects.
+├── ✓ Uploaded PythonPackage:voynich
+└── ✓ Created Function invoke.
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-albiDCBWIsoGAsV3zI6p9N
+{"run_id": "plant_naibbe_hard_latin_t12__untied_keep__f0__K20__SMOKE", "bits_o2": 7.675521524360012, "seconds_wall": 21.03, "purity": 0.4576238668521272}
+A5 {'smoke': 1}

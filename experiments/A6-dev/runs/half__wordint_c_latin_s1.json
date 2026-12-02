@@ -1,0 +1,32 @@
+{
+ "job": {
+  "id": "half__wordint_c_latin_s1",
+  "text": "wordint_c_latin_s1",
+  "lang": "latin",
+  "kind": "half",
+  "method": "anneal",
+  "order": 4
+ },
+ "pages_sha256": "e487c769df42f00ad7f64eb46ad5cc91d4ad2e031d741aca0565613886943786",
+ "n_pages": 111,
+ "lm_spec": {
+  "path": "experiments\\A6-dev\\lm\\latin.spaced-novowel.o4.npz"
+ },
+ "lm_ref_bits": 2.67295714184087,
+ "seed": 408,
+ "git_commit": "02f43d5b08e7ac135a5b1fc72fa517a0aa2126e9",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "split_half": {
+  "agree": 0.8941189953829529,
+  "chance": 0.1188813292118284,
+  "kappa": 0.8798334343291861,
+  "n_units": 177,
+  "weight_share": 0.9999836277607689,
+  "n_pages_A": 48,
+  "n_pages_B": 63
+ },
+ "wall_seconds": 110.62946772575378
+}

@@ -85,3 +85,15 @@ Manuscript (4 cells x 2 folds): D_cls -0.29 to -0.11, inside the null range in e
 
 Token order (corrected 2026-12-02 06:40Z; an earlier wording said "adds nothing"): in the manuscript, token order is worth 0.04 to 0.11 bits per unit to the class model (0.12 to 0.18 to the plain unit bigram). In Naibbe plants it is worth about 0.6 bits to the class model. So the dependence across token boundaries is weak, not absent, and is carried by specific unit pairs more than by letter-like classes; a letter stream running through the tokens would show 6 to 15 times more. A meaningful text would more plausibly have self-contained tokens (a word enciphered inside its own boundaries, or a code group). Cost 0.51 USD.
 
+## P-hard — the A4b and A5 verdicts do not reach manuscript difficulty (2026-12-02)
+
+Question: would A4b (two-part solver) and A5 (class test) have seen a Naibbe-type cipher that is as hard as the manuscript? Planted ciphers only; no manuscript page was loaded. Files: `experiments/P-hard/`.
+
+- The plants used so far were easier than the manuscript: hapax share at 15,000 tokens 0.43 to 0.53 against 0.716, types 3,716 against 4,293.
+- 13 harder plants were built (Latin and Italian). One knob at a time: more tables, flat table use, copying noise of 1, 2 and 5 percent, a rare whole-word tail. Then two matched settings: 48 tables used unevenly (m1), and the same with 5 percent noise (m2). Matched plants: hapax 0.694 to 0.706, types 4,302 to 4,521, fingerprint distance 4.9 to 6.0 (base plant 12.8).
+- A5 (pass if D_cls < -0.70): passes every single-knob plant except the tail plant (-0.68 / -0.70). Fails on all 4 matched plants: D_cls -0.33 to -0.51, class purity 0.57 to 0.83. The manuscript had -0.29 to -0.11 and the nulls -0.40 to -0.08.
+- A4b (pass if the upper end of the interval of D < -0.15 and nativeness <= 1.15): the nativeness part already fails at 2 percent noise and at 12 tables (1.16 to 1.18) although 0.92 to 0.94 of held-out letters are right. On the matched plants D is +0.34 to +0.62 and nativeness 1.29 to 1.36; the best manuscript cell had D +0.18. The solver still gets 0.50 to 0.81 of held-out letters right on the matched plants.
+
+**Consequence.** "Killed" for A4b and A5 holds only for the easier regime (hapax share about 0.50 to 0.59). For a Naibbe-type cipher at manuscript difficulty both tests have no power, so that family is open again. The solver keeps real decoding power there (half to four fifths of letters) which the rule cannot see; the next step (A4c) is a rule and a search that work on the matched plants.
+
+Limits: one plaintext stretch and one cipher seed per plant, two folds, no spread across seeds; one way of reaching the matched numbers; edge coupling and token length are still not matched (z about -11.6 and +8 to +12). Modal 0.21 USD.

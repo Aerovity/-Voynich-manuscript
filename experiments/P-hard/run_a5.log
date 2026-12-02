@@ -1,0 +1,23 @@
+A5 inputs 130
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-a4FftCC0XrInCVF2Fr86Va
+✓ Created objects.
+├── ✓ Uploaded PythonPackage:voynich
+└── ✓ Created Function invoke.
+[modal-client] 2026-12-02T07:17:27+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.78, time_since_heartbeat_success=61.78, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:17:27+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.31, time_since_heartbeat_success=62.31, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:17:40+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.83, time_since_heartbeat_success=61.83, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:17:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.02, time_since_heartbeat_success=62.02, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:17:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.09, time_since_heartbeat_success=62.09, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:17:57+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.45, time_since_heartbeat_success=61.46, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:17:58+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.36, time_since_heartbeat_success=62.36, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:18:12+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.48, time_since_heartbeat_success=61.48, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:18:13+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.87, time_since_heartbeat_success=61.87, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:18:45+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.71, time_since_heartbeat_success=61.71, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:18:45+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.82, time_since_heartbeat_success=62.82, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:18:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.39, time_since_heartbeat_success=61.39, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:19:15+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.38, time_since_heartbeat_success=62.38, error=ConnectionError('Deadline exceeded'))
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-a4FftCC0XrInCVF2Fr86Va
+A5 {'ok': 130}

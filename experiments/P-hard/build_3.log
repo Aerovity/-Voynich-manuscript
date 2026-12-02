@@ -1,0 +1,5 @@
+plant_naibbe_hard_latin_m2 rt 1.0 reparse True hapax 0.706 types 4422.0 dist 5.04 [('edge_coupling', -11.589671418517911), ('len_mean', 9.58058976340478), ('repeat3', -4.821263995964766)]
+plant_naibbe_hard_italian_t12 rt 1.0 reparse True hapax 0.714 types 5907.0 dist 9.67 [('len_mean', 20.081102174965608), ('types_15k', 13.998962482662533), ('len_sd', 12.089981640976005)]
+plant_naibbe_hard_italian_n05 rt 1.0 reparse True hapax 0.551 types 4076.0 dist 11.22 [('hapax_15k', -34.0972134710465), ('edge_coupling', -11.616176055041638), ('repeat3', -6.243932060347811)]
+plant_naibbe_hard_italian_m1 rt 1.0 reparse True hapax 0.694 types 4451.0 dist 6.02 [('edge_coupling', -11.596725741907193), ('len_mean', 10.81025380876604), ('len_sd', 9.138045212092429)]
+plant_naibbe_hard_italian_m2 rt 1.0 reparse True hapax 0.702 types 4302.0 dist 4.89 [('edge_coupling', -11.501049836316811), ('len_mean', 7.733303232324985), ('len_sd', 5.9664617088702805)]
