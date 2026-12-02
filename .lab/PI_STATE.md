@@ -38,7 +38,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 | Task | Agent id | Expecting |
 |---|---|---|
 | A4d-dev: power of the A4c pipeline (config o4, statistic K = fold-pair key agreement, `experiments/A4c-dev/foldpair.py`) at about 80 pages and on a matched plant written with TWO keys (one per half of the pages). PLANTS AND NULLS ONLY. If there is power at dialect size on the dev split, the PI pre-registers A4d (Currier A alone, B alone, pages from load_pages("dev"); counts as validation call 1 for that leaf) | ae2cb47a85c621ca9 (resumed) | `experiments/A4d-dev/results.md` |
-| A6c-dev: word-internal cipher with manuscript-like tokens (one glyph per letter with position tables; vowel-less with 1-2 glyph codes), existing `voynich.solvers.wordint` solver, decision by fold-pair key agreement K. PLANTS AND NULLS ONLY, ONE round; stop if plants are not read | new cryptanalyst (id in log.md DISPATCH entry) | `experiments/A6c-dev/results.md` |
+| A6c-dev: word-internal cipher with manuscript-like tokens (one glyph per letter with position tables; vowel-less with 1-2 glyph codes), existing `voynich.solvers.wordint` solver, decision by fold-pair key agreement K. PLANTS AND NULLS ONLY, ONE round; stop if plants are not read | a66cf41c104fa5ea5 | `experiments/A6c-dev/results.md` |
 
 A4c is DONE (5b83575): killed. Fresh plants K 0.721-0.831, fresh nulls <= 0.286, manuscript 26 cells -0.074 to 0.225, threshold 0.575. Within reach: latin, italian, german, greek, old_french, vowel-less italian; whole text only.
 
