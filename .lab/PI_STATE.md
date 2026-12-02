@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 08:30Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 08:40Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -38,7 +38,6 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 | Task | Agent id | Expecting |
 |---|---|---|
 | A4c-dev round 2: split-half key agreement (kappa) under configs A and o4, plants in all candidate languages, size cuts. Round 1 (committed fe75d3b): only kappa separates true partial keys (Italian plants 0.75-0.87, nulls <= 0.50, wrong language <= 0.56; Latin fails on halves). PLANTS AND NULLS ONLY; Modal up to 6 USD | ae2cb47a85c621ca9 | `experiments/A4c-dev/results2.md`: one config, one threshold, margins, power per language and size |
-| A7: token-order test (`prereg/A7.yaml`, committed 3d51a00), controls and references before the manuscript | ad245d45798034cdd | `experiments/A7/{power.json,verdict.json,summary.md,table.jsonl}` |
 
 A6-dev is finished and committed (9327d1b): solver `voynich.solvers.wordint` validated on plants only (spaced order-4 reads 10 of 12; order-3 not identifiable); manuscript NOT run (decision in log.md 06:58Z).
 
@@ -49,19 +48,19 @@ A6-dev is finished and committed (9327d1b): solver `voynich.solvers.wordint` val
 - A3 killed (homophonic / nomenclator / verbose with fixed units; 1,080 cells). Three schemes met the validation rule by the letter; red-team (`reviews/A3.md`) showed artefacts of the null set (no excess over a token-Markov null; split-half key agreement 0.62-0.66 against 0.96-0.99 for real readings). Locked pages unopened (0 of 8 uses).
 - A4 no_power (search too weak) -> A4b killed: two-part token cipher (Naibbe type), 13 language models, all fit pages and Currier A; Currier B not tested. Plants 8 of 8 read.
 - A5 killed: language-free class test (plants 12 of 12 detected incl. German and English); manuscript inside the null range. Token order is worth only 0.04-0.11 bits per unit to the class model (Naibbe plants 0.6): weak, not zero (corrected 06:48Z).
+- P-hard (0bc50d5): A4b and A5 have NO power on Naibbe-type plants matched to the manuscript (hapax 0.70, types 4.3-4.5k): their verdicts hold only for the easier regime. Naibbe type at manuscript difficulty is OPEN.
+- A7 (1f3f933): token-order statistic T = 0.126 bits per token (nulls <= 0.030). One token per word of running text excluded for Italian, Occitan, German, Hebrew; indeterminate Old French, Arabic, Greek; Latin not testable (manuscript inside the Latin range 0.100-0.386). Naibbe plants 0.08-0.09.
+- A6: solver validated on plants only, manuscript not run. A8 (lexicon-and-channel decoder for Latin) deferred: only if budget remains after A4c.
 - Method lessons now standard: token-order-preserving null in every decoder prereg; split-half key agreement on any candidate; power stated by decode accuracy; controls run before the manuscript.
 - Tools built: `voynich.solvers.classes` (language-free class induction), `voynich.solvers.robust` (class-start search), `voynich.solvers.twopart`, `voynich.units.split2`.
 
-Budget: usage 07:03Z all-models 19, Fable 8 (cap 42 / 30). Modal about 5.2 USD of 100 (ledger `.lab/ledger/modal.csv`).
+Budget: usage 08:35Z all-models 21, Fable 9 (cap 42 / 30). Modal 12.7 USD of 100 (ledger `.lab/ledger/modal.csv`).
 
 Workers often hit the 40-turn cap without reporting: check what is on disk, then resume the same agent with SendMessage and a narrowed, write-first instruction.
 
 ## Next steps, in order
 
-1. A7 returns: check power.json was written before the manuscript numbers, check r_L per language in cell drop, spot-check one reference text and the code of `t_stat`. Log, RESULTS.md, REGISTRY.md, commit, push.
-   - If some candidate language is compatible (r_L >= 1) or indeterminate: develop A8 (lexicon-and-channel decoder: token = word of L through a channel where each letter, by position class, writes a glyph string of length 0 to 2; EM against the lexicon of L with word frequencies, then word bigram; scored on held-out pages against glyph-Markov pseudo-word inventories and wrong languages; plants first: A6-dev plants plus a one-glyph-per-letter and an abbreviation variant). Prereg before any manuscript run.
-   - If every testable language is excluded: the family one-token-one-word of running text is closed (A6, code books, nomenclators included). Then go to step 3.
-2. A4c-dev returns: if a rule passes at least 7 of 8 matched plants on both folds and no null or wrong-language run, write prereg/A4c.yaml (pipeline pinned by hash, the rule, controls first incl. token-Markov nulls of the manuscript, 13 languages x scope x line edges, split-half agreement), commit, run on Modal. State in the prereg that A4b manuscript D values (+0.18 to +0.77) are known. If no rule separates: Naibbe type at manuscript difficulty is 'not testable with these tools' in the report.
-3. Final report if nothing shows life: no key found; excluded families with limits (A1, A3, A4b, A5, A7); what was not testable (Currier B for A4b; lists or reordered text; code with no system); what would be needed next. Update README.md, REPORT.md, RESULTS.md, REGISTRY.md, QUEUE.md; final push.
-4. Anything that shows life: red-team (high effort) + replicator, split-half key agreement, token-Markov null. If a key survives: keys/<id>.json, translate.py, decoded text of every page.
-5. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
+1. A4c-dev round 2 returns (`experiments/A4c-dev/results2.md`): check the kappa tables, the chosen config and threshold, margins, power per language and size. If at least Italian-type plants pass on both folds with a clear margin and no null or wrong-language run passes: write `prereg/A4c.yaml` (pipeline pinned by SHA-256 of hard2.py, robust.py, classes.py; statistic = split-half kappa of the chosen config; threshold; cells = 13 models x scope (all / A / B, only sizes with power) x line edges, folds 0 and 1; controls rerun first; manuscript-derived nulls incl. token-Markov through every model; state that A4b manuscript D values are known but no manuscript kappa has been computed). Commit, then dispatch the run (resume ae2cb47a85c621ca9). Anything passing goes to validation (key fitted on fit, second key fitted independently on validation pages: agreement), then red-team (high effort) and replicator.
+2. If round 2 gives no usable rule: Naibbe type at manuscript difficulty is "not testable with these tools" in the report.
+3. Final report: no key found unless A4c shows life; excluded families with limits (A1, A3 fixed-unit families, A4b/A5 easy-regime Naibbe, A7 word codes for 4 languages); open: Naibbe type at manuscript difficulty, one-token-one-Latin-word, Currier B for A4b, lists or reordered text; what would be needed next (A8). Update README.md, REPORT.md, RESULTS.md, REGISTRY.md, QUEUE.md; final push.
+4. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
