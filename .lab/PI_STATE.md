@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 07:05Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 07:30Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -37,7 +37,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| P-hard: power of A4b and A5 on Naibbe-type plants as hard as the manuscript (hapax 0.716), PLANTS ONLY | ae5d25bc7c231529d | `experiments/P-hard/results.md` |
+| A4c-dev: solver and decision rule for manuscript-matched Naibbe plants (P-hard showed A4b and A5 have NO power there: verdicts narrowed, family open again). PLANTS AND NULLS ONLY; Modal up to 8 USD | ae5d25bc7c231529d | `experiments/A4c-dev/results.md` with a fixed rule and pinned settings |
 | A7: token-order test (`prereg/A7.yaml`, committed 3d51a00), controls and references before the manuscript | ad245d45798034cdd | `experiments/A7/{power.json,verdict.json,summary.md,table.jsonl}` |
 
 A6-dev is finished and committed (9327d1b): solver `voynich.solvers.wordint` validated on plants only (spaced order-4 reads 10 of 12; order-3 not identifiable); manuscript NOT run (decision in log.md 06:58Z).
@@ -61,7 +61,7 @@ Workers often hit the 40-turn cap without reporting: check what is on disk, then
 1. A7 returns: check power.json was written before the manuscript numbers, check r_L per language in cell drop, spot-check one reference text and the code of `t_stat`. Log, RESULTS.md, REGISTRY.md, commit, push.
    - If some candidate language is compatible (r_L >= 1) or indeterminate: develop A8 (lexicon-and-channel decoder: token = word of L through a channel where each letter, by position class, writes a glyph string of length 0 to 2; EM against the lexicon of L with word frequencies, then word bigram; scored on held-out pages against glyph-Markov pseudo-word inventories and wrong languages; plants first: A6-dev plants plus a one-glyph-per-letter and an abbreviation variant). Prereg before any manuscript run.
    - If every testable language is excluded: the family one-token-one-word of running text is closed (A6, code books, nomenclators included). Then go to step 3.
-2. P-hard returns: verify, fold Modal cost into `.lab/ledger/modal.csv`, state whether A4b / A5 verdicts hold at manuscript-level hapax.
+2. A4c-dev returns: if a rule passes at least 7 of 8 matched plants on both folds and no null or wrong-language run, write prereg/A4c.yaml (pipeline pinned by hash, the rule, controls first incl. token-Markov nulls of the manuscript, 13 languages x scope x line edges, split-half agreement), commit, run on Modal. State in the prereg that A4b manuscript D values (+0.18 to +0.77) are known. If no rule separates: Naibbe type at manuscript difficulty is 'not testable with these tools' in the report.
 3. Final report if nothing shows life: no key found; excluded families with limits (A1, A3, A4b, A5, A7); what was not testable (Currier B for A4b; lists or reordered text; code with no system); what would be needed next. Update README.md, REPORT.md, RESULTS.md, REGISTRY.md, QUEUE.md; final push.
 4. Anything that shows life: red-team (high effort) + replicator, split-half key agreement, token-Markov null. If a key survives: keys/<id>.json, translate.py, decoded text of every page.
 5. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
