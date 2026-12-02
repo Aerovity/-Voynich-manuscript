@@ -17,3 +17,20 @@ Expectation recorded before any data was touched: a verified decipherment is unl
 - **Licence**: voynich.nu states the transliterations are CC0 (roadmap page), alongside a general copyright footer.
 - **Tokenisation and split frozen** in `prereg/TOKENISATION.yaml` before any statistic or decoding attempt was computed.
 - No decoding attempt has been made yet.
+
+## 2026-12-02 · W2 (tools) and A2 (structural screens) — verified, no decoding yet
+
+All numbers are on the FIT split (111 pages, 19,432 tokens, 25 bifolios), ZL3b sha256 bf5b6d4a…, seed 408. No validation or locked page was used.
+
+- **Profile gate passed** (W2-a, commit ea22cae; PI recount agrees). Published conventions, published value in brackets: h1 3.976 (3.98), h2 2.705 (2.69), edge coupling 0.187 bits (0.197), hapax share 70.6% (69.7%), separator internality 0.480 / 0.044 (0.494 / 0.029). Order share 0.48–0.53% (0.79%): lower, explained by the half-size sample, and inside the jackknife interval [−0.19, 1.24]. Method note: resampling bifolios with replacement is badly biased for hapax and order statistics; use leave-one-bifolio-out.
+- **Solver has power on plain plants** (W2-s, commit 9a21d43): 53 of 56 planted homophonic ciphers of Latin and Italian recovered (Wilson 95% 0.85–0.98), inventories of 30–240 units, 10k–100k symbols, with nulls, with two keys, seconds per solve. These plants do not yet have the manuscript's statistics; matched plants are in progress.
+- **Unit schemes** (W2-u, commit bccad17): 50 ways of cutting the glyph stream into units; none looks like Latin, Italian or German by unit statistics (88+ unit types against 21–25 letters; excess adjacent information 0.73–1.79 bits against 0.49–0.84). Descriptive only.
+- **A2 screens** (`prereg/A2.yaml`, committed d76f551 before the runs):
+  - S1 per-line key: the first glyph of a line predicts the rest of the line by 0.009 bits per glyph beyond the page (floor 0.02). A planted line-key cipher was detected. **No per-line key indicator.**
+  - S5 line edges: line-first tokens cost 0.63 and line-last tokens 0.79 bits per glyph more than mid-line tokens under a model of mid-line tokens (null 0.06, p 0.002); nothing similar in Latin or Italian cut to the same lines. **Passes: line-edge tokens are different material.** A3 gets the option "drop the first and last token of each line".
+  - S6 dependence on the line above: confounded (the same signal appears in plain language); similarity excess 0.010–0.012, under the floor.
+  - S3 order: a two-stream interleave would have been detected and is not there. Periodic (columnar) transposition is **not tested**: the screen missed its plant.
+  - S4 spaces: only four boundary classes behave like joins inside a token (o before k, l, r, d); 2.2% of spaces.
+  - S2 nulls: running.
+  - Deviations from the pre-registration: S1/S5/S6 used 500 permutations (plants 300) instead of 1,000; some local runs exceeded 5 minutes.
+- **A1** (Currier B as Currier A under a one-to-one glyph key, `prereg/A1.yaml`): running.
