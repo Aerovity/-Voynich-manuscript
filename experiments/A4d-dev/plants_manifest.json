@@ -1,0 +1,34 @@
+{
+ "latin": {
+  "name": "plant_naibbe_hard_latin_m1_2key",
+  "roundtrip_per_key": 1.0,
+  "reparse_identical": true,
+  "fallbacks": [
+   0,
+   0
+  ],
+  "hapax_15k": 0.7132609538580845,
+  "types_15k": 5158,
+  "keyB_strings_also_in_keyA": 0.5857487922705314,
+  "types_with_two_readings": 0.05040257648953301,
+  "pages_keyB": 55,
+  "pages_sha256": "af5559a0d7b99736a70cd922169d04d2eb11398835f9a6afb00db33f49f217c9",
+  "key_sha256": "0959b9b3d0951fd03323f90a688f62c5823e135217e956f288a7219cfdd04b30"
+ },
+ "italian": {
+  "name": "plant_naibbe_hard_italian_m1_2key",
+  "roundtrip_per_key": 1.0,
+  "reparse_identical": true,
+  "fallbacks": [
+   0,
+   0
+  ],
+  "hapax_15k": 0.71699604743083,
+  "types_15k": 5060,
+  "keyB_strings_also_in_keyA": 0.5857487922705314,
+  "types_with_two_readings": 0.04810375964537843,
+  "pages_keyB": 55,
+  "pages_sha256": "34db7205a80257210deb812982f7c4b198a3e716a0bc1ec3d13ef0e7caf2f05d",
+  "key_sha256": "3b59f795ebeabc7fbebb4de0d921a87f34dfe30b55fbbd1ceacf0be696cb227a"
+ }
+}

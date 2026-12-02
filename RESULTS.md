@@ -162,3 +162,13 @@ Plants and nulls only; no manuscript page was loaded. Files: `experiments/A6c-de
 - **Verdict of the round: no power.** No manuscript test was pre-registered or run. "One token = one Latin word under a word-internal cipher" stays open; it is not excluded by word order either (A7). What would be needed: a statistic that a meaningless but token-consistent solution cannot reach, for example agreement on held-out token types never seen in fitting, with a lexicon instead of a letter model.
 
 Modal 0.14 USD.
+
+## A4d-dev — the whole-text test is blind to a text written with two keys; power at dialect size (2026-12-02)
+
+Plants and nulls only. Files: `experiments/A4d-dev/`. Same pinned pipeline and statistic as A4c.
+
+- **Two keys.** A matched plant whose pages are split between two different keys is NOT read when treated as one text: K 0.18 (Latin) and 0.26 (Italian), accuracy 0.10 to 0.14. **This narrows A4c:** if Currier A and B were written with different keys, the A4c result says nothing about either. (The second key was built harshly: all tables new, 59 percent of its glyph strings also occur in the first key with other letters.)
+- **Size.** Random page subsets, segmentation fitted on the subset alone: 6 of 6 plants pass at 90 pages (about 15,000 tokens), 5 of 6 at 82, 4 of 6 at 70, 3 of 6 at 57 (about 9,300 tokens). Plants that fail are not read at all on at least one fold (accuracy 0.05 to 0.15). No null or wrong-language pair exceeds 0.365 at any size.
+- **Manuscript sizes** (page metadata only): Currier B has 57 pages and 15,919 tokens in fit + validation; Currier A has 82 pages and 8,552 tokens. So B alone is about as large, in tokens, as the size where all plants pass; A alone is at the size where about half pass.
+
+Consequence: the per-dialect test is pre-registered as `prereg/A4d.yaml` (fit + validation pages of one dialect, controls on the dialect's own skeleton first). Modal 1.04 USD.

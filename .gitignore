@@ -58,3 +58,6 @@ experiments/A6c-dev/plants/*.key.json
 experiments/A6c-dev/modal/
 experiments/A4d-dev/modal/
 experiments/A4d-dev/nulls/
+experiments/A4d-dev/runs/
+experiments/A4d/nulls/
+experiments/A4d/modal/

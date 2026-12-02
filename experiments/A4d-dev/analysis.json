@@ -1,0 +1,2169 @@
+{
+ "rows": [
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 57,
+   "model": "german",
+   "kind": "null",
+   "K": 0.12093260970089317,
+   "n_shared": 210,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 57,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.06685202194474095,
+   "n_shared": 210,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 57,
+   "model": "latin",
+   "kind": "null",
+   "K": 0.10530463478303699,
+   "n_shared": 210,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 57,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.17815389984295937,
+   "n_shared": 210,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 57,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.1620817843866171,
+   "n_shared": 210,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 70,
+   "model": "german",
+   "kind": "null",
+   "K": 0.1607757056190262,
+   "n_shared": 249,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 70,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.16681557786303675,
+   "n_shared": 249,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 70,
+   "model": "latin",
+   "kind": "null",
+   "K": 0.09037552589206878,
+   "n_shared": 249,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 70,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.16552910006492025,
+   "n_shared": 249,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 70,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.28882074645172595,
+   "n_shared": 249,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 82,
+   "model": "german",
+   "kind": "null",
+   "K": 0.15376837778256616,
+   "n_shared": 254,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 82,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.05228680927217166,
+   "n_shared": 254,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 82,
+   "model": "latin",
+   "kind": "null",
+   "K": -0.04288515359219721,
+   "n_shared": 254,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 82,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.341991195394514,
+   "n_shared": 254,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 82,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.17905068110669262,
+   "n_shared": 254,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 90,
+   "model": "german",
+   "kind": "null",
+   "K": 0.15278783490224473,
+   "n_shared": 246,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 90,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.16028888649347847,
+   "n_shared": 246,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 90,
+   "model": "latin",
+   "kind": "null",
+   "K": 0.1457874671105622,
+   "n_shared": 246,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 90,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.12054469675194024,
+   "n_shared": 246,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_glyphmarkov_r0",
+   "size": 90,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.17550274223034737,
+   "n_shared": 246,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 57,
+   "model": "german",
+   "kind": "null",
+   "K": 0.11385051363797377,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 57,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.11572412455136291,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 57,
+   "model": "latin",
+   "kind": "null",
+   "K": 0.16421761880868754,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 57,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.1216825481929179,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 57,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.17367936861472907,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 70,
+   "model": "german",
+   "kind": "null",
+   "K": 0.1531694326881925,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 70,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.16931538854681302,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 70,
+   "model": "latin",
+   "kind": "null",
+   "K": -0.07882861257801248,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 70,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": -0.07205407138804608,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 70,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.18706494394646214,
+   "n_shared": 212,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 82,
+   "model": "german",
+   "kind": "null",
+   "K": 0.1528287021605406,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 82,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.16227608008429925,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 82,
+   "model": "latin",
+   "kind": "null",
+   "K": 0.09797905791128612,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 82,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.2303211978131213,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 82,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.10183393948773503,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 90,
+   "model": "german",
+   "kind": "null",
+   "K": -0.06178573054682876,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 90,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.10938855160450997,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 90,
+   "model": "latin",
+   "kind": "null",
+   "K": 0.10000458947175178,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 90,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.26466484777081906,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r0",
+   "size": 90,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.175719591457753,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 57,
+   "model": "german",
+   "kind": "null",
+   "K": 0.108,
+   "n_shared": 223,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 57,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.06856943961016361,
+   "n_shared": 223,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 57,
+   "model": "latin",
+   "kind": "null",
+   "K": 0.09459014594535278,
+   "n_shared": 223,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 57,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.17915908941521877,
+   "n_shared": 223,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 57,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": -0.08449254090998708,
+   "n_shared": 223,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 70,
+   "model": "german",
+   "kind": "null",
+   "K": -0.06299587432561092,
+   "n_shared": 232,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 70,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.16386239850978962,
+   "n_shared": 232,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 70,
+   "model": "latin",
+   "kind": "null",
+   "K": -0.07450477183414869,
+   "n_shared": 232,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 70,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.14137324663640452,
+   "n_shared": 232,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 70,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": -0.08937977216120206,
+   "n_shared": 232,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 82,
+   "model": "german",
+   "kind": "null",
+   "K": 0.1270796460176991,
+   "n_shared": 274,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 82,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.07905831220572257,
+   "n_shared": 274,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 82,
+   "model": "latin",
+   "kind": "null",
+   "K": 0.1297107047815263,
+   "n_shared": 274,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 82,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.08858196543495553,
+   "n_shared": 274,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 82,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.14373761194461726,
+   "n_shared": 274,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 90,
+   "model": "german",
+   "kind": "null",
+   "K": 0.1301383343642805,
+   "n_shared": 275,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 90,
+   "model": "italian",
+   "kind": "null",
+   "K": 0.13364741597811924,
+   "n_shared": 275,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 90,
+   "model": "latin",
+   "kind": "null",
+   "K": -0.058894572321682305,
+   "n_shared": 275,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 90,
+   "model": "occitan_nv",
+   "kind": "null",
+   "K": 0.26747350744107945,
+   "n_shared": 275,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "null",
+   "text": "a4c_tokmarkov_r1",
+   "size": 90,
+   "model": "old_french_nv",
+   "kind": "null",
+   "K": 0.1488264121743616,
+   "n_shared": 275,
+   "complete": true,
+   "acc": [
+    null,
+    null
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1",
+   "size": 57,
+   "model": "german",
+   "kind": "true",
+   "K": 0.3252420147222267,
+   "n_shared": 257,
+   "complete": true,
+   "acc": [
+    0.45300751879699247,
+    0.7078853046594982
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1",
+   "size": 57,
+   "model": "latin",
+   "kind": "wrong",
+   "K": 0.15634846010458422,
+   "n_shared": 257,
+   "complete": true,
+   "acc": [
+    0.05137844611528822,
+    0.052329749103942655
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1",
+   "size": 70,
+   "model": "german",
+   "kind": "true",
+   "K": 0.746195808211312,
+   "n_shared": 272,
+   "complete": true,
+   "acc": [
+    0.7208803005904455,
+    0.7037037037037037
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1",
+   "size": 70,
+   "model": "latin",
+   "kind": "wrong",
+   "K": 0.2912311521007173,
+   "n_shared": 272,
+   "complete": true,
+   "acc": [
+    0.1301663982823403,
+    0.12985008818342153
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1",
+   "size": 82,
+   "model": "german",
+   "kind": "true",
+   "K": 0.7276695226133777,
+   "n_shared": 292,
+   "complete": true,
+   "acc": [
+    0.7255260750228728,
+    0.7232793522267207
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1",
+   "size": 82,
+   "model": "latin",
+   "kind": "wrong",
+   "K": 0.26432452378831645,
+   "n_shared": 292,
+   "complete": true,
+   "acc": [
+    0.12282708142726441,
+    0.13522267206477734
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1",
+   "size": 90,
+   "model": "german",
+   "kind": "true",
+   "K": 0.7632179803997107,
+   "n_shared": 336,
+   "complete": true,
+   "acc": [
+    0.7186495176848875,
+    0.7215397215397216
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1",
+   "size": 90,
+   "model": "latin",
+   "kind": "wrong",
+   "K": -0.06260633849525624,
+   "n_shared": 336,
+   "complete": true,
+   "acc": [
+    0.15836012861736334,
+    0.05126945126945127
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1_s410",
+   "size": 57,
+   "model": "german",
+   "kind": "true",
+   "K": 0.6011645053892579,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    0.6505911636589919,
+    0.6326971552034569
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1_s410",
+   "size": 57,
+   "model": "latin",
+   "kind": "wrong",
+   "K": 0.11387702024893182,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    0.15245799626633477,
+    0.117392870003601
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1_s410",
+   "size": 70,
+   "model": "german",
+   "kind": "true",
+   "K": 0.2156434429370737,
+   "n_shared": 291,
+   "complete": true,
+   "acc": [
+    0.14189553042541733,
+    0.12588652482269502
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1_s410",
+   "size": 70,
+   "model": "latin",
+   "kind": "wrong",
+   "K": 0.18210169665545828,
+   "n_shared": 291,
+   "complete": true,
+   "acc": [
+    0.11604738826063543,
+    0.07934397163120567
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1_s410",
+   "size": 82,
+   "model": "german",
+   "kind": "true",
+   "K": 0.7004450905614912,
+   "n_shared": 327,
+   "complete": true,
+   "acc": [
+    0.712236872542216,
+    0.7218730995337522
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1_s410",
+   "size": 82,
+   "model": "latin",
+   "kind": "wrong",
+   "K": -0.0728585460694865,
+   "n_shared": 327,
+   "complete": true,
+   "acc": [
+    0.15475364330326163,
+    0.12446786945063856
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1_s410",
+   "size": 90,
+   "model": "german",
+   "kind": "true",
+   "K": 0.7520458911138594,
+   "n_shared": 349,
+   "complete": true,
+   "acc": [
+    0.7333150233452348,
+    0.7176009151822194
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_german_m1_s410",
+   "size": 90,
+   "model": "latin",
+   "kind": "wrong",
+   "K": 0.24895056589737685,
+   "n_shared": 349,
+   "complete": true,
+   "acc": [
+    0.11892337269980774,
+    0.14021899003105082
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1",
+   "size": 57,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.22985833514526083,
+   "n_shared": 253,
+   "complete": true,
+   "acc": [
+    0.07025178737954615,
+    0.06333213386110112
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1",
+   "size": 57,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.007121470981274423,
+   "n_shared": 253,
+   "complete": true,
+   "acc": [
+    0.7199253963319864,
+    0.12918315940985967
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1",
+   "size": 70,
+   "model": "german",
+   "kind": "wrong",
+   "K": -0.07716424595303603,
+   "n_shared": 260,
+   "complete": true,
+   "acc": [
+    0.06659476947964411,
+    0.07238429480149156
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1",
+   "size": 70,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.8099143343028338,
+   "n_shared": 260,
+   "complete": true,
+   "acc": [
+    0.7794553788083042,
+    0.7620092125466111
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1",
+   "size": 82,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.24603003132764392,
+   "n_shared": 282,
+   "complete": true,
+   "acc": [
+    0.07632363052945221,
+    0.06732513606127796
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1",
+   "size": 82,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.859178880881043,
+   "n_shared": 282,
+   "complete": true,
+   "acc": [
+    0.8015127206050883,
+    0.7474299536383794
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1",
+   "size": 90,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.33799970141369134,
+   "n_shared": 305,
+   "complete": true,
+   "acc": [
+    0.17114914425427874,
+    0.16363636363636364
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1",
+   "size": 90,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.8659805735430157,
+   "n_shared": 305,
+   "complete": true,
+   "acc": [
+    0.7989676718283075,
+    0.7885339885339885
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1_s410",
+   "size": 57,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.1944126984126984,
+   "n_shared": 244,
+   "complete": true,
+   "acc": [
+    0.08007391438250692,
+    0.0797700323392023
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1_s410",
+   "size": 57,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.8098345205082196,
+   "n_shared": 244,
+   "complete": true,
+   "acc": [
+    0.7502309824453341,
+    0.7463169241825368
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1_s410",
+   "size": 70,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.03978167474429343,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    0.18652710681696189,
+    0.07363998230871296
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1_s410",
+   "size": 70,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.8124124771093979,
+   "n_shared": 265,
+   "complete": true,
+   "acc": [
+    0.7469135802469136,
+    0.7505528527200354
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1_s410",
+   "size": 82,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.2757714874917143,
+   "n_shared": 295,
+   "complete": true,
+   "acc": [
+    0.18988505747126436,
+    0.1693121693121693
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1_s410",
+   "size": 82,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.8026926935605733,
+   "n_shared": 295,
+   "complete": true,
+   "acc": [
+    0.7588505747126437,
+    0.7775742775742776
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1_s410",
+   "size": 90,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.3065290219594417,
+   "n_shared": 319,
+   "complete": true,
+   "acc": [
+    0.16058791507893305,
+    0.1778877887788779
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_italian_m1_s410",
+   "size": 90,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.8546927966101695,
+   "n_shared": 319,
+   "complete": true,
+   "acc": [
+    0.7702776265650517,
+    0.7633663366336634
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1",
+   "size": 57,
+   "model": "german",
+   "kind": "wrong",
+   "K": -0.06771721346766554,
+   "n_shared": 251,
+   "complete": true,
+   "acc": [
+    0.07605633802816901,
+    0.06479796141244995
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1",
+   "size": 57,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.13592784481126394,
+   "n_shared": 251,
+   "complete": true,
+   "acc": [
+    0.08794992175273865,
+    0.10921004732435384
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1",
+   "size": 70,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.2070626003210273,
+   "n_shared": 247,
+   "complete": true,
+   "acc": [
+    0.06558265582655827,
+    0.08579088471849866
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1",
+   "size": 70,
+   "model": "latin",
+   "kind": "true",
+   "K": -0.08502881126840721,
+   "n_shared": 247,
+   "complete": true,
+   "acc": [
+    0.04607046070460705,
+    0.06255585344057193
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1",
+   "size": 82,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.24170883996056522,
+   "n_shared": 287,
+   "complete": true,
+   "acc": [
+    0.07491329479768787,
+    0.0706342668863262
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1",
+   "size": 82,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.050017008137739745,
+   "n_shared": 287,
+   "complete": true,
+   "acc": [
+    0.6006936416184971,
+    0.15074135090609556
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1",
+   "size": 90,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.25599305673327283,
+   "n_shared": 330,
+   "complete": true,
+   "acc": [
+    0.08571428571428572,
+    0.06899404367968233
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1",
+   "size": 90,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.7657497781721384,
+   "n_shared": 330,
+   "complete": true,
+   "acc": [
+    0.7815934065934066,
+    0.7854070152217075
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1_s410",
+   "size": 57,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.24807099486221393,
+   "n_shared": 241,
+   "complete": true,
+   "acc": [
+    0.10285891858297079,
+    0.08583690987124463
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1_s410",
+   "size": 57,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.8082097977162104,
+   "n_shared": 241,
+   "complete": true,
+   "acc": [
+    0.7650714729645742,
+    0.7471387696709585
+   ],
+   "n_train_pages": [
+    43,
+    44
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1_s410",
+   "size": 70,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.06336968207648595,
+   "n_shared": 264,
+   "complete": true,
+   "acc": [
+    0.10545938748335552,
+    0.1383399209486166
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1_s410",
+   "size": 70,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.7671669503326628,
+   "n_shared": 264,
+   "complete": true,
+   "acc": [
+    0.7525965379494008,
+    0.7523056653491436
+   ],
+   "n_train_pages": [
+    57,
+    53
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1_s410",
+   "size": 82,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.3647533830562117,
+   "n_shared": 305,
+   "complete": true,
+   "acc": [
+    0.09628108601414556,
+    0.09269378668285772
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1_s410",
+   "size": 82,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.8231063681707459,
+   "n_shared": 305,
+   "complete": true,
+   "acc": [
+    0.7695642254163815,
+    0.7698846387370978
+   ],
+   "n_train_pages": [
+    69,
+    66
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1_s410",
+   "size": 90,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.2362671756508533,
+   "n_shared": 325,
+   "complete": true,
+   "acc": [
+    0.103955104222341,
+    0.06425768476128188
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "plant",
+   "text": "plant_naibbe_hard_latin_m1_s410",
+   "size": 90,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.8477999714943091,
+   "n_shared": 325,
+   "complete": true,
+   "acc": [
+    0.7725815072153929,
+    0.7737083060824068
+   ],
+   "n_train_pages": [
+    73,
+    71
+   ]
+  },
+  {
+   "group": "twokey",
+   "text": "plant_naibbe_hard_italian_m1_2key",
+   "size": 105,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.19203113857855955,
+   "n_shared": 383,
+   "complete": true,
+   "acc": [
+    0.11797752808988764,
+    0.08857842431225695
+   ],
+   "n_train_pages": [
+    82,
+    84
+   ]
+  },
+  {
+   "group": "twokey",
+   "text": "plant_naibbe_hard_italian_m1_2key",
+   "size": 105,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.26075551282911164,
+   "n_shared": 383,
+   "complete": true,
+   "acc": [
+    0.10112359550561797,
+    0.1369724902779778
+   ],
+   "n_train_pages": [
+    82,
+    84
+   ]
+  },
+  {
+   "group": "twokey",
+   "text": "plant_naibbe_hard_latin_m1_2key",
+   "size": 105,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.22426072588456497,
+   "n_shared": 389,
+   "complete": true,
+   "acc": [
+    0.08128908128908129,
+    0.10401856956332511
+   ],
+   "n_train_pages": [
+    82,
+    84
+   ]
+  },
+  {
+   "group": "twokey",
+   "text": "plant_naibbe_hard_latin_m1_2key",
+   "size": 105,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.17597173652350623,
+   "n_shared": 389,
+   "complete": true,
+   "acc": [
+    0.11720378387045054,
+    0.0954591614681561
+   ],
+   "n_train_pages": [
+    82,
+    84
+   ]
+  }
+ ],
+ "per_size": {
+  "57": {
+   "max_null": 0.17915908941521877,
+   "max_wrong": 0.24807099486221393,
+   "true_K": [
+    0.007121470981274423,
+    0.13592784481126394,
+    0.3252420147222267,
+    0.6011645053892579,
+    0.8082097977162104,
+    0.8098345205082196
+   ],
+   "n_true_above_H": 4,
+   "n_true": 6,
+   "n_true_above_0575": 3,
+   "n_bad_above_0575": 0,
+   "threshold_mid": null,
+   "verdict": "partial: 4/6 true plants above max null/wrong"
+  },
+  "70": {
+   "max_null": 0.28882074645172595,
+   "max_wrong": 0.2912311521007173,
+   "true_K": [
+    -0.08502881126840721,
+    0.2156434429370737,
+    0.746195808211312,
+    0.7671669503326628,
+    0.8099143343028338,
+    0.8124124771093979
+   ],
+   "n_true_above_H": 4,
+   "n_true": 6,
+   "n_true_above_0575": 4,
+   "n_bad_above_0575": 0,
+   "threshold_mid": null,
+   "verdict": "partial: 4/6 true plants above max null/wrong"
+  },
+  "82": {
+   "max_null": 0.341991195394514,
+   "max_wrong": 0.3647533830562117,
+   "true_K": [
+    0.050017008137739745,
+    0.7004450905614912,
+    0.7276695226133777,
+    0.8026926935605733,
+    0.8231063681707459,
+    0.859178880881043
+   ],
+   "n_true_above_H": 5,
+   "n_true": 6,
+   "n_true_above_0575": 5,
+   "n_bad_above_0575": 0,
+   "threshold_mid": null,
+   "verdict": "partial: 5/6 true plants above max null/wrong"
+  },
+  "90": {
+   "max_null": 0.26747350744107945,
+   "max_wrong": 0.33799970141369134,
+   "true_K": [
+    0.7520458911138594,
+    0.7632179803997107,
+    0.7657497781721384,
+    0.8477999714943091,
+    0.8546927966101695,
+    0.8659805735430157
+   ],
+   "n_true_above_H": 6,
+   "n_true": 6,
+   "n_true_above_0575": 6,
+   "n_bad_above_0575": 0,
+   "threshold_mid": 0.5450227962637754,
+   "margin": 0.20702309485008405
+  }
+ },
+ "twokey": [
+  {
+   "group": "twokey",
+   "text": "plant_naibbe_hard_italian_m1_2key",
+   "size": 105,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.19203113857855955,
+   "n_shared": 383,
+   "complete": true,
+   "acc": [
+    0.11797752808988764,
+    0.08857842431225695
+   ],
+   "n_train_pages": [
+    82,
+    84
+   ]
+  },
+  {
+   "group": "twokey",
+   "text": "plant_naibbe_hard_italian_m1_2key",
+   "size": 105,
+   "model": "italian",
+   "kind": "true",
+   "K": 0.26075551282911164,
+   "n_shared": 383,
+   "complete": true,
+   "acc": [
+    0.10112359550561797,
+    0.1369724902779778
+   ],
+   "n_train_pages": [
+    82,
+    84
+   ]
+  },
+  {
+   "group": "twokey",
+   "text": "plant_naibbe_hard_latin_m1_2key",
+   "size": 105,
+   "model": "german",
+   "kind": "wrong",
+   "K": 0.22426072588456497,
+   "n_shared": 389,
+   "complete": true,
+   "acc": [
+    0.08128908128908129,
+    0.10401856956332511
+   ],
+   "n_train_pages": [
+    82,
+    84
+   ]
+  },
+  {
+   "group": "twokey",
+   "text": "plant_naibbe_hard_latin_m1_2key",
+   "size": 105,
+   "model": "latin",
+   "kind": "true",
+   "K": 0.17597173652350623,
+   "n_shared": 389,
+   "complete": true,
+   "acc": [
+    0.11720378387045054,
+    0.0954591614681561
+   ],
+   "n_train_pages": [
+    82,
+    84
+   ]
+  }
+ ],
+ "threshold_A4c": 0.575
+}

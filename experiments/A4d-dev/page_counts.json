@@ -1,0 +1,30 @@
+{
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "fit_A": {
+  "pages": 56,
+  "tokens": 5693
+ },
+ "fit_B": {
+  "pages": 41,
+  "tokens": 11426
+ },
+ "fit_all": {
+  "pages": 105,
+  "other_currier": 8
+ },
+ "dev_A": {
+  "pages": 82,
+  "tokens": 8552
+ },
+ "dev_B": {
+  "pages": 57,
+  "tokens": 15919
+ },
+ "dev_all": {
+  "pages": 149,
+  "other_currier": 10
+ }
+}
