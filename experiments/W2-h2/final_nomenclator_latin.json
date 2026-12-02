@@ -1,0 +1,87 @@
+{
+ "name": "plant_nomenclator_latin",
+ "group": "nomenclator",
+ "family": "nomenclator",
+ "language": "latin",
+ "draw": 11,
+ "n_glyphs": 24,
+ "params": {
+  "n_codewords": 27,
+  "code_len_probs": {
+   "3": 0.0551,
+   "4": 0.2489,
+   "5": 0.4907,
+   "6": 0.2053
+  },
+  "letter_family": "mono",
+  "letter_params": {
+   "unit_len": 1
+  },
+  "n_keys": 1,
+  "switch": "none",
+  "switch_rate": 0.086,
+  "code_marking": "none",
+  "n_code_glyphs": 1
+ },
+ "key_bits": 754.0466950337642,
+ "seed": [
+  408,
+  2,
+  0,
+  11
+ ],
+ "tokens": 19432,
+ "fit_tokens": 19432,
+ "plain_words": 19432,
+ "ratio": 1.0,
+ "collision_share": 0.0035508439687114038,
+ "true_key_line_recovery": 0.9757334299166969,
+ "pages_path": "data\\processed\\plants\\plant_nomenclator_latin.pages.json",
+ "pages_sha256": "881e7fd5f926df09a330f1dff684724b5fe5b6d8ff7f5df9fa8793ad98299e60",
+ "key_path": "data\\processed\\plants\\plant_nomenclator_latin.key.json",
+ "key_sha256": "7d73bd20579c1deea821ac60362cabc0eb7db93032b77828f2f1c603cc0d9cce",
+ "rerank": [
+  {
+   "draw": 11,
+   "distance_full_s10": 16.263516890634452
+  },
+  {
+   "draw": 7,
+   "distance_full_s10": 17.1836017483403
+  },
+  {
+   "draw": 17,
+   "distance_full_s10": 18.353064711292273
+  }
+ ],
+ "git_commit": "8be7c3caf82a8fcee187eef5737c68acbc9c5913",
+ "fingerprint": {
+  "h1": 4.164482003366444,
+  "h2": 3.605821220947155,
+  "len_mean": 6.055938657883903,
+  "len_sd": 2.273726674621457,
+  "types_5k": 2030.0,
+  "types_10k": 3315.0,
+  "types_15k": 4211.0,
+  "hapax_15k": 0.6133934932320114,
+  "order_share": 0.03571733397179637,
+  "edge_coupling": 0.04357785109600862,
+  "repeat3": 0.006844380403458214
+ },
+ "distance": 16.263817777492203,
+ "max_abs_z": 36.04813167774294,
+ "z": {
+  "h1": 11.853549404247003,
+  "h2": 15.32087516815367,
+  "len_mean": 36.04813167774294,
+  "len_sd": 23.87175121404529,
+  "types_5k": 1.4217500751856336,
+  "types_10k": 0.9622926531202701,
+  "types_15k": -0.7112236205565847,
+  "hapax_15k": -21.13024553631443,
+  "order_share": 10.516833137111174,
+  "edge_coupling": -9.001205912560561,
+  "repeat3": -4.8476097008607475
+ },
+ "n": 11
+}

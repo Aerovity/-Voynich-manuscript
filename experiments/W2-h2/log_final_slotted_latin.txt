@@ -1,0 +1,4 @@
+rerank draw 198 search 13.41 full 47.7
+rerank draw 208 search 14.7 full 46.6
+rerank draw 149 search 14.9 full 44.54
+plant_slotted_latin distance 44.544 tokens 17377 collisions 0.0103 line recovery 0.937

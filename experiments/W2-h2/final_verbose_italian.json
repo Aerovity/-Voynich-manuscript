@@ -1,0 +1,113 @@
+{
+ "name": "plant_verbose_italian",
+ "group": "verbose",
+ "family": "verbose",
+ "language": "italian",
+ "draw": 126,
+ "n_glyphs": 27,
+ "params": {
+  "n_tables": 4,
+  "code_len_probs": {
+   "1": 0.174,
+   "2": 0.4088,
+   "3": 0.4172
+  },
+  "max_code_len": 4,
+  "table_rule": "random",
+  "respace": "symbols",
+  "symbols_per_token": {
+   "1": 0.3169,
+   "2": 0.4496,
+   "3": 0.2335
+  }
+ },
+ "key_bits": 1208.0361504586551,
+ "seed": [
+  408,
+  1,
+  1,
+  126
+ ],
+ "tokens": 18429,
+ "fit_tokens": 19432,
+ "plain_words": 6279,
+ "ratio": 3.095,
+ "collision_share": 0.00086819686363883,
+ "true_key_line_recovery": 0.9942049981890619,
+ "pages_path": "data\\processed\\plants\\plant_verbose_italian.pages.json",
+ "pages_sha256": "9c71d93dc63b19ddae6d3cd16f47954820d8bf36da95eb0dc338844a6707a367",
+ "key_path": "data\\processed\\plants\\plant_verbose_italian.key.json",
+ "key_sha256": "78c9c9804bf3c5e03680420a4271e31d8482b62a25416ac5ddcece67cf2abd84",
+ "rerank": [
+  {
+   "draw": 126,
+   "distance_full_s10": 8.656687805422228
+  },
+  {
+   "draw": 154,
+   "distance_full_s10": 10.628198830161482
+  },
+  {
+   "draw": 78,
+   "distance_full_s10": 12.74902377235106
+  },
+  {
+   "draw": 3,
+   "distance_full_s10": 13.47142923839059
+  },
+  {
+   "draw": 99,
+   "distance_full_s10": 16.762304890955168
+  },
+  {
+   "draw": 108,
+   "distance_full_s10": 19.279140682083128
+  },
+  {
+   "draw": 11,
+   "distance_full_s10": 22.78496225362618
+  },
+  {
+   "draw": 141,
+   "distance_full_s10": 23.026821676220322
+  },
+  {
+   "draw": 112,
+   "distance_full_s10": 23.11243017146615
+  },
+  {
+   "draw": 102,
+   "distance_full_s10": 25.076850524203508
+  }
+ ],
+ "git_commit": "8be7c3caf82a8fcee187eef5737c68acbc9c5913",
+ "fingerprint": {
+  "h1": 3.7359435152482487,
+  "h2": 2.80303113410415,
+  "len_mean": 4.142330023332791,
+  "len_sd": 1.929514758777678,
+  "types_5k": 2367.0,
+  "types_10k": 3845.0,
+  "types_15k": 5080.0,
+  "hapax_15k": 0.6763779527559055,
+  "order_share": 0.007161953528191622,
+  "edge_coupling": 0.06817619201108245,
+  "repeat3": 0.002713115198871344
+ },
+ "distance": 8.6553408962009,
+ "max_abs_z": 19.98240259310799,
+ "z": {
+  "h1": -19.98240259310799,
+  "h2": 0.6392788108426922,
+  "len_mean": 1.4601163081203525,
+  "len_sd": 13.040489715601957,
+  "types_5k": 3.758968491466407,
+  "types_10k": 4.685030654242483,
+  "types_15k": 6.826012065585758,
+  "hapax_15k": -8.13631139508363,
+  "order_share": 0.5436421795276092,
+  "edge_coupling": -7.3841682749181485,
+  "repeat3": -6.962609838051876
+ },
+ "n": 11
+}

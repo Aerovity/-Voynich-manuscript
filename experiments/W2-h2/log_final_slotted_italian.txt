@@ -1,0 +1,4 @@
+rerank draw 65 search 9.85 full 47.01
+rerank draw 10 search 11.06 full 46.87
+rerank draw 183 search 12.67 full 47.47
+plant_slotted_italian distance 46.874 tokens 16717 collisions 0.1089 line recovery 0.5618

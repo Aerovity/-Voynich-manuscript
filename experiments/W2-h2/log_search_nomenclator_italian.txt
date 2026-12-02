@@ -1,0 +1,4 @@
+nomenclator italian draws 159 ok 159 errors 0 elapsed 270.3
+14.72 nomenclator 25 {"n_codewords": 10, "code_len_probs": {"2": 0.4904, "3": 0.0912, "4": 0.4184}, "letter_family": "homophonic", "letter_params": {"unit_len": 1, "n_homophones": 24, "letter_freqs": {"l": 0.0606955033816
+15.45 nomenclator 26 {"n_codewords": 10, "code_len_probs": {"2": 0.2228, "3": 0.4446, "4": 0.099, "5": 0.2336}, "letter_family": "mono", "letter_params": {"unit_len": 1}, "n_keys": 1, "switch": "none", "switch_rate": 0.05
+15.54 nomenclator 27 {"n_codewords": 13, "code_len_probs": {"3": 0.5812, "4": 0.3611, "5": 0.0577}, "letter_family": "mono", "letter_params": {"unit_len": 1}, "n_keys": 1, "switch": "none", "switch_rate": 0.174, "code_mar

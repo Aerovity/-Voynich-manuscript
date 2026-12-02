@@ -1,0 +1,3 @@
+token_bag 16.013 {'h1': -0.27, 'h2': 1.1, 'len_mean': -0.02, 'len_sd': -0.27, 'types_5k': -0.51, 'types_10k': -3.37, 'types_15k': -8.33, 'hapax_15k': -50.56, 'order_share': -2.02, 'edge_coupling': -11.95, 'repeat3': -5.93}
+glyph_markov 4.672 {'h1': -0.18, 'h2': 1.22, 'len_mean': -0.46, 'len_sd': 8.2, 'types_5k': 0.78, 'types_10k': 0.28, 'types_15k': 0.08, 'hapax_15k': 1.32, 'order_share': -2.25, 'edge_coupling': -11.87, 'repeat3': -4.77}
+line_shuffle 3.742 {'h1': 0.0, 'h2': 1.16, 'len_mean': 0.0, 'len_sd': 0.0, 'types_5k': 0.0, 'types_10k': 0.0, 'types_15k': 0.01, 'hapax_15k': 0.01, 'order_share': -2.52, 'edge_coupling': -12.08, 'repeat3': -0.63}

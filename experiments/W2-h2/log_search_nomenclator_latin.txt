@@ -1,0 +1,4 @@
+nomenclator latin draws 107 ok 107 errors 0 elapsed 271.5
+17.39 nomenclator 24 {"n_codewords": 27, "code_len_probs": {"3": 0.0551, "4": 0.2489, "5": 0.4907, "6": 0.2053}, "letter_family": "mono", "letter_params": {"unit_len": 1}, "n_keys": 1, "switch": "none", "switch_rate": 0.0
+19.32 nomenclator 26 {"n_codewords": 12, "code_len_probs": {"2": 0.2949, "3": 0.0901, "4": 0.6149}, "letter_family": "homophonic", "letter_params": {"unit_len": 1, "n_homophones": 25, "letter_freqs": {"a": 0.0805999433479
+20.82 nomenclator 26 {"n_codewords": 11, "code_len_probs": {"3": 0.4953, "4": 0.1422, "5": 0.3005, "6": 0.062}, "letter_family": "mono", "letter_params": {"unit_len": 1}, "n_keys": 2, "switch": "line_hash", "switch_rate":

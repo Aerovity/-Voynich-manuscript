@@ -1,0 +1,195 @@
+{
+ "seed": 408,
+ "git_commit": "8af0f26464952825a43f92bc1cbeced6995dab74",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "inventory": [
+  [
+   "o",
+   12703
+  ],
+  [
+   "y",
+   8943
+  ],
+  [
+   "a",
+   7353
+  ],
+  [
+   "d",
+   6769
+  ],
+  [
+   "C",
+   5446
+  ],
+  [
+   "e",
+   5292
+  ],
+  [
+   "l",
+   5033
+  ],
+  [
+   "k",
+   4844
+  ],
+  [
+   "r",
+   3887
+  ],
+  [
+   "t",
+   2987
+  ],
+  [
+   "q",
+   2561
+  ],
+  [
+   "S",
+   2370
+  ],
+  [
+   "E",
+   2301
+  ],
+  [
+   "N",
+   2195
+  ],
+  [
+   "s",
+   1502
+  ],
+  [
+   "i",
+   832
+  ],
+  [
+   "p",
+   802
+  ],
+  [
+   "I",
+   731
+  ],
+  [
+   "m",
+   532
+  ],
+  [
+   "K",
+   446
+  ],
+  [
+   "T",
+   409
+  ],
+  [
+   "f",
+   215
+  ],
+  [
+   "P",
+   106
+  ],
+  [
+   "g",
+   89
+  ],
+  [
+   "n",
+   72
+  ],
+  [
+   "F",
+   36
+  ],
+  [
+   "x",
+   27
+  ]
+ ],
+ "fit_tokens": 19432,
+ "fit_pages": 111,
+ "search_pages": 75,
+ "search_tokens": 8010,
+ "latin": {
+  "path": "data\\corpora\\latin\\norm.txt",
+  "sha256": "95494d2847791f19e3d76e383cc4f4908878c2ae97eb623c3c5cc43cab6b117e",
+  "n_lines": 83230,
+  "line_range_1based": [
+   41616,
+   83230
+  ],
+  "alphabet": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f",
+   "g",
+   "h",
+   "i",
+   "k",
+   "l",
+   "m",
+   "n",
+   "o",
+   "p",
+   "q",
+   "r",
+   "s",
+   "t",
+   "u",
+   "x",
+   "y",
+   "z"
+  ],
+  "n_words_second_half": 508746,
+  "n_types_second_half": 34658
+ },
+ "italian": {
+  "path": "data\\corpora\\italian\\norm.txt",
+  "sha256": "ab913991492bb9e0e26efa0f73a942eb203fcdd5a79f9f33d5d3acf593fee527",
+  "n_lines": 14941,
+  "line_range_1based": [
+   7471,
+   14941
+  ],
+  "alphabet": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f",
+   "g",
+   "h",
+   "i",
+   "k",
+   "l",
+   "m",
+   "n",
+   "o",
+   "p",
+   "q",
+   "r",
+   "s",
+   "t",
+   "u",
+   "w",
+   "x",
+   "y",
+   "z"
+  ],
+  "n_words_second_half": 188213,
+  "n_types_second_half": 13616
+ }
+}

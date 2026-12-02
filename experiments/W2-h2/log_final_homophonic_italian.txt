@@ -1,0 +1,4 @@
+rerank draw 52 search 16.54 full 17.71
+rerank draw 138 search 16.65 full 17.77
+rerank draw 10 search 16.76 full 17.83
+plant_homophonic_italian distance 17.7 tokens 19432 collisions 0.0651 line recovery 0.6548

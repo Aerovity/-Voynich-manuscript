@@ -1,0 +1,45 @@
+{
+ "name": "null_glyph_markov",
+ "family": "null",
+ "language": null,
+ "kind": "glyph_markov",
+ "seed": [
+  408,
+  101
+ ],
+ "tokens": 19432,
+ "pages_path": "data\\processed\\nulls\\null_glyph_markov.pages.json",
+ "pages_sha256": "4a40e43a0ffe7f1b8ab7f87cdfb3cbd330f7888c00dbf80a71d987760dc4cfac",
+ "git_commit": "8be7c3caf82a8fcee187eef5737c68acbc9c5913",
+ "key_bits": null,
+ "params": {},
+ "fingerprint": {
+  "h1": 4.002494448898674,
+  "h2": 2.834559818312164,
+  "len_mean": 4.036023054755043,
+  "len_sd": 1.7755484349453672,
+  "types_5k": 1938.0,
+  "types_10k": 3218.0,
+  "types_15k": 4302.0,
+  "hapax_15k": 0.7222222222222222,
+  "order_share": -0.0008372149451489089,
+  "edge_coupling": -9.250006509797098e-05,
+  "repeat3": 0.00699876492383697
+ },
+ "distance": 4.671818952175314,
+ "max_abs_z": 11.871993081515383,
+ "z": {
+  "h1": -0.18044089345171177,
+  "h2": 1.2158821132570512,
+  "len_mean": -0.4613565555969727,
+  "len_sd": 8.195655941344613,
+  "types_5k": 0.7836963829072029,
+  "types_10k": 0.28096135857526133,
+  "types_15k": 0.07806112908547881,
+  "hapax_15k": 1.3215361867023263,
+  "order_share": -2.250130253098978,
+  "edge_coupling": -11.871993081515383,
+  "repeat3": -4.768572586172801
+ },
+ "n": 11
+}

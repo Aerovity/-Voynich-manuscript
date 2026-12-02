@@ -1,0 +1,4 @@
+rerank draw 30 search 14.72 full 16.53
+rerank draw 72 search 15.45 full 16.97
+rerank draw 77 search 15.54 full 17.05
+plant_nomenclator_italian distance 16.516 tokens 19432 collisions 0.053 line recovery 0.7005

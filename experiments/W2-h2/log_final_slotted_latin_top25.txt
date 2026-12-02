@@ -1,0 +1,26 @@
+rerank draw 198 search 13.41 full 47.7
+rerank draw 208 search 14.7 full 46.6
+rerank draw 149 search 14.9 full 44.54
+rerank draw 247 search 15.81 full 48.27
+rerank draw 170 search 15.98 full 47.49
+rerank draw 177 search 16.68 full 43.42
+rerank draw 28 search 17.82 full 49.02
+rerank draw 121 search 18.03 full 48.61
+rerank draw 293 search 19.28 full 49.36
+rerank draw 251 search 19.74 full 49.36
+rerank draw 245 search 20.5 full 26.45
+rerank draw 99 search 21.02 full 49.83
+rerank draw 9 search 21.26 full 49.91
+rerank draw 203 search 21.92 full 33.43
+rerank draw 252 search 22.75 full 50.43
+rerank draw 101 search 22.83 full 50.31
+rerank draw 212 search 23.02 full 39.61
+rerank draw 39 search 23.08 full 31.52
+rerank draw 131 search 23.37 full 47.58
+rerank draw 92 search 23.46 full 50.62
+rerank draw 118 search 23.51 full 32.41
+rerank draw 3 search 23.89 full 42.25
+rerank draw 153 search 23.95 full 40.54
+rerank draw 38 search 24.0 full 50.75
+rerank draw 130 search 24.03 full 50.85
+plant_slotted_latin distance 26.464 tokens 21817 collisions 0.0 line recovery 1.0

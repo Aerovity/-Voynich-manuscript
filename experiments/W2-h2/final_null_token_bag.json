@@ -1,0 +1,45 @@
+{
+ "name": "null_token_bag",
+ "family": "null",
+ "language": null,
+ "kind": "token_bag",
+ "seed": [
+  408,
+  100
+ ],
+ "tokens": 19432,
+ "pages_path": "data\\processed\\nulls\\null_token_bag.pages.json",
+ "pages_sha256": "fce42a2b0f1974294ca30459fc3dd8d6d29c328391b4152c207bcd57c0b6183f",
+ "git_commit": "8be7c3caf82a8fcee187eef5737c68acbc9c5913",
+ "key_bits": null,
+ "params": {},
+ "fingerprint": {
+  "h1": 4.001345078600755,
+  "h2": 2.8280967654394558,
+  "len_mean": 4.060570193495265,
+  "len_sd": 1.5063969006151052,
+  "types_5k": 1752.0,
+  "types_10k": 2698.0,
+  "types_15k": 3333.0,
+  "hapax_15k": 0.47074707470747074,
+  "order_share": -0.00017155542388238494,
+  "edge_coupling": -0.0012779819211453589,
+  "repeat3": 0.004734458624948539
+ },
+ "distance": 16.012785379812097,
+ "max_abs_z": 50.558745547291885,
+ "z": {
+  "h1": -0.2658271508038208,
+  "h2": 1.0976844236390728,
+  "len_mean": -0.017672932573279933,
+  "len_sd": -0.27369249446435034,
+  "types_5k": -0.5062817340904939,
+  "types_10k": -3.371536302903136,
+  "types_15k": -8.326520435784406,
+  "hapax_15k": -50.558745547291885,
+  "order_share": -2.017643435721922,
+  "edge_coupling": -11.94992389752404,
+  "repeat3": -5.9277836015960235
+ },
+ "n": 11
+}

@@ -1,0 +1,11 @@
+rerank draw 78 search 6.6 full 12.75
+rerank draw 154 search 7.05 full 10.63
+rerank draw 99 search 8.78 full 16.76
+rerank draw 126 search 9.58 full 8.66
+rerank draw 11 search 9.99 full 22.78
+rerank draw 108 search 10.54 full 19.28
+rerank draw 3 search 10.55 full 13.47
+rerank draw 141 search 10.78 full 23.03
+rerank draw 112 search 11.21 full 23.11
+rerank draw 102 search 11.73 full 25.08
+plant_verbose_italian distance 8.655 tokens 18429 collisions 0.0009 line recovery 0.9942

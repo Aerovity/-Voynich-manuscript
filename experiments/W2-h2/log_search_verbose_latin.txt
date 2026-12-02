@@ -1,0 +1,4 @@
+verbose latin draws 130 ok 130 errors 0 elapsed 271.8
+8.47 verbose 21 {"n_tables": 4, "code_len_probs": {"1": 0.084, "2": 0.7437, "3": 0.1723}, "max_code_len": 4, "table_rule": "previous", "respace": "symbols", "symbols_per_token": {"1": 0.4243, "2": 0.3165, "3": 0.2593
+8.53 verbose 18 {"n_tables": 3, "code_len_probs": {"1": 0.3879, "2": 0.5886, "3": 0.0235}, "max_code_len": 4, "table_rule": "random", "respace": "symbols", "symbols_per_token": {"1": 0.0472, "2": 0.4418, "3": 0.5109}
+8.99 verbose 19 {"n_tables": 4, "code_len_probs": {"1": 0.8812, "2": 0.0792, "3": 0.0396}, "max_code_len": 4, "table_rule": "random", "respace": "symbols", "symbols_per_token": {"1": 0.165, "2": 0.5253, "3": 0.3098}}

@@ -1,0 +1,26 @@
+rerank draw 65 search 9.85 full 47.01
+rerank draw 10 search 11.06 full 46.87
+rerank draw 183 search 12.67 full 47.47
+rerank draw 222 search 13.45 full 47.93
+rerank draw 58 search 13.98 full 47.85
+rerank draw 37 search 14.9 full 48.53
+rerank draw 115 search 15.4 full 48.26
+rerank draw 162 search 16.18 full 22.34
+rerank draw 211 search 16.49 full 48.39
+rerank draw 195 search 16.62 full 48.52
+rerank draw 47 search 16.75 full 48.47
+rerank draw 4 search 18.37 full 48.9
+rerank draw 186 search 18.62 full 28.22
+rerank draw 187 search 18.92 full 48.71
+rerank draw 149 search 19.19 full 49.16
+rerank draw 170 search 19.48 full 49.6
+rerank draw 66 search 19.73 full 49.27
+rerank draw 18 search 20.6 full 49.91
+rerank draw 128 search 20.78 full 49.42
+rerank draw 68 search 20.87 full 50.02
+rerank draw 73 search 21.17 full 27.46
+rerank draw 60 search 21.28 full 29.68
+rerank draw 173 search 23.03 full 33.01
+rerank draw 111 search 23.44 full 28.51
+rerank draw 3 search 23.55 full 26.1
+plant_slotted_italian distance 22.363 tokens 19431 collisions 0.003 line recovery 0.9794

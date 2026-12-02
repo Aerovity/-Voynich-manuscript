@@ -1,0 +1,4 @@
+slotted latin draws 217 ok 159 errors 58 elapsed 272.8
+13.41 numeral 26 {"radices": [4, 6, 9], "slot_len_probs": {"1": 0.5727, "2": 0.409, "3": 0.0183}, "zero_empty": false, "slot_split": "disjoint", "target": "letter", "order": "random", "homophonic": true, "letter_freqs
+14.7 numeral 20 {"radices": [7, 9, 6], "slot_len_probs": {"1": 0.3155, "2": 0.6525, "3": 0.032}, "zero_empty": false, "slot_split": "shared", "target": "letter", "order": "rank", "homophonic": true, "letter_freqs": {
+14.9 numeral 27 {"radices": [7, 9, 10], "slot_len_probs": {"1": 0.4849, "2": 0.1815, "3": 0.3337}, "zero_empty": false, "slot_split": "shared", "target": "letter", "order": "rank", "homophonic": true, "letter_freqs":

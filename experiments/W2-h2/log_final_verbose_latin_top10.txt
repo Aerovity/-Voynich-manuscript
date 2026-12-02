@@ -1,0 +1,11 @@
+rerank draw 17 search 8.47 full 17.63
+rerank draw 125 search 8.53 full 11.75
+rerank draw 124 search 8.99 full 10.14
+rerank draw 38 search 9.49 full 12.74
+rerank draw 7 search 10.15 full 30.25
+rerank draw 77 search 10.77 full 19.86
+rerank draw 85 search 11.14 full 10.77
+rerank draw 102 search 11.2 full 20.06
+rerank draw 12 search 12.02 full 11.81
+rerank draw 66 search 12.48 full 12.92
+plant_verbose_latin distance 10.134 tokens 19793 collisions 0.001 line recovery 0.9931
