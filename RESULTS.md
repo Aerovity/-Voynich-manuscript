@@ -83,5 +83,5 @@ Controls: 12 of 12 Naibbe plants detected (D_cls -1.12 to -0.92); 0 of 9 other p
 
 Manuscript (4 cells x 2 folds): D_cls -0.29 to -0.11, inside the null range in every cell; no dip of the curve near an alphabet size (best K = 15, the smallest tried). **Killed** for Naibbe-type ciphers in any language.
 
-Token order: the manuscript's class structure does not get worse when tokens are shuffled within lines (+0.06 to +0.09, i.e. slightly better), while Naibbe plants lose 0.36 to 0.48 bits per unit. So no letter stream runs across token boundaries. A meaningful text would need each token to be a self-contained item (a word enciphered inside its own boundaries, or a code group). Cost 0.51 USD.
+Token order (corrected 2026-12-02 06:40Z; an earlier wording said "adds nothing"): in the manuscript, token order is worth 0.04 to 0.11 bits per unit to the class model (0.12 to 0.18 to the plain unit bigram). In Naibbe plants it is worth about 0.6 bits to the class model. So the dependence across token boundaries is weak, not absent, and is carried by specific unit pairs more than by letter-like classes; a letter stream running through the tokens would show 6 to 15 times more. A meaningful text would more plausibly have self-contained tokens (a word enciphered inside its own boundaries, or a code group). Cost 0.51 USD.
 
