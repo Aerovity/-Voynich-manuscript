@@ -39,8 +39,8 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A6-dev | A6 | cryptanalyst | Word-internal cipher (position tables), solver developed on plants and nulls only | done (partial): spaced order-4 model reads 10 of 12 plants, order-3 is not identifiable; plants far from the manuscript; manuscript NOT run (see log.md 06:58Z) |
 | P-hard | A4b, A5 | cryptanalyst | Power of A4b and A5 on Naibbe-type plants as hard as the manuscript, plants only | done: NO power on matched plants; A4b and A5 verdicts narrowed to the easier regime |
 | A7 | A7 | statistician | Token-order test (`prereg/A7.yaml`) | done: one token per word of running text excluded for Italian, Occitan, German, Hebrew; indeterminate for Old French, Arabic, Greek; Latin not testable |
-| A4c-dev | A4c | cryptanalyst | Solver and decision rule for Naibbe-type plants matched to the manuscript, plants and nulls only | round 1 done (only split-half key agreement separates; Italian yes, Latin no); round 2 running |
-| A4c-run | A4c | modal-runner | Manuscript test with the rule of A4c-dev (`prereg/A4c.yaml` to be written) | waits for A4c-dev |
+| A4c-dev | A4c | cryptanalyst | Solver and decision rule for Naibbe-type plants matched to the manuscript, plants and nulls only | done: fold-pair key agreement K separates true partial keys (0.758 to 0.886) from nulls and wrong language (at most 0.392) |
+| A4c-run | A4c | cryptanalyst | Manuscript test (`prereg/A4c.yaml`): fresh controls, then 26 cells | done: killed (fresh plants 0.721 to 0.831, fresh nulls at most 0.286, manuscript at most 0.225) |
 | A8 | A8 | cryptanalyst | Lexicon-and-channel decoder for Latin (unit-free, position-dependent, with deletions) | deferred: no testable language is compatible in A7; only if budget remains after A4c |
 | A9 | A9 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | todo, survivors only |
 | W4 | W4 | red-team, replicator | Review and replication of anything that shows life; locked test | todo |

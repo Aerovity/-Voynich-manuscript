@@ -127,3 +127,27 @@ Decisive cell (line-edge tokens dropped, types under 5 occurrences pooled):
 - With line-edge tokens kept (reported), the manuscript has 0.183: only Italian, Hebrew and English are excluded.
 
 Limits: running text in normal word order; encodings that keep word identity; 5 samples per language (4 for Occitan); no interval (two folds averaged, as pre-registered). Deviations: no Catalan corpus; pooling threshold 2 only in the decisive cell; the power condition was applied before the "compatible" label, so Latin gets no verdict although its ratio is 1.26 (PI confirms this reading: a language that cannot be told from the nulls cannot be called compatible either). Modal 5.48 USD.
+
+## A4c — Naibbe-type cipher at manuscript difficulty: killed for the whole text and six language models (2026-12-02)
+
+Pre-registration `prereg/A4c.yaml` (commit 16c4042). Development on plants and nulls only: `experiments/A4c-dev/` (rounds 1 and 2, `foldpair.py`). Run: `experiments/A4c/`.
+
+**Why a new statistic.** On plants matched to the manuscript (P-hard) the solver finds most of the key (0.73 to 0.86 of held-out letters) but every compression-based score fails: meaningless texts built from the plants score better than the true readings. What a true partial key has is that independent fits agree. Statistic K: the key fitted on the training pages of fold 0 against the key fitted on those of fold 1 (about 60 percent of pages shared), compared on the glyph strings present in both, as a chance-corrected agreement (kappa). Search: order-3 solve followed by a polish under an order-4 model.
+
+| text | K |
+|---|---|
+| development: 98 pairs of meaningless text and language model | at most 0.354 |
+| development: 38 pairs of plant and wrong language | at most 0.392 |
+| development: plants with their true model, Latin (4) / Italian (4) | 0.768 to 0.812 / 0.777 to 0.886 |
+| development: German, Greek, Old French, vowel-less Italian plants | 0.828, 0.825, 0.839, 0.758 |
+| threshold fixed in the pre-registration | 0.575 |
+| fresh plants (new cipher seed and plaintext): Latin, Italian, German | 0.808, 0.831, 0.721 |
+| fresh plants with a wrong language (6 pairs) | at most 0.300 |
+| fresh meaningless texts from the fit pages (130 pairs, incl. token-order-preserving ones) | at most 0.286 |
+| **manuscript, 26 cells (13 models x line edges kept or dropped)** | **-0.074 to 0.225** |
+
+- The fresh controls were run and judged before the manuscript batch. The PI recomputed K for all 165 pairs from the stored keys: same numbers.
+- No manuscript cell comes near the threshold; the manuscript's values lie inside the range of the meaningless texts. Highest: vowel-less Occitan 0.225, Occitan 0.211, vowel-less Old French 0.207, Old French 0.173, Latin 0.168.
+- **Verdict: killed** for a two-part token cipher of the Naibbe type, at the manuscript's hapax share and type count, with the whole text as one system, for Latin, Italian, German, Greek, Old French and vowel-less Italian.
+
+Limits. Not within reach (plant not read, or no plant): Hebrew, Arabic, Occitan, vowel-less Latin, Occitan, Old French and German. Currier A or B alone is not tested: plants cut to 56 or 40 pages are not read. The plants reach the manuscript's hapax share and types but not its edge coupling and token length (fingerprint distance 4.9 to 6.0). A text written with two different keys (one per dialect) has not been used as a plant. The statistic K was chosen on development data; the fresh controls are its only out-of-sample test (3 plants, 130 null pairs). Modal 1.67 USD for the run, 4.63 USD for development.

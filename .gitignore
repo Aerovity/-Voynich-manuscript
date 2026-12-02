@@ -51,3 +51,5 @@ experiments/A7/cache/
 experiments/A7/modal/
 data/processed/plants/plant_naibbe_hard_*
 experiments/A4c-dev/runs2/
+experiments/A4c/nulls/
+experiments/A4c/modal/

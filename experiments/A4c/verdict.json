@@ -1,0 +1,172 @@
+{
+ "prereg": "prereg/A4c.yaml",
+ "threshold": 0.575,
+ "cells": {
+  "latin/keep": {
+   "K": 0.13722198908938313,
+   "pass": false,
+   "n_shared": 320
+  },
+  "latin/drop": {
+   "K": 0.16823543429048016,
+   "pass": false,
+   "n_shared": 234
+  },
+  "italian/keep": {
+   "K": 0.10321489001692047,
+   "pass": false,
+   "n_shared": 320
+  },
+  "italian/drop": {
+   "K": 0.12964185014098023,
+   "pass": false,
+   "n_shared": 234
+  },
+  "occitan/keep": {
+   "K": 0.14951729643986428,
+   "pass": false,
+   "n_shared": 320
+  },
+  "occitan/drop": {
+   "K": 0.21083195306419752,
+   "pass": false,
+   "n_shared": 234
+  },
+  "old_french/keep": {
+   "K": 0.17257906852079588,
+   "pass": false,
+   "n_shared": 320
+  },
+  "old_french/drop": {
+   "K": -0.06709493219129191,
+   "pass": false,
+   "n_shared": 234
+  },
+  "german/keep": {
+   "K": 0.157772090797495,
+   "pass": false,
+   "n_shared": 320
+  },
+  "german/drop": {
+   "K": -0.07358390682901006,
+   "pass": false,
+   "n_shared": 234
+  },
+  "hebrew/keep": {
+   "K": -0.04289527593270843,
+   "pass": false,
+   "n_shared": 320
+  },
+  "hebrew/drop": {
+   "K": 0.15972747918243757,
+   "pass": false,
+   "n_shared": 234
+  },
+  "arabic/keep": {
+   "K": 0.1451858863122469,
+   "pass": false,
+   "n_shared": 320
+  },
+  "arabic/drop": {
+   "K": 0.04625765435469401,
+   "pass": false,
+   "n_shared": 234
+  },
+  "greek/keep": {
+   "K": 0.15947467166979362,
+   "pass": false,
+   "n_shared": 320
+  },
+  "greek/drop": {
+   "K": 0.05106158975258816,
+   "pass": false,
+   "n_shared": 234
+  },
+  "latin_nv/keep": {
+   "K": 0.06561902739435124,
+   "pass": false,
+   "n_shared": 320
+  },
+  "latin_nv/drop": {
+   "K": 0.10103370430512101,
+   "pass": false,
+   "n_shared": 234
+  },
+  "italian_nv/keep": {
+   "K": 0.0664892201224381,
+   "pass": false,
+   "n_shared": 320
+  },
+  "italian_nv/drop": {
+   "K": 0.0727733526430123,
+   "pass": false,
+   "n_shared": 234
+  },
+  "occitan_nv/keep": {
+   "K": 0.2253379059915271,
+   "pass": false,
+   "n_shared": 320
+  },
+  "occitan_nv/drop": {
+   "K": 0.0336365812784295,
+   "pass": false,
+   "n_shared": 234
+  },
+  "old_french_nv/keep": {
+   "K": 0.20681327062412608,
+   "pass": false,
+   "n_shared": 320
+  },
+  "old_french_nv/drop": {
+   "K": 0.1044438715818279,
+   "pass": false,
+   "n_shared": 234
+  },
+  "german_nv/keep": {
+   "K": -0.03726623096433345,
+   "pass": false,
+   "n_shared": 320
+  },
+  "german_nv/drop": {
+   "K": -0.04750175932441942,
+   "pass": false,
+   "n_shared": 234
+  }
+ },
+ "within_reach": [
+  "latin",
+  "italian",
+  "german",
+  "greek",
+  "old_french",
+  "italian_nv"
+ ],
+ "not_within_reach": [
+  "occitan",
+  "hebrew",
+  "arabic",
+  "latin_nv",
+  "occitan_nv",
+  "old_french_nv",
+  "german_nv"
+ ],
+ "verdict": "killed",
+ "verdict_scope": "killed applies only to the languages within reach, the whole text as one system, ciphers no harder than the matched plants",
+ "confirmation_run": false,
+ "git_commit": "3caa63c230eba8372cede7fb42084cdfeb766e30",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "seed": 408,
+ "code_sha256": {
+  "src/voynich/solvers/hard2.py": "48a411fd7e96a1a9d2fbec396bd1e9d895343f7968757045d2a64ddc026789dc",
+  "src/voynich/solvers/robust.py": "1eb7388d3923b5197731bce83e86718ab769ed9e78be96f7c982c0fe57fdd0f4",
+  "src/voynich/solvers/classes.py": "44447f552f1041237eff125d93b25a3c21fb1d8fcda82f460850114672927a4c",
+  "experiments/A4c/run.py": "ea4260932ef530984f5bd65a9ce136427db70fc78966a3217aae315fd4ac427e",
+  "experiments/A4c/build_controls.py": "10bb83cc6e4ae9c84ddcdd4d5a1773bd2fee5a14127e1fb5854e9a609bc0265a",
+  "experiments/A4c-dev/foldpair.py": "a86f9fd94731776df2293a4aa0d8da42c836bf9fd8a0a17cacae15d760aaa280",
+  "src/voynich/solvers/twopart.py": "076732729cc63b59901156e8aa2ea8230e68ce2bf4637b656dc26483e7903c31",
+  "src/voynich/units/split2.py": "757e82e117af25bb62cfc8078b29a1604aa0cbab5d51d89e5ddd0bb3bc336eea"
+ }
+}
