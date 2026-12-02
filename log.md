@@ -442,3 +442,5 @@ Meaning: the manuscript is not a Naibbe-type cipher (one or two letters per toke
 **2026-12-02 05:10Z · MODAL · A4b: 0.414 USD; cumulative actual 4.02 USD plus A4b** Ledger rows added for A3 stability (1.375) and A4b (0.414). Sum of actual cost over all job files: about 4.4 USD of 100.
 
 **2026-12-02 05:11Z · DISPATCH · A3-val: validation step for the 3 stable schemes (call 1 of at most 3 each)** Worker a4386823ee716d2b5 resumed. Key refitted on all fit pages (8 restarts x 3 seeds, best fit objective), scored on validation; nulls regenerated on the validation skeleton; L* fixed from fold 0; bootstrap over validation bifolios. Mandatory dry run first with fit fold 4 in the role of validation. PI approval up to 2 USD. Extra numbers (sign of G, gap to n-gram, nativeness) reported beside the rule, marked as not pre-registered.
+
+**2026-12-02 05:11Z · USAGE · reading 05:13Z** Weekly all-models 18 percent (baseline 13, cap 42). Fable 7 percent (cap 30). PI context 70 percent of the window; state file refreshed at 05:12Z.
