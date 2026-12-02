@@ -97,3 +97,33 @@ Question: would A4b (two-part solver) and A5 (class test) have seen a Naibbe-typ
 **Consequence.** "Killed" for A4b and A5 holds only for the easier regime (hapax share about 0.50 to 0.59). For a Naibbe-type cipher at manuscript difficulty both tests have no power, so that family is open again. The solver keeps real decoding power there (half to four fifths of letters) which the rule cannot see; the next step (A4c) is a rule and a search that work on the matched plants.
 
 Limits: one plaintext stretch and one cipher seed per plant, two folds, no spread across seeds; one way of reaching the matched numbers; edge coupling and token length are still not matched (z about -11.6 and +8 to +12). Modal 0.21 USD.
+
+## A7 — token-order test: one-token-one-word of running text excluded for Italian, Occitan, German and Hebrew; Latin open (2026-12-02)
+
+Pre-registration `prereg/A7.yaml` (commit 3d51a00). Files: `experiments/A7/`. Statistic T = bits per token that token ORDER contributes to prediction (best of token bigram and class models with 10, 20, 40 classes, against within-line shuffles), on the fit pages; real texts of each language poured into the same pages and lines (17,532 tokens). References, nulls and plants were run and the power conditions written before the manuscript was run.
+
+Decisive cell (line-edge tokens dropped, types under 5 occurrences pooled):
+
+| text | T (bits per token) |
+|---|---|
+| manuscript | 0.126 (fold 0: 0.134, fold 1: 0.118) |
+| 10 meaningless texts | -0.016 to 0.030 |
+| Latin, 5 samples | 0.100 to 0.386 |
+| Italian | 0.462 to 0.607 |
+| Occitan (4 samples) | 0.325 to 0.508 |
+| Old French | 0.248 to 0.569 |
+| German | 0.275 to 0.411 |
+| Hebrew | 0.344 to 0.713 |
+| Arabic | 0.222 to 0.493 |
+| Greek | 0.241 to 0.372 |
+| English (reference) | 0.552 to 1.210 |
+| nomenclator plants (one token per word), Latin / Italian | 0.170 / 0.546 |
+| Naibbe plants (tokens are letters), Latin / Italian | 0.090 / 0.084 |
+
+- Token order in the manuscript carries real information: 0.126 against at most 0.030 for meaningless texts.
+- By the pre-registered rule (manuscript below half of the lowest sample of the language): **excluded** as one token per word of running text for Italian, Occitan, German, Hebrew (and English). **Indeterminate** for Old French, Arabic and Greek (ratio 0.51 to 0.57; with the pooling threshold at 2, reported only, Arabic and Greek are excluded too).
+- **Latin is not testable** with this statistic: Latin word order carries so little at this size (lowest sample 0.100) that the power condition fails. The manuscript's value lies inside the range of the Latin samples. So "one token = one Latin word" is not excluded by word order.
+- The manuscript's value is also close to that of Naibbe-type plants (0.08 to 0.09), where tokens are letters and the order signal is the letter stream.
+- With line-edge tokens kept (reported), the manuscript has 0.183: only Italian, Hebrew and English are excluded.
+
+Limits: running text in normal word order; encodings that keep word identity; 5 samples per language (4 for Occitan); no interval (two folds averaged, as pre-registered). Deviations: no Catalan corpus; pooling threshold 2 only in the decisive cell; the power condition was applied before the "compatible" label, so Latin gets no verdict although its ratio is 1.26 (PI confirms this reading: a language that cannot be told from the nulls cannot be called compatible either). Modal 5.48 USD.

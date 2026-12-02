@@ -1,0 +1,353 @@
+{
+ "note": "computed before any manuscript number was read",
+ "git_commit": "5a71ac501054887ade0167ffb97053aad382669e",
+ "seed": 408,
+ "transliteration_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "cells": {
+  "drop_p2": {
+   "nulls": {
+    "null_glyph_markov": 0.011216865769014817,
+    "null_glyph_markov_r1": -0.01584022920532213,
+    "null_glyph_markov_r2": -0.00012672049692952214,
+    "null_glyph_markov_r3": 0.009498184953471434,
+    "null_line_shuffle": -0.054995712270375474,
+    "null_line_shuffle_r1": -0.004686652756554555,
+    "null_line_shuffle_r2": -0.004493559899061861,
+    "null_line_shuffle_r3": 0.012040832376356558,
+    "null_token_bag": 0.028337560601169542,
+    "null_token_bag_r1": 0.010773332658970958
+   },
+   "null_max_abs_T": 0.054995712270375474,
+   "languages": {
+    "latin": {
+     "n_samples": 5,
+     "min_T": 0.13264759321665354,
+     "median_T": 0.2232028222878224,
+     "max_T": 0.5316294404639526,
+     "T_homophone": 0.10966909319241269,
+     "testable": false
+    },
+    "italian": {
+     "n_samples": 5,
+     "min_T": 0.5388415891571041,
+     "median_T": 0.6881384484199966,
+     "max_T": 0.7225546885622545,
+     "T_homophone": 0.6963781015333996,
+     "testable": true
+    },
+    "occitan": {
+     "n_samples": 4,
+     "min_T": 0.4655817776004074,
+     "median_T": 0.5054429807328515,
+     "max_T": 0.6399631094821046,
+     "T_homophone": 0.44952737113072727,
+     "testable": true
+    },
+    "old_french": {
+     "n_samples": 5,
+     "min_T": 0.2679850353145299,
+     "median_T": 0.5373656954024391,
+     "max_T": 0.6634993435811278,
+     "T_homophone": 0.42150639955910263,
+     "testable": false
+    },
+    "german": {
+     "n_samples": 5,
+     "min_T": 0.3109888897632116,
+     "median_T": 0.38233475817366713,
+     "max_T": 0.5025982557066966,
+     "T_homophone": 0.4093357241817004,
+     "testable": true
+    },
+    "hebrew": {
+     "n_samples": 5,
+     "min_T": 0.4817266511490721,
+     "median_T": 0.5282093932276486,
+     "max_T": 0.8684595045047625,
+     "T_homophone": 0.3619434420778065,
+     "testable": true
+    },
+    "arabic": {
+     "n_samples": 5,
+     "min_T": 0.2986664856949566,
+     "median_T": 0.3969004425234539,
+     "max_T": 0.6241043434600861,
+     "T_homophone": 0.23196818492660354,
+     "testable": true
+    },
+    "greek": {
+     "n_samples": 5,
+     "min_T": 0.35346329010260247,
+     "median_T": 0.4086679581317423,
+     "max_T": 0.5066861297235512,
+     "T_homophone": 0.3672312198854617,
+     "testable": true
+    },
+    "english": {
+     "n_samples": 5,
+     "min_T": 0.6754028027838852,
+     "median_T": 0.9283091573140072,
+     "max_T": 1.314531673040928,
+     "T_homophone": 0.5689133724711914,
+     "testable": true
+    },
+    "catalan": {
+     "n_samples": 0,
+     "testable": false,
+     "reason": "no samples"
+    }
+   },
+   "plants": {
+    "plant_nomenclator_latin": {
+     "T": 0.26525877289833,
+     "threshold": 0.06632379660832677,
+     "pass": true
+    },
+    "plant_nomenclator_italian": {
+     "T": 0.6983288906019087,
+     "threshold": 0.26942079457855206,
+     "pass": true
+    },
+    "plant_naibbe_latin": {
+     "T": 0.14837553485848476,
+     "reported": true
+    },
+    "plant_naibbe_italian": {
+     "T": 0.09070942795789616,
+     "reported": true
+    }
+   },
+   "has_power": true
+  },
+  "drop_p5": {
+   "nulls": {
+    "null_glyph_markov": -0.008352263498868417,
+    "null_glyph_markov_r1": 0.0016990418448896705,
+    "null_glyph_markov_r2": -0.006239390937597289,
+    "null_glyph_markov_r3": -0.006279856331003142,
+    "null_line_shuffle": 0.006947315187424863,
+    "null_line_shuffle_r1": 0.02580795431578764,
+    "null_line_shuffle_r2": -0.0029448947923578217,
+    "null_line_shuffle_r3": 0.01212698692310088,
+    "null_token_bag": 0.02950396302141689,
+    "null_token_bag_r1": -0.01643413559791318
+   },
+   "null_max_abs_T": 0.02950396302141689,
+   "languages": {
+    "latin": {
+     "n_samples": 5,
+     "min_T": 0.1001671608960133,
+     "median_T": 0.18409042973425294,
+     "max_T": 0.3857924889416062,
+     "T_homophone": 0.08491927496438834,
+     "testable": false
+    },
+    "italian": {
+     "n_samples": 5,
+     "min_T": 0.4619457665881077,
+     "median_T": 0.5658147268577904,
+     "max_T": 0.6068610110320258,
+     "T_homophone": 0.5246292821589584,
+     "testable": true
+    },
+    "occitan": {
+     "n_samples": 4,
+     "min_T": 0.3249436779519108,
+     "median_T": 0.3772050298908056,
+     "max_T": 0.5084662374482187,
+     "T_homophone": 0.32198275956392,
+     "testable": true
+    },
+    "old_french": {
+     "n_samples": 5,
+     "min_T": 0.24782400392335058,
+     "median_T": 0.39729109442283894,
+     "max_T": 0.5692231325151762,
+     "T_homophone": 0.2804809076785393,
+     "testable": true
+    },
+    "german": {
+     "n_samples": 5,
+     "min_T": 0.2753292825715432,
+     "median_T": 0.3223134932755305,
+     "max_T": 0.41131067816338707,
+     "T_homophone": 0.31639473684592856,
+     "testable": true
+    },
+    "hebrew": {
+     "n_samples": 5,
+     "min_T": 0.344022734997119,
+     "median_T": 0.3627634963339834,
+     "max_T": 0.7134479585602378,
+     "T_homophone": 0.2435834248125217,
+     "testable": true
+    },
+    "arabic": {
+     "n_samples": 5,
+     "min_T": 0.2221000348616302,
+     "median_T": 0.25847256269666996,
+     "max_T": 0.49257547151228964,
+     "T_homophone": 0.16544497778211742,
+     "testable": true
+    },
+    "greek": {
+     "n_samples": 5,
+     "min_T": 0.24118983817699702,
+     "median_T": 0.3011981459798694,
+     "max_T": 0.3723742507960619,
+     "T_homophone": 0.2587035449122559,
+     "testable": true
+    },
+    "english": {
+     "n_samples": 5,
+     "min_T": 0.5517989193686526,
+     "median_T": 0.7785560687197006,
+     "max_T": 1.2101872762199175,
+     "T_homophone": 0.43577431157544444,
+     "testable": true
+    },
+    "catalan": {
+     "n_samples": 0,
+     "testable": false,
+     "reason": "no samples"
+    }
+   },
+   "plants": {
+    "plant_nomenclator_latin": {
+     "T": 0.17022273802387078,
+     "threshold": 0.05008358044800665,
+     "pass": true
+    },
+    "plant_nomenclator_italian": {
+     "T": 0.5458372656481512,
+     "threshold": 0.23097288329405385,
+     "pass": true
+    },
+    "plant_naibbe_latin": {
+     "T": 0.08990146863496529,
+     "reported": true
+    },
+    "plant_naibbe_italian": {
+     "T": 0.0836123734394687,
+     "reported": true
+    }
+   },
+   "has_power": true
+  },
+  "keep_p5": {
+   "nulls": {
+    "null_glyph_markov": 0.009082954703414803,
+    "null_glyph_markov_r1": -0.005473833574241915,
+    "null_glyph_markov_r2": -0.016620967047829005,
+    "null_glyph_markov_r3": -0.011435690829066925,
+    "null_line_shuffle": 0.02912959675405391,
+    "null_line_shuffle_r1": 0.018390969936327828,
+    "null_line_shuffle_r2": -0.014943370513539556,
+    "null_line_shuffle_r3": -0.011919566033510964,
+    "null_token_bag": 0.019625113082633483,
+    "null_token_bag_r1": 0.016164963580227898
+   },
+   "null_max_abs_T": 0.02912959675405391,
+   "languages": {
+    "latin": {
+     "n_samples": 5,
+     "min_T": 0.12201770383951871,
+     "median_T": 0.19584089366971424,
+     "max_T": 0.45589120626819124,
+     "T_homophone": 0.10034720806264508,
+     "testable": false
+    },
+    "italian": {
+     "n_samples": 5,
+     "min_T": 0.5436828319258211,
+     "median_T": 0.6503662893595732,
+     "max_T": 0.689662113582961,
+     "T_homophone": 0.6265795420835971,
+     "testable": true
+    },
+    "occitan": {
+     "n_samples": 4,
+     "min_T": 0.3629199464067425,
+     "median_T": 0.43061803606698934,
+     "max_T": 0.5747442173101525,
+     "T_homophone": 0.3560079369042666,
+     "testable": true
+    },
+    "old_french": {
+     "n_samples": 5,
+     "min_T": 0.27616822017136755,
+     "median_T": 0.5336298923526073,
+     "max_T": 0.6453253370685785,
+     "T_homophone": 0.39781013130703036,
+     "testable": true
+    },
+    "german": {
+     "n_samples": 5,
+     "min_T": 0.35829368986012256,
+     "median_T": 0.39346440437654406,
+     "max_T": 0.5004761477421145,
+     "T_homophone": 0.3779708676723308,
+     "testable": true
+    },
+    "hebrew": {
+     "n_samples": 5,
+     "min_T": 0.38484992193363876,
+     "median_T": 0.44427583731523557,
+     "max_T": 0.9080725175919757,
+     "T_homophone": 0.291240797765008,
+     "testable": true
+    },
+    "arabic": {
+     "n_samples": 5,
+     "min_T": 0.21783492591548903,
+     "median_T": 0.3259823612965542,
+     "max_T": 0.5636311839391799,
+     "T_homophone": 0.17383384736024654,
+     "testable": true
+    },
+    "greek": {
+     "n_samples": 5,
+     "min_T": 0.30807491760586636,
+     "median_T": 0.3601035906994636,
+     "max_T": 0.4140020234311095,
+     "T_homophone": 0.3155287137661227,
+     "testable": true
+    },
+    "english": {
+     "n_samples": 5,
+     "min_T": 0.6298825687253249,
+     "median_T": 0.8748623673208229,
+     "max_T": 1.3494100217680245,
+     "T_homophone": 0.5229302036436483,
+     "testable": true
+    },
+    "catalan": {
+     "n_samples": 0,
+     "testable": false,
+     "reason": "no samples"
+    }
+   },
+   "plants": {
+    "plant_nomenclator_latin": {
+     "T": 0.1938826740600672,
+     "threshold": 0.061008851919759355,
+     "pass": true
+    },
+    "plant_nomenclator_italian": {
+     "T": 0.6133403874416246,
+     "threshold": 0.27184141596291056,
+     "pass": true
+    },
+    "plant_naibbe_latin": {
+     "T": 0.13312244448388633,
+     "reported": true
+    },
+    "plant_naibbe_italian": {
+     "T": 0.13386071730383575,
+     "reported": true
+    }
+   },
+   "has_power": true
+  }
+ }
+}

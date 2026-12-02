@@ -1,0 +1,19 @@
+{"job": "A7-manuscript-p5-084139", "n": 36}
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-aaU3yLccceeptNzhX1ytF1
+✓ Created objects.
+├── ✓ Uploaded PythonPackage:voynich
+└── ✓ Created Function invoke.
+[modal-client] 2026-12-02T07:43:21+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.69, time_since_heartbeat_success=61.69, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:43:26+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.26, time_since_heartbeat_success=62.26, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:43:33+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.61, time_since_heartbeat_success=61.61, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:43:36+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.19, time_since_heartbeat_success=62.19, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:43:37+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.98, time_since_heartbeat_success=61.98, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:43:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.06, time_since_heartbeat_success=62.06, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:44:06+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.92, time_since_heartbeat_success=61.92, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:44:10+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.12, time_since_heartbeat_success=62.12, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T07:44:28+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.11, time_since_heartbeat_success=124.37, error=ConnectionError('Deadline exceeded'))
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-aaU3yLccceeptNzhX1ytF1
+{'ok': 36}

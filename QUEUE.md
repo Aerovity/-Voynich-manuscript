@@ -37,9 +37,11 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A5-dev | A5 | cryptanalyst | Language-free homophone merging (class induction, dialect-tied), plants and nulls only | done: classes recovered at purity 0.96 to 1.00, also on German and English plants |
 | A5-run | A5 | cryptanalyst | Class-structure test on the manuscript (`prereg/A5.yaml`, step 1), controls first | done: killed (controls 12 of 12; manuscript inside the null range; token order adds nothing) |
 | A6-dev | A6 | cryptanalyst | Word-internal cipher (position tables), solver developed on plants and nulls only | done (partial): spaced order-4 model reads 10 of 12 plants, order-3 is not identifiable; plants far from the manuscript; manuscript NOT run (see log.md 06:58Z) |
-| P-hard | A4b, A5 | cryptanalyst | Power of A4b and A5 on Naibbe-type plants as hard as the manuscript (hapax share), plants only | running |
-| A7 | A7 | statistician | Token-order test (`prereg/A7.yaml`): bits per token that token order contributes, manuscript against real texts of 10 languages on the same skeleton; covers every cipher with one token per word | running |
-| A8 | A8 | cryptanalyst | Lexicon-and-channel decoder (token = word through a position-dependent letter-to-glyph-string channel, with deletions): only for languages A7 leaves compatible; plants first | waits for A7 |
+| P-hard | A4b, A5 | cryptanalyst | Power of A4b and A5 on Naibbe-type plants as hard as the manuscript, plants only | done: NO power on matched plants; A4b and A5 verdicts narrowed to the easier regime |
+| A7 | A7 | statistician | Token-order test (`prereg/A7.yaml`) | done: one token per word of running text excluded for Italian, Occitan, German, Hebrew; indeterminate for Old French, Arabic, Greek; Latin not testable |
+| A4c-dev | A4c | cryptanalyst | Solver and decision rule for Naibbe-type plants matched to the manuscript, plants and nulls only | round 1 done (only split-half key agreement separates; Italian yes, Latin no); round 2 running |
+| A4c-run | A4c | modal-runner | Manuscript test with the rule of A4c-dev (`prereg/A4c.yaml` to be written) | waits for A4c-dev |
+| A8 | A8 | cryptanalyst | Lexicon-and-channel decoder for Latin (unit-free, position-dependent, with deletions) | deferred: no testable language is compatible in A7; only if budget remains after A4c |
 | A9 | A9 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | todo, survivors only |
 | W4 | W4 | red-team, replicator | Review and replication of anything that shows life; locked test | todo |
 | W5 | W5 | PI | Short report; if a key survives: key file, `translate.py`, decoded book | todo |

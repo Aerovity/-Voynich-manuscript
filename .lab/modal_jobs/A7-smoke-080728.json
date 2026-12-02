@@ -1,0 +1,49 @@
+{
+  "job_id": "A7-smoke-080728",
+  "hypothesis_id": "A7",
+  "fn": "voynich.modal_jobs.a7_order:run_one",
+  "status": "done",
+  "gpu": "none",
+  "cores": 1.0,
+  "mem_gib": 2.0,
+  "timeout_s": 300,
+  "max_containers": 2,
+  "containers": 2,
+  "scaledown_window_s": 5,
+  "preemptible": true,
+  "region": null,
+  "n_inputs": 2,
+  "smoke_inputs": 2,
+  "est_seconds_per_input": 120,
+  "est_usd_initial": 0.007069,
+  "est_usd": 0.007069,
+  "tier": "auto",
+  "approved_by": "PI",
+  "justification": "A7, prereg/A7.yaml, PI pre-approval up to 8 USD (task brief)",
+  "cumulative_before_usd": 9.654543,
+  "extra_pip": [
+    "numba==0.68.1",
+    "llvmlite==0.50.0"
+  ],
+  "local_files": {},
+  "start": "2026-12-02T07:07:29Z",
+  "end": "2026-12-02T07:07:59Z",
+  "wall_clock_s": 30.006,
+  "containers_used": 2,
+  "actual_usd": 0.000658,
+  "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+  "upper_bound_usd": 0.001053,
+  "result_path": "experiments/A7/modal/A7-smoke-080728/results.json",
+  "modal_app_id": "ap-lRtYmrCQgwbKDGyyqho24J",
+  "git_commit": "02f43d5b08e7ac135a5b1fc72fa517a0aa2126e9",
+  "error": null,
+  "smoke": {
+    "wall_clock_s": 16.438,
+    "max_seconds_per_input": 9.1942,
+    "errors": []
+  },
+  "container_seconds": {
+    "ta-01M8TS9DXBG6QDHXX87SFDK22R": 18.207,
+    "ta-01M8TS9ERQJ51EZGJWRVG0H2MR": 19.335
+  }
+}
