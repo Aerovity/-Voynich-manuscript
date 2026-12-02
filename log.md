@@ -175,3 +175,13 @@ Prereg given: prereg/A2.yaml at d76f551. FIT split only. Six workers now running
 **2026-12-02 02:25Z · DECISION · A1 pre-registered; docs updated** prereg/A1.yaml committed at ab31214 before any A-to-B mapping was computed. One-to-one glyph keys only (a many-to-one map lowers entropy by merging glyphs and would prove nothing). Metric: closure = share of the A-B cross-entropy gap removed on held-out B pages. Controls: relabelled-A plant (10 permutations), within-line shuffle, unrelated source (Latin), related-not-substituted (Italian onto Latin). Validation calls: planned 1, max 3.
 A1 needs no solver from W2-s (about 25 glyphs: swap annealing inside the leaf), so it goes out as soon as a worker slot frees (cap 6).
 docs/ATTACK_PLAN.md rows A1 and A2 rewritten to match the pre-registrations; QUEUE.md rebuilt.
+
+**2026-12-02 02:26Z · RETURN · W2-u unit schemes** Agent a0a327ed5d800ff4a: 88,709 tokens, 20 tool calls, about 10.5 min. Report received.
+UnitScheme(view, grouping none|bpe:k|slots|mdl:n, spaces unit|drop|drop_uncertain|mark, nulls none|line_initial|para_initial|units:a+b, order as_written|reverse_tokens|reverse_lines, scope) with fit / apply / to_ints; frozen, JSON round trip, stable scheme_id.
+Slot grammar PREFIX* CORE* VOWEL* FINAL*: 78.1 percent of fit tokens parse in one cycle (A 79.9, B 76.3; reversed tokens 30.5).
+Scheme table on FIT (50 schemes + 6 language rows): no scheme is close to the language rows. Every manuscript stream has 88 or more unit types (languages 21 to 25) and excess adjacent MI 0.73 to 1.79 bits (languages 0.49 to 0.84). Nearest full-scope as-written scheme: composite bpe16 (z-distance 2.85). Descriptive only.
+Degenerate: atomic slots = composite slots; reverse_lines changes nothing but h2 by under 0.02; drop_uncertain close to unit. About half of unit types are hapax even at glyph level (rare glyph codes): worker suggests a "pool rare glyphs" option, not built.
+Files: src/voynich/units/{scheme,describe,__init__}.py, tests/test_units_scheme.py, experiments/W2-u/{scheme_table.json, scheme_table.md, states/, worklog.md}.
+
+**2026-12-02 02:26Z · VERIFY · W2-u accepted** PI checks: uv run pytest -q tests/test_units_scheme.py -> 54 passed. PI re-ran composite bpe:32 on fit with all locus kinds: 2,761 lines, 62,802 units, 183 types; the worker's paragraph-only row has 56,348 units and 167 types, consistent with a subset.
+PI note for A3: glyph-level streams carry about 100 unit types because rare glyph codes are kept as separate units. A homophonic key over 100 to 170 units against 22 to 25 letters has a large flexibility cost; A3 should include a "pool rare units" option (units under a frequency floor map to one symbol or are skipped), decided in the A3 pre-registration.
