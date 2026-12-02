@@ -177,8 +177,8 @@ def build_dense(lines: Sequence[str], alphabet: str, order: int, spaced: bool,
     idx = {c: i for i, c in enumerate(alphabet)}
     if spaced:
         idx[" "] = K
-    top = np.zeros(S ** order, dtype=np.float64)
     uni = np.zeros(S, dtype=np.float64)
+    codes = []
     for ln in lines:
         if not spaced:
             ln = ln.replace(" ", "")
@@ -191,7 +191,9 @@ def build_dense(lines: Sequence[str], alphabet: str, order: int, spaced: bool,
         code = np.zeros(len(w), dtype=np.int64)
         for j in range(order):
             code = code * S + w[:, j]
-        top += np.bincount(code, minlength=S ** order)
+        codes.append(code)
+    top = np.bincount(np.concatenate(codes) if codes else np.zeros(0, np.int64),
+                      minlength=S ** order).astype(np.float64)
     # counts per order: top for the highest order, continuation counts below
     levels: dict[int, np.ndarray] = {order: top.reshape((S,) * order)}
     for k in range(order - 1, 0, -1):

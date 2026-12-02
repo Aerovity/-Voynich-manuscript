@@ -1,0 +1,11 @@
+latin.spaced.o4.npz: S=25 heldout=2.276 bits/sym (490.1s)
+latin.nospace.o3.npz: S=24 heldout=3.084 bits/sym (18.9s)
+latin.nospace.o4.npz: S=24 heldout=2.664 bits/sym (312.8s)
+occitan.spaced.o4.npz: S=25 heldout=2.363 bits/sym (38.6s)
+occitan.nospace.o3.npz: S=24 heldout=3.082 bits/sym (4.1s)
+occitan.nospace.o4.npz: S=24 heldout=2.790 bits/sym (34.1s)
+old_french.spaced.o3.npz: S=26 heldout=2.770 bits/sym (6.5s)
+old_french.spaced.o4.npz: S=26 heldout=2.427 bits/sym (116.8s)
+old_french.nospace.o3.npz: S=25 heldout=3.150 bits/sym (5.5s)
+old_french.nospace.o4.npz: S=25 heldout=2.873 bits/sym (96.6s)
+exit=0

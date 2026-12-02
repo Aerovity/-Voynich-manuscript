@@ -57,3 +57,10 @@ calibration task; no hypothesis is scored on the manuscript).
 
 ## Errors / abandoned
 - Scratchpad path in the environment text did not exist for bash; benchmark scripts kept in experiments/W2-s.
+
+## build_all (run 1)
+- Took 76 min single-process (over the 5-min local rule; I did not anticipate it). Cause: a per-line
+  `np.bincount(minlength=S**4)` allocation in `build_dense`. Fixed afterwards (one bincount over all codes);
+  the 34 tensors already written are unaffected (same counts). Held-out bits/sym (o4, spaced): english 2.05,
+  italian 2.10, greek 2.22, latin 2.28, occitan 2.36, old_french 2.43, german 2.53, hebrew 2.55; arabic o4 nospace 2.95.
+- Full suite: `uv run pytest -q` -> all passed (504 other tests + 10 solver tests).
