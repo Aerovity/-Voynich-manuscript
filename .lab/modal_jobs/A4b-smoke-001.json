@@ -1,0 +1,62 @@
+{
+  "job_id": "A4b-smoke-001",
+  "hypothesis_id": "A4b",
+  "fn": "voynich.solvers.robust:run_one",
+  "status": "done",
+  "gpu": "none",
+  "cores": 1.0,
+  "mem_gib": 2.0,
+  "timeout_s": 150,
+  "max_containers": 1,
+  "containers": 1,
+  "scaledown_window_s": 5,
+  "preemptible": true,
+  "region": null,
+  "n_inputs": 1,
+  "smoke_inputs": 1,
+  "est_seconds_per_input": 90,
+  "est_usd_initial": 0.00285,
+  "est_usd": 0.00285,
+  "tier": "auto",
+  "approved_by": null,
+  "justification": null,
+  "cumulative_before_usd": 5.175625,
+  "extra_pip": [
+    "numba==0.68.1",
+    "llvmlite==0.50.0"
+  ],
+  "local_files": {
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\arabic.nospace.o3.npz": "/data/arabic.nospace.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\german.nospace-novowel.o3.npz": "/data/german.nospace-novowel.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\german.nospace.o3.npz": "/data/german.nospace.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\greek.nospace.o3.npz": "/data/greek.nospace.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\hebrew.nospace.o3.npz": "/data/hebrew.nospace.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\italian.nospace-novowel.o3.npz": "/data/italian.nospace-novowel.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\italian.nospace.o3.npz": "/data/italian.nospace.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\latin.nospace-novowel.o3.npz": "/data/latin.nospace-novowel.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\latin.nospace.o3.npz": "/data/latin.nospace.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\occitan.nospace-novowel.o3.npz": "/data/occitan.nospace-novowel.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\occitan.nospace.o3.npz": "/data/occitan.nospace.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\old_french.nospace-novowel.o3.npz": "/data/old_french.nospace-novowel.o3.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\old_french.nospace.o3.npz": "/data/old_french.nospace.o3.npz"
+  },
+  "start": "2026-12-02T04:53:33Z",
+  "end": "2026-12-02T04:54:11Z",
+  "wall_clock_s": 37.854,
+  "containers_used": 1,
+  "actual_usd": 0.000397,
+  "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+  "upper_bound_usd": 0.000664,
+  "result_path": "experiments/A4b/modal/A4b-smoke-001/results.json",
+  "modal_app_id": "ap-7vkPUqA3qU1ImlRhZ83WP5",
+  "git_commit": "d3652d2e49509bb6c9f285cb339b25d6002220c7",
+  "error": null,
+  "smoke": {
+    "wall_clock_s": 19.799,
+    "max_seconds_per_input": 11.8585,
+    "errors": []
+  },
+  "container_seconds": {
+    "ta-01M8THMASGST3EY3V22C0H52MR": 22.614
+  }
+}

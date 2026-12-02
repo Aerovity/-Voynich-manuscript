@@ -4,3 +4,4 @@ W1-f-smoke,W1-f,none,2,0.001294,0.000343,2026-12-02T01:58Z,2026-12-02T01:59Z,aut
 A4-controls(6 jobs),A4,none,50,0.181586,0.157776,2026-12-02T04:12Z,2026-12-02T04:25Z,PI,experiments/A4/results/run_manifest.json
 A3-screen(5 jobs),A3,none,100,0.361895,2.013243,2026-12-02T04:03Z,2026-12-02T04:37Z,PI,experiments/A3/results/run_manifest.json
 A4-search(2 jobs),A4,none,30,0.06,0.056197,2026-12-02T04:42Z,2026-12-02T04:50Z,auto(<$3),experiments/A4-search/accept_table.json
+A3-stability(folds 1-4),A3,none,100,1.2,1.375407,2026-12-02T04:45Z,2026-12-02T05:07Z,PI,experiments/A3/results/run_manifest_stability.json

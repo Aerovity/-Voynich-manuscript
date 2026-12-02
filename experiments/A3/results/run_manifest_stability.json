@@ -1,0 +1,146 @@
+{
+ "prereg": "prereg/A3.yaml (stability)",
+ "schemes": "experiments/A3/results/stability_schemes.json",
+ "n_schemes": 20,
+ "n_models": 15,
+ "texts": [
+  "ms_fit",
+  "null_glyph_markov",
+  "null_glyph_markov_r1",
+  "null_glyph_markov_r2",
+  "null_glyph_markov_r3",
+  "null_line_shuffle",
+  "null_line_shuffle_r1",
+  "null_line_shuffle_r2",
+  "null_line_shuffle_r3",
+  "null_token_bag",
+  "null_token_bag_r1"
+ ],
+ "seed": 408,
+ "restarts": 8,
+ "controls": false,
+ "git_commit": "056191ba3742851f7585caa59088cfd71108ed69",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "expected_solves_total": 13200,
+ "done_solves_total": 13200,
+ "folds": {
+  "1": {
+   "expected_solves": 3300,
+   "done_solves": 3300,
+   "missing_solves": 0,
+   "input_files_with_truncation": 0,
+   "failed_inputs": 0,
+   "mean_seconds_per_solve": 5.7821806060606065,
+   "jobs": [
+    {
+     "job_id": "A3-stab-f1-b01",
+     "status": "done",
+     "n_inputs": 188,
+     "est_usd": 0.108074,
+     "est_usd_initial": 0.612576,
+     "actual_usd": 0.33876,
+     "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+     "upper_bound_usd": 0.657438,
+     "wall_clock_s": 400.145,
+     "containers_used": 100,
+     "modal_app_id": "ap-YYSnfF5tveR1XdNCk9r0Rb",
+     "error": null,
+     "start": "2026-12-02T04:47:52Z",
+     "end": "2026-12-02T04:54:40Z"
+    }
+   ],
+   "cost_usd": 0.3388,
+   "table": "experiments/A3/results/screen_fold1.jsonl"
+  },
+  "2": {
+   "expected_solves": 3300,
+   "done_solves": 3300,
+   "missing_solves": 0,
+   "input_files_with_truncation": 0,
+   "failed_inputs": 0,
+   "mean_seconds_per_solve": 6.19818696969697,
+   "jobs": [
+    {
+     "job_id": "A3-stab-f2-b01",
+     "status": "done",
+     "n_inputs": 188,
+     "est_usd": 0.105424,
+     "est_usd_initial": 0.612576,
+     "actual_usd": 0.360323,
+     "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+     "upper_bound_usd": 0.712016,
+     "wall_clock_s": 433.363,
+     "containers_used": 100,
+     "modal_app_id": "ap-5Y5tQmTOKYOJQqRN9o7Foq",
+     "error": null,
+     "start": "2026-12-02T04:53:12Z",
+     "end": "2026-12-02T05:00:31Z"
+    }
+   ],
+   "cost_usd": 0.3603,
+   "table": "experiments/A3/results/screen_fold2.jsonl"
+  },
+  "3": {
+   "expected_solves": 3300,
+   "done_solves": 3300,
+   "missing_solves": 0,
+   "input_files_with_truncation": 0,
+   "failed_inputs": 0,
+   "mean_seconds_per_solve": 5.764395454545455,
+   "jobs": [
+    {
+     "job_id": "A3-stab-f3-b01",
+     "status": "done",
+     "n_inputs": 188,
+     "est_usd": 0.104449,
+     "est_usd_initial": 0.612576,
+     "actual_usd": 0.337183,
+     "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+     "upper_bound_usd": 0.656701,
+     "wall_clock_s": 399.696,
+     "containers_used": 100,
+     "modal_app_id": "ap-iOurKLCeoAuUELX6wFkIGd",
+     "error": null,
+     "start": "2026-12-02T04:59:10Z",
+     "end": "2026-12-02T05:05:52Z"
+    }
+   ],
+   "cost_usd": 0.3372,
+   "table": "experiments/A3/results/screen_fold3.jsonl"
+  },
+  "4": {
+   "expected_solves": 3300,
+   "done_solves": 3300,
+   "missing_solves": 0,
+   "input_files_with_truncation": 0,
+   "failed_inputs": 0,
+   "mean_seconds_per_solve": 5.794692424242425,
+   "jobs": [
+    {
+     "job_id": "A3-stab-f4-b01",
+     "status": "done",
+     "n_inputs": 188,
+     "est_usd": 0.104796,
+     "est_usd_initial": 0.612576,
+     "actual_usd": 0.339141,
+     "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+     "upper_bound_usd": 0.646656,
+     "wall_clock_s": 393.582,
+     "containers_used": 100,
+     "modal_app_id": "ap-GaGRe5pTbkqsRy0ub5A9f0",
+     "error": null,
+     "start": "2026-12-02T05:01:15Z",
+     "end": "2026-12-02T05:07:51Z"
+    }
+   ],
+   "cost_usd": 0.3391,
+   "table": "experiments/A3/results/screen_fold4.jsonl"
+  }
+ },
+ "task_cost_usd": 1.3754,
+ "approval": "PI up to 5 USD, log.md 2026-12-02 04:40Z",
+ "collected": "2026-12-02T05:08:07Z"
+}

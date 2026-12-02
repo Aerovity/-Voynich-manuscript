@@ -164,6 +164,10 @@ def main() -> None:
     ap.add_argument("--fold", type=int, default=0)
     ap.add_argument("--texts", default="", help="comma-separated text names; a trailing * matches a prefix (e.g. plant_*)")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--schemes", default="", help="optional JSON file with a 'schemes' list of {a3_scheme} "
+                    "(e.g. experiments/A3/results/stability_schemes.json): only their unit streams are built")
+    ap.add_argument("--max-seconds", type=float, default=270.0,
+                    help="stop submitting/collecting after this many seconds; re-run to finish (files are skipped)")
     a = ap.parse_args()
     t0 = time.time()
     fit_pages = load_pages("fit")
@@ -177,11 +181,29 @@ def main() -> None:
     dh = data_hashes()
     meta = {"seed": SEED, "git_commit": _git_commit(), "data_hashes": dh}
     schemes = a3_schemes()
-    uniq = {s["scheme_id"]: s["unit_scheme"] for s in schemes}
+    if a.schemes:
+        want = {x["a3_scheme"] for x in json.loads((ROOT / a.schemes).read_text(encoding="utf-8"))["schemes"]}
+        unknown = want - {s["a3_scheme"] for s in schemes}
+        if unknown:
+            raise SystemExit(f"unknown A3 schemes {sorted(unknown)}")
+        uniq = {s["scheme_id"]: s["unit_scheme"] for s in schemes if s["a3_scheme"] in want}
+    else:
+        uniq = {s["scheme_id"]: s["unit_scheme"] for s in schemes}
     jobs = [(t, None if p is None else str(p), us, a.fold, meta) for t, p in texts.items() for us in uniq.values()]
     print(f"{len(texts)} texts x {len(uniq)} unit schemes = {len(jobs)} files (fold {a.fold})", flush=True)
-    with ProcessPoolExecutor(max_workers=a.workers) as ex:
-        rows = list(ex.map(make_one, *zip(*jobs), chunksize=4))
+    from concurrent.futures import as_completed
+    rows, timed_out = [], False
+    ex = ProcessPoolExecutor(max_workers=min(a.workers, 4))
+    futs = [ex.submit(make_one, *j) for j in jobs]
+    for f in as_completed(futs):
+        rows.append(f.result())
+        if time.time() - t0 > a.max_seconds:
+            timed_out = True
+            break
+    ex.shutdown(wait=True, cancel_futures=True)
+    rows += [f.result() for f in futs if f.done() and not f.cancelled() and f.result() not in rows]
+    if timed_out:
+        print(f"TIME LIMIT {a.max_seconds}s reached: {len(rows)}/{len(jobs)} files; re-run to finish", flush=True)
     # merge into the index (entries of other texts/folds are kept)
     idx = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {"entries": []}
     new = {(r["text"], r["scheme_id"], r["fold"]): r for r in rows}

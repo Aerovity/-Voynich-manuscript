@@ -49,6 +49,29 @@ JUSTIFICATION = ("A3 screening grid, prereg/A3.yaml, PI approval up to 25 USD lo
 CORES, MEM_GIB = 1.0, 1.5
 EXTRA_PIP = ("numba==0.68.1", "llvmlite==0.50.0")
 DEADLINE_S, TIMEOUT_S = 3000, 3600
+# --fold k (k > 0): stability re-run (prereg/A3.yaml) on the 20 schemes of results/stability_schemes.json,
+# separate raw dir / table / keys / job ids / cost cap; fold-0 files are never touched.
+JOB_PREFIX = "A3-screen-"
+COST_CAP, COST_HARD = TASK_CAP_USD, 25.0
+STAB_SCHEMES = RES / "stability_schemes.json"
+STAB_JUSTIFICATION = "A3 stability re-run, prereg/A3.yaml, PI approval logged in log.md 2026-12-02 04:40Z"
+
+
+def configure(fold: int) -> None:
+    global FOLD, RAW, KEYS, TABLE, MANIFEST, JOB_PREFIX, COST_CAP, COST_HARD, JUSTIFICATION
+    FOLD = int(fold)
+    if FOLD == 0:
+        return
+    RAW = RES / f"raw_fold{FOLD}"
+    KEYS = RES / f"keys_fold{FOLD}"
+    TABLE = RES / f"screen_fold{FOLD}.jsonl"
+    MANIFEST = RES / f"run_manifest_fold{FOLD}.json"
+    JOB_PREFIX = f"A3-stab-f{FOLD}-"
+    COST_CAP, COST_HARD = 4.5, 5.0
+    JUSTIFICATION = STAB_JUSTIFICATION
+
+
+_IDX_CACHE: dict = {}
 
 
 def _load(p: Path):
@@ -65,6 +88,11 @@ def _dump(p: Path, obj, indent=None) -> None:
 def cells_by_scheme() -> dict[str, list[dict]]:
     cells = _load(A3 / "cells.json")["cells"]
     assert len(cells) == 1080
+    if FOLD != 0:
+        want = {x["a3_scheme"] for x in _load(STAB_SCHEMES)["schemes"]}
+        assert len(want) == 20
+        cells = [c for c in cells if c["a3_scheme"] in want]
+        assert len(cells) == 300
     out = defaultdict(list)
     for c in cells:
         out[c["scheme_id"]].append(c)
@@ -72,8 +100,10 @@ def cells_by_scheme() -> dict[str, list[dict]]:
 
 
 def index_entries() -> dict[tuple[str, str], dict]:
-    idx = _load(A3 / "inputs_index.json")
-    return {(e["text"], e["scheme_id"]): e for e in idx["entries"] if e["fold"] == FOLD}
+    if FOLD not in _IDX_CACHE:
+        idx = _load(A3 / "inputs_index.json")
+        _IDX_CACHE[FOLD] = {(e["text"], e["scheme_id"]): e for e in idx["entries"] if e["fold"] == FOLD}
+    return _IDX_CACHE[FOLD]
 
 
 def all_texts() -> list[str]:
@@ -155,7 +185,7 @@ def ingest_result(res: dict, job_id: str) -> str:
 
 def ingest_all() -> dict:
     stats = defaultdict(int)
-    for rp in sorted((A3 / "modal").glob("A3-screen-*/results.json")):
+    for rp in sorted((A3 / "modal").glob(f"{JOB_PREFIX}*/results.json")):
         job_id = rp.parent.name
         marker = RAW / "_ingested" / f"{job_id}.done"
         if marker.exists():
@@ -177,7 +207,8 @@ def task_jobs() -> list[dict]:
     out = []
     for p in sorted(JOBS_DIR.glob("A3-*.json")):
         j = _load(p)
-        if j.get("hypothesis_id") == "A3":
+        if j.get("hypothesis_id") == "A3" and (j["job_id"].startswith(JOB_PREFIX) or
+                                                 (FOLD == 0 and j["job_id"].startswith("A3-smoke"))):
             out.append({k: j.get(k) for k in ("job_id", "status", "n_inputs", "est_usd", "est_usd_initial",
                                                "actual_usd", "actual_basis", "upper_bound_usd", "wall_clock_s",
                                                "containers_used", "modal_app_id", "error", "start", "end")})
@@ -251,8 +282,8 @@ def cmd_price(a) -> None:
 def cmd_run(a) -> None:
     from voynich.modal_jobs import runner
     spent = task_cost()
-    if spent > TASK_CAP_USD:
-        raise SystemExit(f"task cost so far {spent:.2f} USD > {TASK_CAP_USD}: no new batch")
+    if spent > COST_CAP:
+        raise SystemExit(f"task cost so far {spent:.2f} USD > {COST_CAP}: no new batch")
     texts = [t.strip() for t in a.texts.split(",") if t.strip()]
     known = set(all_texts())
     bad = [t for t in texts if t not in known]
@@ -270,11 +301,11 @@ def cmd_run(a) -> None:
     probe = make_input(pend[0][0], pend[0][1], pend[0][2][:1], refs, restarts=1, deadline=60, probe=True)
     n_cells = sum(len(m) for _, _, m in pend)
     plan = _plan_cost(len(inputs) + 1, n_cells / len(inputs), a.spi, a.max_containers)
-    job_id = f"A3-screen-{a.batch}"
+    job_id = f"{JOB_PREFIX}{a.batch}"
     print(json.dumps({"job_id": job_id, "texts": texts, "solves": n_cells, **plan,
                       "task_cost_before": round(spent, 4)}), flush=True)
-    if spent + plan["est_usd"] > 25.0:
-        raise SystemExit("planned batch would take the task above 25 USD: not launched")
+    if spent + plan["est_usd"] > COST_HARD:
+        raise SystemExit(f"planned batch would take the task above {COST_HARD} USD: not launched")
     res = runner.run_map(job_id, "A3", FN, [probe] + inputs, cores=CORES, mem_gib=MEM_GIB, timeout_s=TIMEOUT_S,
                          max_containers=min(a.max_containers, len(inputs) + 1),
                          est_seconds_per_input=plan["est_seconds_per_input"],
@@ -337,12 +368,13 @@ def cmd_collect(_a) -> None:
                         fk.write(json.dumps(k) + "\n")
     TABLE.with_suffix(".tmp").replace(TABLE)
     jobs = task_jobs()
-    failed = sum(int(j["status"] == "failed") for j in jobs if j["job_id"].startswith("A3-screen"))
+    failed = sum(int(j["status"] == "failed") for j in jobs if j["job_id"].startswith(JOB_PREFIX))
+    n_cells_grid = sum(len(v) for v in cbs.values())
     man = {"prereg": "prereg/A3.yaml", "fold": FOLD, "seed": SEED, "restarts": 8, "controls": False,
            "git_commit": _git_head(), "data_hashes": hashes,
            "inputs_index": "experiments/A3/inputs_index.json", "cells": "experiments/A3/cells.json",
-           "expected_solves": 1080 * len(texts), "expected_texts": len(texts), "done_solves": n_rows,
-           "missing_solves": 1080 * len(texts) - n_rows, "input_files_with_truncation": n_trunc_files,
+           "expected_solves": n_cells_grid * len(texts), "expected_texts": len(texts), "done_solves": n_rows,
+           "missing_solves": n_cells_grid * len(texts) - n_rows, "texts": texts, "input_files_with_truncation": n_trunc_files,
            "failed_inputs_last_ingest": st.get("failed", 0), "jobs_failed_status": failed,
            "mean_seconds_per_solve": (sum(secs) / len(secs)) if secs else None,
            "jobs": jobs, "task_cost_usd": round(task_cost(), 4),
@@ -357,13 +389,14 @@ def cmd_status(_a) -> None:
     for t in texts:
         n = sum(len(_load(p)["rows"]) for p in (RAW / t).glob("*.json")) if (RAW / t).exists() else 0
         per[t] = n
-    print(json.dumps({"done_by_text": per, "done": sum(per.values()), "expected": 1080 * len(texts),
+    print(json.dumps({"done_by_text": per, "done": sum(per.values()), "expected": sum(len(v) for v in cells_by_scheme().values()) * len(texts),
                       "task_cost_usd": round(task_cost(), 4),
                       "jobs": [(j["job_id"], j["status"], j["actual_usd"], j["est_usd"]) for j in task_jobs()]}))
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--fold", type=int, default=0, help="0 = grid; 1-4 = stability re-run (20 schemes)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("dry")
     sub.add_parser("smoke")
@@ -378,6 +411,7 @@ def main() -> None:
     sub.add_parser("collect")
     sub.add_parser("status")
     a = ap.parse_args()
+    configure(a.fold)
     {"dry": cmd_dry, "smoke": cmd_smoke, "price": cmd_price, "run": cmd_run, "collect": cmd_collect,
      "status": cmd_status}[a.cmd](a)
 

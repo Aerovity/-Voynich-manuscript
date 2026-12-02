@@ -423,3 +423,9 @@ Deviations: the prereg asks for a share of tokens, this is a letter-alignment me
 
 **2026-12-02 05:02Z · VERIFY · A3-acc accepted: the A3 screen passes texts whose keys decode nothing** PI checks: accuracy.json has all 12 plants; maxima and counts at or above 0.5 match the report; analyze.py with the accuracy file ends with "homophonic=yes, naibbe=no, nomenclator=yes, slotted=no, verbose=yes".
 Consequence for A3: 170 passes on Naibbe and slotted plants are passes without a reading. So a pass of the pre-registered screen is not evidence of a reading by itself; the six manuscript passes have the Naibbe-plant profile (G below zero, far above the unit n-gram). The A3 verdict can speak only for the homophonic, nomenclator and verbose families with fixed unit schemes.
+
+**2026-12-02 05:09Z · RETURN · A3-stability: 3 of the top 20 schemes pass 4 of 5 folds** Worker a4386823ee716d2b5 (resumed). 13,200 of 13,200 solves on folds 1 to 4, none missing. Cost 1.375 USD.
+Stable (at least 4 of 5 folds): bpe64 / drop-lm-spaced / edges keep (5 of 5), bpe32 / drop-lm-spaced / edges keep (5 of 5), bpe16 / drop-lm-spaced / edges keep (4 of 5). Not stable: the two glyph-level schemes (3 and 2 folds), bpe32 edges drop (2), all others.
+The rule script lists the three stable schemes for validation. Script changes by the worker inside experiments/A3: make_inputs.py (--schemes, --max-seconds), run_modal.py (--fold).
+
+**2026-12-02 05:09Z · MODAL · A3 stability: 1.375 USD** Four fold batches, 0.34 to 0.36 USD each. Ledger row added. Sum of actual cost over all job files so far is printed in the PI check; cap 100 USD.

@@ -1,0 +1,126 @@
+{
+ "source": "experiments/A3/analysis/report.md, Stability list (commit fcb27e8)",
+ "prereg": "prereg/A3.yaml stability: top 20 ms_fit schemes by null_excess, folds 1-4",
+ "schemes": [
+  {
+   "rank": 1,
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "L_star_f0": "latin-novowel",
+   "null_excess_f0": 0.186
+  },
+  {
+   "rank": 2,
+   "a3_scheme": "none__drop-lm-spaced__edges-keep__as_written",
+   "L_star_f0": "occitan-novowel",
+   "null_excess_f0": 0.172
+  },
+  {
+   "rank": 3,
+   "a3_scheme": "bpe16__drop-lm-spaced__edges-keep__as_written",
+   "L_star_f0": "old_french-novowel",
+   "null_excess_f0": 0.172
+  },
+  {
+   "rank": 4,
+   "a3_scheme": "none__drop-lm-spaced__edges-drop__as_written",
+   "L_star_f0": "german-novowel",
+   "null_excess_f0": 0.133
+  },
+  {
+   "rank": 5,
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-keep__as_written",
+   "L_star_f0": "old_french-novowel",
+   "null_excess_f0": 0.127
+  },
+  {
+   "rank": 6,
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-drop__as_written",
+   "L_star_f0": "old_french-novowel",
+   "null_excess_f0": 0.112
+  },
+  {
+   "rank": 7,
+   "a3_scheme": "bpe16__drop-lm-spaced__edges-keep__reverse_tokens",
+   "L_star_f0": "latin-novowel",
+   "null_excess_f0": 0.095
+  },
+  {
+   "rank": 8,
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-drop__as_written",
+   "L_star_f0": "old_french-novowel",
+   "null_excess_f0": 0.09
+  },
+  {
+   "rank": 9,
+   "a3_scheme": "bpe8__drop-lm-spaced__edges-keep__as_written",
+   "L_star_f0": "german-novowel",
+   "null_excess_f0": 0.09
+  },
+  {
+   "rank": 10,
+   "a3_scheme": "bpe16__drop-lm-spaced__edges-drop__reverse_tokens",
+   "L_star_f0": "occitan-novowel",
+   "null_excess_f0": 0.086
+  },
+  {
+   "rank": 11,
+   "a3_scheme": "bpe16__drop-lm-spaced__edges-drop__as_written",
+   "L_star_f0": "german-novowel",
+   "null_excess_f0": 0.084
+  },
+  {
+   "rank": 12,
+   "a3_scheme": "bpe32__unit-fixed-spaced__edges-drop__as_written",
+   "L_star_f0": "old_french-novowel",
+   "null_excess_f0": 0.082
+  },
+  {
+   "rank": 13,
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-keep__reverse_tokens",
+   "L_star_f0": "latin-novowel",
+   "null_excess_f0": 0.066
+  },
+  {
+   "rank": 14,
+   "a3_scheme": "bpe64__drop-none-nospace__edges-keep__as_written",
+   "L_star_f0": "old_french-novowel",
+   "null_excess_f0": 0.056
+  },
+  {
+   "rank": 15,
+   "a3_scheme": "bpe16__drop-none-nospace__edges-drop__as_written",
+   "L_star_f0": "old_french-novowel",
+   "null_excess_f0": 0.055
+  },
+  {
+   "rank": 16,
+   "a3_scheme": "bpe16__unit-fixed-spaced__edges-drop__reverse_tokens",
+   "L_star_f0": "occitan-novowel",
+   "null_excess_f0": 0.055
+  },
+  {
+   "rank": 17,
+   "a3_scheme": "none__unit-fixed-spaced__edges-drop__reverse_tokens",
+   "L_star_f0": "latin-novowel",
+   "null_excess_f0": 0.053
+  },
+  {
+   "rank": 18,
+   "a3_scheme": "bpe16__unit-fixed-spaced__edges-drop__as_written",
+   "L_star_f0": "occitan-novowel",
+   "null_excess_f0": 0.049
+  },
+  {
+   "rank": 19,
+   "a3_scheme": "slots__drop-lm-spaced__edges-keep__as_written",
+   "L_star_f0": "latin-novowel",
+   "null_excess_f0": 0.047
+  },
+  {
+   "rank": 20,
+   "a3_scheme": "bpe32__drop-none-nospace__edges-drop__as_written",
+   "L_star_f0": "occitan-novowel",
+   "null_excess_f0": 0.046
+  }
+ ]
+}

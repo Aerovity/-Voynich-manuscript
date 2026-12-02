@@ -33,3 +33,20 @@ Task: run the pre-registered A3 screening grid (prereg/A3.yaml, 05aef27) on Moda
 - collect 04:37Z: 24,840/24,840 rows, 0 failed, 0 truncated, mean 4.67 s per 8-restart solve. Task Modal actual 2.013 USD (b01 0.093 + b02 0.914 + b03 1.005 + smokes 0.0008). Runner status after: cumulative 2.33 USD.
 - Note: HEAD moved during the run (79d42be at first collect, 31087699 at last); the manifest records HEAD at collect time, each job JSON records its own commit.
 - No screening rule applied, no ranking, no manuscript scores inspected.
+
+# A3-stability (task from PI via coordinator, 2026-12-02)
+- results/stability_schemes.json: the 20 schemes of the Stability list in analysis/report.md (fcb27e8), parsed, checked against cells.json.
+- make_inputs.py: added --schemes (JSON file with schemes list) and --max-seconds (default 270; stops collecting, cancels pending, writes index for what is done; re-run skips existing files). Default behaviour unchanged when --schemes is not given.
+- inputs fold 1: 11 texts x 17 unit streams (20 schemes; drop-lm/drop-none share streams) = 187 files, 140 s + 86 s. 
+- run_modal.py: --fold k (k>0 -> raw_fold<k>/, keys_fold<k>/, screen_fold<k>.jsonl, run_manifest_fold<k>.json, job ids A3-stab-f<k>-*, cells restricted to the 20 stability schemes = 300, task cap 4.5 USD stop / 5 USD hard, stability justification). n_cells stays 1080 (same flexibility term as fold 0). Fold-0 behaviour unchanged (status checked).
+- price fold 1 at 4.67 s/solve: 3300 solves, 187 inputs, 0.51 USD (runner estimator, 100 containers); 4 folds ~2.05 USD.
+- 04:47Z launch fold 1 (A3-stab-f1-b01).
+- inputs fold 2 complete (187 files, 2 calls 95 s + earlier). 04:53Z launch fold 2 (A3-stab-f2-b01).
+- fold 1 done: A3-stab-f1-b01 187/187 inputs ok, 3300/3300 solves, 0 truncated, mean 5.78 s/solve, wall 400 s, 100 containers, actual 0.339 USD (upper 0.657). Table results/screen_fold1.jsonl.
+- inputs fold 3 complete (187), fold 4 first half (119). 04:59Z launch fold 3 (A3-stab-f3-b01).
+- fold 2 done: A3-stab-f2-b01 187/187 ok, 3300/3300 solves, 0 truncated, mean 6.20 s/solve, wall 433 s, actual 0.360 USD (upper 0.712).
+- inputs fold 4 complete (187); index 1852 files = 1104 + 4 x 187. 05:01Z launch fold 4 (A3-stab-f4-b01).
+- fold 3 done: A3-stab-f3-b01 187/187 ok, 3300/3300 solves, 0 truncated, mean 5.76 s/solve, wall 400 s, actual 0.337 USD (upper 0.657).
+- fold 4 done: A3-stab-f4-b01 187/187 ok, 3300/3300 solves, 0 truncated, mean 5.79 s/solve, wall 394 s, actual 0.339 USD (upper 0.647).
+- results/run_manifest_stability.json: 13200/13200 solves, task cost 1.375 USD. Runner status after: cumulative 6.14 USD (1 running job is not mine).
+- analyze.py run on folds 0-4 -> experiments/A3/analysis_stability (no errors, no edits to analyze.py). Stable (>=4/5): ranks 1, 3, 5. Script's to_validation: bpe64/bpe16/bpe32 __drop-lm-spaced__edges-keep__as_written. Leave-one-null-out reported for fold 0 only (max 1, mean 0.10). Nothing run on validation.

@@ -1,0 +1,55 @@
+{
+ "prereg": "prereg/A3.yaml",
+ "fold": 4,
+ "seed": 408,
+ "restarts": 8,
+ "controls": false,
+ "git_commit": "056191ba3742851f7585caa59088cfd71108ed69",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "inputs_index": "experiments/A3/inputs_index.json",
+ "cells": "experiments/A3/cells.json",
+ "expected_solves": 3300,
+ "expected_texts": 11,
+ "done_solves": 3300,
+ "missing_solves": 0,
+ "texts": [
+  "ms_fit",
+  "null_glyph_markov",
+  "null_glyph_markov_r1",
+  "null_glyph_markov_r2",
+  "null_glyph_markov_r3",
+  "null_line_shuffle",
+  "null_line_shuffle_r1",
+  "null_line_shuffle_r2",
+  "null_line_shuffle_r3",
+  "null_token_bag",
+  "null_token_bag_r1"
+ ],
+ "input_files_with_truncation": 0,
+ "failed_inputs_last_ingest": 0,
+ "jobs_failed_status": 0,
+ "mean_seconds_per_solve": 5.794692424242425,
+ "jobs": [
+  {
+   "job_id": "A3-stab-f4-b01",
+   "status": "done",
+   "n_inputs": 188,
+   "est_usd": 0.104796,
+   "est_usd_initial": 0.612576,
+   "actual_usd": 0.339141,
+   "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+   "upper_bound_usd": 0.646656,
+   "wall_clock_s": 393.582,
+   "containers_used": 100,
+   "modal_app_id": "ap-GaGRe5pTbkqsRy0ub5A9f0",
+   "error": null,
+   "start": "2026-12-02T05:01:15Z",
+   "end": "2026-12-02T05:07:51Z"
+  }
+ ],
+ "task_cost_usd": 0.3391,
+ "collected": "2026-12-02T05:08:06Z"
+}

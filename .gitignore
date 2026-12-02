@@ -37,3 +37,5 @@ experiments/A3/results/raw/
 experiments/A3/results/keys/
 experiments/A3/modal/
 experiments/*/modal/*/results.json
+experiments/A3/results/raw_fold*/
+experiments/A3/results/keys_fold*/

@@ -1,0 +1,239 @@
+{"job_id": "A3-stab-f1-b01", "texts": ["ms_fit", "null_line_shuffle", "null_line_shuffle_r1", "null_line_shuffle_r2", "null_line_shuffle_r3", "null_glyph_markov", "null_glyph_markov_r1", "null_glyph_markov_r2", "null_glyph_markov_r3", "null_token_bag", "null_token_bag_r1"], "solves": 3300, "n_inputs": 188, "est_seconds_per_input": 125.9, "containers": 100, "est_usd": 0.613, "cpu_hours": 6.6, "task_cost_before": 0.0}
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-YYSnfF5tveR1XdNCk9r0Rb
+✓ Created objects.
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace.o3.npz
+├── ✓ Uploaded PythonPackage:voynich
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\greek.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\greek.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\english.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\english.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\english.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\english.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\arabic.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\arabic.nospace.o3.npz
+└── ✓ Created Function invoke.
+[modal-client] 2026-12-02T04:49:36+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.61, time_since_heartbeat_success=63.61, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:37+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.86, time_since_heartbeat_success=61.86, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:37+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.02, time_since_heartbeat_success=65.02, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:38+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.69, time_since_heartbeat_success=62.69, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:39+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.53, time_since_heartbeat_success=63.53, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:39+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.40, time_since_heartbeat_success=64.40, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:40+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.37, time_since_heartbeat_success=66.37, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:40+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.63, time_since_heartbeat_success=66.63, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.72, time_since_heartbeat_success=63.72, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.28, time_since_heartbeat_success=68.28, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.91, time_since_heartbeat_success=66.91, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.74, time_since_heartbeat_success=67.74, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.10, time_since_heartbeat_success=67.10, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.92, time_since_heartbeat_success=63.92, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:42+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.26, time_since_heartbeat_success=68.26, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:43+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.75, time_since_heartbeat_success=64.75, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:43+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.98, time_since_heartbeat_success=64.98, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.32, time_since_heartbeat_success=63.32, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:43+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.75, time_since_heartbeat_success=64.75, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.27, time_since_heartbeat_success=66.27, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=72.17, time_since_heartbeat_success=72.17, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.09, time_since_heartbeat_success=62.09, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.54, time_since_heartbeat_success=66.54, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.73, time_since_heartbeat_success=63.73, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.43, time_since_heartbeat_success=66.43, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:45+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.95, time_since_heartbeat_success=65.95, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:45+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.51, time_since_heartbeat_success=65.51, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:45+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.90, time_since_heartbeat_success=65.90, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:46+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.01, time_since_heartbeat_success=65.01, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:46+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.66, time_since_heartbeat_success=67.66, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:46+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.45, time_since_heartbeat_success=66.45, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:46+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.60, time_since_heartbeat_success=66.60, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:47+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.00, time_since_heartbeat_success=63.00, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:47+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.02, time_since_heartbeat_success=68.02, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:48+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.66, time_since_heartbeat_success=64.66, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:49+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.16, time_since_heartbeat_success=63.16, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:50+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.58, time_since_heartbeat_success=65.58, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:50+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.14, time_since_heartbeat_success=66.14, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:51+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.09, time_since_heartbeat_success=66.09, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:52+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.97, time_since_heartbeat_success=61.97, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:53+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.29, time_since_heartbeat_success=62.29, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:58+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.79, time_since_heartbeat_success=64.79, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:49:58+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.66, time_since_heartbeat_success=68.66, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:01+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.49, time_since_heartbeat_success=64.49, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:01+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.81, time_since_heartbeat_success=66.81, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:08+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.69, time_since_heartbeat_success=62.69, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:09+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.05, time_since_heartbeat_success=63.05, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:11+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.97, time_since_heartbeat_success=64.97, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:11+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.72, time_since_heartbeat_success=64.72, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:11+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.13, time_since_heartbeat_success=65.13, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:12+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.39, time_since_heartbeat_success=65.39, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:13+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.52, time_since_heartbeat_success=65.52, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:14+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.12, time_since_heartbeat_success=63.12, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:15+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.92, time_since_heartbeat_success=62.92, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:15+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.23, time_since_heartbeat_success=68.23, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:16+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.60, time_since_heartbeat_success=63.60, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:17+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.95, time_since_heartbeat_success=63.95, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:17+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.20, time_since_heartbeat_success=66.20, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:18+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.55, time_since_heartbeat_success=65.55, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:18+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.99, time_since_heartbeat_success=63.99, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:18+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.54, time_since_heartbeat_success=64.54, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:19+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.64, time_since_heartbeat_success=63.64, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:23+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.03, time_since_heartbeat_success=63.03, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:27+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.73, time_since_heartbeat_success=64.73, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:31+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.11, time_since_heartbeat_success=64.11, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:32+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.68, time_since_heartbeat_success=63.68, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:37+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.01, time_since_heartbeat_success=65.01, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:38+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.30, time_since_heartbeat_success=66.30, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:39+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=73.01, time_since_heartbeat_success=73.01, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:40+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.35, time_since_heartbeat_success=127.52, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=72.83, time_since_heartbeat_success=72.83, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:42+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.46, time_since_heartbeat_success=63.46, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.42, time_since_heartbeat_success=128.11, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.50, time_since_heartbeat_success=129.38, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:46+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=69.38, time_since_heartbeat_success=131.24, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:46+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.93, time_since_heartbeat_success=132.49, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:47+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.89, time_since_heartbeat_success=133.13, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:48+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.33, time_since_heartbeat_success=65.33, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:49+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.69, time_since_heartbeat_success=130.67, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:49+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.31, time_since_heartbeat_success=136.05, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:50+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.93, time_since_heartbeat_success=131.62, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:50+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.33, time_since_heartbeat_success=65.33, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:51+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.37, time_since_heartbeat_success=138.10, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:51+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.68, time_since_heartbeat_success=133.12, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:51+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.23, time_since_heartbeat_success=66.99, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:51+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.32, time_since_heartbeat_success=130.57, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:51+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.43, time_since_heartbeat_success=139.60, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:52+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.31, time_since_heartbeat_success=133.61, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:52+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.91, time_since_heartbeat_success=128.57, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:52+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.63, time_since_heartbeat_success=138.89, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:53+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=69.36, time_since_heartbeat_success=132.67, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:53+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.14, time_since_heartbeat_success=134.80, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:53+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.69, time_since_heartbeat_success=139.04, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:54+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.23, time_since_heartbeat_success=134.95, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:54+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.81, time_since_heartbeat_success=132.83, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:54+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.04, time_since_heartbeat_success=128.20, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.03, time_since_heartbeat_success=131.84, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.03, time_since_heartbeat_success=131.12, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.67, time_since_heartbeat_success=63.67, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:50:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.14, time_since_heartbeat_success=64.14, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:00+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.26, time_since_heartbeat_success=68.26, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:00+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.68, time_since_heartbeat_success=130.01, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:00+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.31, time_since_heartbeat_success=64.31, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:01+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.49, time_since_heartbeat_success=65.49, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:03+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.36, time_since_heartbeat_success=63.36, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:04+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.67, time_since_heartbeat_success=130.46, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:05+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.51, time_since_heartbeat_success=65.51, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:14+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.88, time_since_heartbeat_success=63.88, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:15+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.89, time_since_heartbeat_success=128.95, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:16+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.95, time_since_heartbeat_success=129.92, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:18+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.67, time_since_heartbeat_success=65.67, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:20+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.73, time_since_heartbeat_success=66.73, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:21+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.82, time_since_heartbeat_success=133.34, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:21+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.32, time_since_heartbeat_success=65.32, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:21+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.10, time_since_heartbeat_success=128.06, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:22+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.16, time_since_heartbeat_success=131.28, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:24+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.83, time_since_heartbeat_success=131.39, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:24+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.72, time_since_heartbeat_success=131.32, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:24+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.69, time_since_heartbeat_success=131.91, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:25+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.60, time_since_heartbeat_success=131.09, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:25+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.32, time_since_heartbeat_success=134.43, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:26+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=69.27, time_since_heartbeat_success=138.81, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:27+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.97, time_since_heartbeat_success=131.61, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:31+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.18, time_since_heartbeat_success=130.22, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:35+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.56, time_since_heartbeat_success=65.56, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:37+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.80, time_since_heartbeat_success=65.80, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:40+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.54, time_since_heartbeat_success=67.55, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:44+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.05, time_since_heartbeat_success=66.05, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:46+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.29, time_since_heartbeat_success=133.59, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:49+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=69.76, time_since_heartbeat_success=142.78, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:52+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=71.27, time_since_heartbeat_success=144.10, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:53+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.17, time_since_heartbeat_success=197.56, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:54+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.62, time_since_heartbeat_success=130.94, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:55+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.09, time_since_heartbeat_success=196.71, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.94, time_since_heartbeat_success=200.16, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:56+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.39, time_since_heartbeat_success=198.06, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:57+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.73, time_since_heartbeat_success=198.34, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:58+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.58, time_since_heartbeat_success=197.25, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:51:59+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.55, time_since_heartbeat_success=68.55, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:01+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.61, time_since_heartbeat_success=207.50, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:02+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.08, time_since_heartbeat_success=209.68, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:02+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.88, time_since_heartbeat_success=200.71, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:02+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.41, time_since_heartbeat_success=200.98, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:02+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.70, time_since_heartbeat_success=195.90, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:04+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.77, time_since_heartbeat_success=67.77, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:07+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.83, time_since_heartbeat_success=136.10, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:08+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.79, time_since_heartbeat_success=198.80, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:11+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.67, time_since_heartbeat_success=64.67, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:12+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=71.24, time_since_heartbeat_success=136.73, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:13+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.45, time_since_heartbeat_success=68.45, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:15+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.26, time_since_heartbeat_success=67.26, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:17+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=71.03, time_since_heartbeat_success=71.03, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:18+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.68, time_since_heartbeat_success=68.68, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:31+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.22, time_since_heartbeat_success=198.13, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:31+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.67, time_since_heartbeat_success=196.95, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:52:42+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.51, time_since_heartbeat_success=131.32, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:01+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.66, time_since_heartbeat_success=214.81, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:02+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.69, time_since_heartbeat_success=214.79, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:11+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.99, time_since_heartbeat_success=278.66, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:11+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=69.75, time_since_heartbeat_success=277.26, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:13+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=72.31, time_since_heartbeat_success=72.31, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:19+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.76, time_since_heartbeat_success=203.49, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:25+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=69.49, time_since_heartbeat_success=136.75, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:28+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.36, time_since_heartbeat_success=139.04, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:57+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.23, time_since_heartbeat_success=67.23, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:53:59+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=70.19, time_since_heartbeat_success=70.19, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:54:14+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=69.99, time_since_heartbeat_success=286.16, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:54:19+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=68.52, time_since_heartbeat_success=347.19, error=ConnectionError('Deadline exceeded'))
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-YYSnfF5tveR1XdNCk9r0Rb
+{"job_id": "A3-stab-f1-b01", "returned": 188, "none": 0}
+{"skip": 1, "ok": 187}
