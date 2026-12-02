@@ -1,0 +1,94 @@
+# Pre-registration A2: structural screens on the FIT split
+# Written by the PI on 2026-12-02 before any of these statistics was computed on the manuscript.
+id: A2
+kind: statistic
+purpose: >
+  Cheap screens for mechanisms a key would have to include (per-line key indicator, nulls, disturbed
+  order, unreliable spaces, vertical dependence). A screen that passes becomes a unit-scheme option
+  for attack A3; a screen that fails removes that option. No decoding, no language model of any
+  natural language, no validation or locked pages.
+data:
+  split: fit            # voynich.data.load_pages("fit") only
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only  # locus kind "paragraph"; labels, circular and radial text excluded
+  glyph_view: composite (primary), atomic (reported, not used for decisions)
+  scopes: [all, currier_A, currier_B]   # decisions use "all"; A and B reported
+seed: 408
+permutations: 1000      # smallest attainable p = 0.001
+multiple_comparisons: Benjamini-Hochberg at q = 0.10 within each screen; a screen "passes" only on scope "all"
+effect_floor: >
+  Besides BH significance a screen must reach the effect size stated below; significant but smaller
+  effects are recorded as "present, too small to act on".
+
+screens:
+  S1_line_key:
+    question: Does the first glyph of a line predict the glyph frequencies of the rest of that line beyond what the page predicts?
+    statistic: >
+      Leave-one-line-out log-likelihood gain (bits per glyph) of a per-(page, first-glyph class)
+      smoothed multinomial over a per-page multinomial, computed on the line with its first token
+      removed. Classes with fewer than 20 lines in fit are pooled as "other".
+    null: permute first-glyph labels among lines of the same page
+    variants: [first glyph of line, first glyph of paragraph applied to all its lines, line index within paragraph (1, 2, 3+, last)]
+    effect_floor: 0.02 bits per glyph
+  S2_nulls:
+    question: Is there a unit class whose deletion makes the remaining text more structured than deleting random material of the same amount?
+    candidates: >
+      every composite glyph with frequency >= 0.5 percent (deleted everywhere); the 30 most frequent
+      tokens (deleted as whole tokens); line-initial gallows glyph; token-final "y"; token-initial "q";
+      token-initial "o".  Fixed list, built from frequencies only.
+    statistic: >
+      Change in (a) adjacent-token mutual information share (plug-in estimate minus the mean of 100
+      within-line token shuffles, divided by token entropy) and (b) lag-2..5 glyph mutual
+      information summed, after deletion.
+    null: >
+      For token candidates: delete the same number of tokens chosen at random with matched length
+      distribution. For glyph candidates: delete the same number of glyph positions chosen at random
+      among positions with the same within-token slot (initial, medial, final).
+    effect_floor: order share at least 1.5 times the undeleted value, or lag MI gain at least 0.01 bits
+  S3_lag_structure:
+    question: Is there periodic or interleaved order (transposition, two interleaved streams)?
+    statistic: >
+      Mutual information between glyphs at lag d = 1..40 (line stream, spaces removed) and between
+      tokens at lag d = 1..20 (within line), each minus its within-line shuffle expectation.
+      Flag: any lag d > 1 whose excess exceeds the excess at lag d - 1 (non-monotone decay), or a
+      periodic comb (same residue class mod p elevated for some p in 2..12).
+    null: within-line shuffle of glyphs (resp. tokens); max-statistic over lags for the comb test
+    effect_floor: flagged lag excess at least 0.01 bits (glyphs) or 0.05 bits (tokens)
+  S4_space_reliability:
+    question: Which space boundaries behave like token-internal joins?
+    statistic: >
+      For every boundary class (last glyph of left token, first glyph of right token) with at least
+      50 occurrences: log-odds that the same glyph pair occurs inside a token versus across a space,
+      and the same separately for certain "." and uncertain "," separators.
+    output: ranked table; at most 3 derived options ("drop spaces at classes with log-odds above t"), t fixed at the 90th, 75th and 50th percentile of classes
+    null: none (descriptive); stability reported by bifolio bootstrap (200 resamples)
+  S5_line_edges:
+    question: Are line-initial and line-final tokens a different kind of material from line-medial tokens?
+    statistic: >
+      Bits per glyph of first tokens, last tokens and medial tokens under an order-3 glyph model
+      (add-k smoothed) trained on medial tokens of other bifolios (leave-one-bifolio-out).
+    null: assign the labels first / last / medial at random within each line
+    effect_floor: 0.10 bits per glyph difference
+  S6_vertical:
+    question: Does a glyph or token depend on what stands directly above it in the previous line?
+    statistic: >
+      Mutual information between token j of line i and token j of line i+1 (same paragraph), and
+      mean normalised edit similarity between them; same for token j vs tokens j-1, j, j+1 above.
+    null: pair line i with a random other line of the same page (not adjacent) at the same position
+    effect_floor: similarity excess at least 0.02 (absolute) or MI excess at least 0.05 bits
+
+positive_controls: >
+  Every screen is also run on planted texts built from data/corpora/latin/norm.txt and
+  data/corpora/italian/norm.txt with voynich.ciphers, cut to the line and token counts of the fit
+  split: S1 a two-key cipher whose key is announced by the first glyph of the line; S2 a homophonic
+  cipher with null units at 5 and 15 percent; S3 a columnar transposition and a two-stream
+  interleave; S5 a positional cipher with line-initial variants; S6 no plant (expected null).
+  Each screen must flag its plant and must not flag the unplanted mono substitution of the same text.
+  A screen that misses its plant is reported as "no power" and its manuscript result is not used.
+
+decision_rule: >
+  Pass (BH-significant on scope "all", above the effect floor, plant detected) adds at most one
+  unit-scheme option per screen to A3. Fail removes the option. Results are reported whatever they are.
+flexibility: at most 6 new unit-scheme options can come out of A2 (one per screen); each costs log2(2) = 1 bit per binary option in A3 accounting
+validation_calls: 0
+locked_uses: 0
