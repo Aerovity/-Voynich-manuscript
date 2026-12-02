@@ -148,3 +148,14 @@ Budget re-split of the 29 points: infrastructure done or running about 4; wiring
 **2026-12-02 02:18Z · PUSH · origin/main at 4d04727.**
 
 **2026-12-02 02:18Z · ERROR · commit 4d04727 message overstated what was committed.** The message says the corpora SOURCE.json files are committed; they were still git-ignored. Fixed in `.gitignore` (corpus text stays ignored, each `data/corpora/<lang>/SOURCE.json` is now tracked); they go into the next commit.
+
+**2026-12-02 02:21Z · RETURN · W1-e cipher library (retry): stopped at 40-turn cap, no report; accepted from disk** Agent a838ed3e5ac92ed51 (cryptanalyst, opus, medium) used 139,203 tokens / 50 tool calls and hit its turn cap without a final report.
+On disk: src/voynich/ciphers/ 13 modules (2,761 lines): base, substitution (mono, homophonic), verbose, nomenclator, codebook (codebook, wordclass), switching, wrappers (keyswitch, positional), transposition (reverse, sort, columnar, route), abbreviation, syllabic, fractionation, numeral, synth.
+tests/test_ciphers.py + tests/test_ciphers_wrappers.py; experiments/W1-e/{families.md, miscopy_degradation.py, miscopy_degradation.json, worklog.md}.
+Worker's own notes (worklog): no real text in code (synthetic pseudo-language in synth.py); not done: solver calibration and fingerprint steering of plants (both out of scope for W1-e, belong to W2-h).
+Miscopy degradation (20 seeds x 30 lines): word accuracy at 1/5/10 percent per-token miscopy: mono 0.990/0.948/0.902; verbose pattern-respaced 0.960/0.817/0.656; nomenclator verbose + 2-key marker 0.829/0.710/0.634 (one corrupted marker flips the key).
+
+**2026-12-02 02:21Z · VERIFY · W1-e accepted** PI checks: uv run pytest -q tests/test_ciphers* -> 228 passed (10.6 s).
+Independent PI round trip (scratch script, seed 7, 40 synthetic lines, 20 glyphs): mono, homophonic, verbose, fractionation, syllabic, transpose_reverse/columnar/route decode exactly; abbreviation and transpose_sort are lossy by design and match recoverable(); codebook, wordclass, nomenclator, numeral, keyswitch, positional need vocab= or inner= parameters (covered by the worker's tests, not by my generic call).
+Note for W2-h: syllabic key is 15,114 bits on this sample, so the flexibility charge will rule it out unless the gain is very large.
+LM retrain (background, started 02:16Z) finished with exit=0; models for all nine corpora in data/processed/lm; report experiments/W1-d/lm_report.json. Oddity to check later: english.norm_medical.* models have the same byte size as english.norm.* (probably a fallback when no medical file exists); harmless, English is only the wrong-language control.
