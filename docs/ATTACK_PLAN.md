@@ -1,6 +1,6 @@
 # Attack plan — finding a key that reads the book
 
-Written by the PI on 2026-12-02 before any decoding attempt. Updated as attacks are run; changes are logged in `log.md`.
+Written by the PI on 2026-12-02 before any decoding attempt. Updated as attacks are run; changes are logged in `log.md`. The run is finished: see the outcome table below.
 
 ## What a solution must explain
 
@@ -49,6 +49,24 @@ canonical pages (fit) -> UNIT SCHEME -> unit stream -> SOLVER x LANGUAGE MODEL -
 | A7 | **Token-order test** (`prereg/A7.yaml`): if each token is one word of a running text, whatever happens inside the token, the token sequence is a word sequence. Measure the bits per token that token order contributes (token bigram and class models against within-line shuffles) in the manuscript and in real texts of 10 languages poured into the same page and line skeleton. | One statistic, no solver, no language model; excludes or keeps every one-token-one-word cipher (word-internal ciphers, code books, nomenclators) per language. Replaces the earlier code-group idea, which had too much freedom to test. | low, Modal |
 | A8 | **Lexicon-and-channel decoder**: token = word of language L sent through a channel in which each letter, by position in the word, writes a glyph string of length 0 to 2; fitted by EM against the lexicon of L, scored on held-out pages against glyph-Markov pseudo-word inventories and wrong languages. | New. Needs no fixed units and allows abbreviation. Only for languages that A7 leaves compatible. | Modal |
 | A9 | **Cribs and refinement**: zodiac signs, star and plant labels, never used to fit; larger models and joint search on any cell with a held-out gain. | Only on survivors. | low |
+
+## Outcome (2026-12-02, run finished; details in `REPORT.md` and `RESULTS.md`)
+
+| ID | Outcome |
+|---|---|
+| A1 | killed: Currier B is not Currier A under a glyph relabelling (closure -0.1%, plant 10 of 10) |
+| A2 | no per-line key; no two-stream interleave; line-edge tokens are different material; null-glyph and columnar screens had no power |
+| A3 | killed: 3 candidate schemes shown to be artefacts by the red team (`reviews/A3.md`) |
+| A4 | no power at the registered settings; manuscript not run |
+| A4b, A5 | killed for easy plants only; no power on plants matched to the manuscript (P-hard) |
+| A4c | killed: Naibbe type at manuscript difficulty, whole text, 6 language models (K at most 0.225, threshold 0.575) |
+| A4d | Currier B alone killed (K at most 0.263); Currier A alone not testable (too little text) |
+| A6, A6c | plants are read, but no statistic separates true readings from meaningless ones; manuscript not run; **open** |
+| A7 | one token per word of running text excluded for Italian, Occitan, German, Hebrew; indeterminate for Old French, Arabic, Greek; Latin not testable |
+| A8 | not started (needs the statistic A6c lacks) |
+| A9 | not run (no survivors) |
+
+No key was found. The locked pages were not opened.
 
 A cell "shows life" when its held-out gain over the best control exceeds what the matched-plant calibration says chance produces, after correction for the number of cells tried. Anything that shows life goes to the red team and a replicator before it is believed. If a key survives: `keys/<id>.json`, `translate.py`, and the decoded text of every page.
 

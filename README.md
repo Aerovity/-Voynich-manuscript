@@ -2,7 +2,9 @@
 
 A pre-registered attempt to find a key that reads the Voynich manuscript (Yale, Beinecke MS 408), run by a multi-agent Claude Code lab: one principal-investigator session plans and verifies, worker agents write code and run tests.
 
-**Focus (since 2026-12-02): decoding only.** The lab searches for the manuscript's real units of writing, runs heavy solvers on candidate unit streams against period language models, uses the illustrations as consistency checks, and accepts a key only if it produces fluent text on pages it was never fitted on. The odds are long: the lab's own estimate of success is about 1 to 2 percent.
+**Status (2026-12-02): no key found.** The run is finished and its report is `REPORT.md`. Several cipher families are excluded within stated limits; one hypothesis (each token is one Latin word under a cipher that works inside the word) stays open because no valid test for it could be built. The lab's own estimate of success before the run was about 1 to 2 percent.
+
+**Focus: decoding only.** The lab searched for the manuscript's real units of writing, ran solvers on candidate unit streams against period language models, and would have accepted a key only if it produced fluent text on pages it was never fitted on.
 
 **No decipherment is claimed.** Nothing here is called "deciphered", "translated" or "solved" unless every criterion in `prompt.md` §3 is met and an adversarial review has signed off.
 
@@ -11,8 +13,10 @@ A pre-registered attempt to find a key that reads the Voynich manuscript (Yale, 
 - `prompt.md` — the full specification the lab runs under.
 - `CLAUDE.md`, `docs/INTERFACES.md` — rules and interfaces every agent follows.
 - `log.md` — append-only audit trail of everything that was done, in order.
+- `REPORT.md` — the final report of the run: every attack, what is excluded, what is open, what it would take next.
 - `RESULTS.md` — the lab notebook: what was found, negative results included.
 - `REGISTRY.md` — the hypothesis tree and the status of every leaf.
+- `docs/ATTACK_PLAN.md` — the attacks in order, with their outcome.
 - `prereg/` — pre-registrations, committed before the results they govern.
 - `reviews/` — adversarial reviews and replications.
 - `src/voynich/` — parser, statistics, evaluation harness, cipher families, generators, solvers.

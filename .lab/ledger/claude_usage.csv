@@ -9,3 +9,4 @@ timestamp,wave,event,weekly_pct,fable_pct,delta_weekly,delta_fable,note
 2026-12-02T07:03Z,A6/A7,wave-boundary,19,8,6,7,"A6-dev committed (manuscript not run); A7 token-order test dispatched; P-hard in flight; PI context 45 percent after compaction"
 2026-12-02T08:35Z,A7/A4c,wave-boundary,21,9,8,8,"A7 done; P-hard narrowed A4b and A5; A4c-dev round 2 in flight; PI context 63 percent"
 2026-12-02T09:58Z,A4c,wave-boundary,21,9,8,8,"A4c killed; A4d-dev and A6c-dev dispatched; PI context 80 percent"
+2026-12-02T11:13Z,W5,final,22,10,9,9,"A4d done; final report written; no workers running; Modal 20.71 USD"

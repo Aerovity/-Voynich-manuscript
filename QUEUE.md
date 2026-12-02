@@ -44,9 +44,9 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A6c-dev | A6 | cryptanalyst | Word-internal cipher with manuscript-like tokens, decision by key agreement, plants and nulls only | done: no power (nulls reach K 0.86 to 0.95); manuscript not run |
 | A4d-dev | A4d | cryptanalyst | Power of the A4c pipeline at dialect size and for texts written with two keys, plants and nulls only | done: two-key text not read as one system; full power from about 15,000 tokens |
 | A4d-run | A4d | cryptanalyst | Each Currier dialect as its own system (`prereg/A4d.yaml`), fit + validation pages | done: Currier B killed (plants 6 of 6, manuscript at most 0.263); Currier A not testable |
-| A8 | A8 | cryptanalyst | Lexicon-and-channel decoder for Latin (unit-free, position-dependent, with deletions) | deferred: no testable language is compatible in A7; only if budget remains after A4c |
-| A9 | A9 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | todo, survivors only |
-| W4 | W4 | red-team, replicator | Review and replication of anything that shows life; locked test | todo |
-| W5 | W5 | PI | Short report; if a key survives: key file, `translate.py`, decoded book | todo |
+| A8 | A8 | cryptanalyst | Lexicon-and-channel decoder for Latin (unit-free, position-dependent, with deletions) | not started: needs a decision statistic for self-contained tokens, which A6c-dev showed we do not have |
+| A9 | A9 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | not run: no survivors |
+| W4 | W4 | red-team, replicator | Review and replication of anything that shows life; locked test | done for A3 (`reviews/A3.md`: artefacts); nothing passed a rule afterwards; locked pages 0 of 8 uses |
+| W5 | W5 | PI | Short report; if a key survives: key file, `translate.py`, decoded book | done: `REPORT.md`; no key, so no key file and no decoded text |
 
 Cut on 2026-12-02 (decoding-only focus): H0 published-claims sweep, generator research, H7, H8, H4, H5, wide profile replication, atlas, claims checklist.
