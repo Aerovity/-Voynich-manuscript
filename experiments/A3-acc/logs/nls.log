@@ -1,0 +1,21 @@
+plant_naibbe_latin_s409        bpe16__drop-lm-spaced__edges-drop__reverse_tokens latin-novowel        pass=True  acc=0.180 base=0.163
+plant_naibbe_latin_s409        bpe32__unit-fixed-spaced__edges-keep__as_written old_french-novowel   pass=True  acc=0.185 base=0.169
+plant_naibbe_latin_s409        bpe32__unit-fixed-spaced__edges-drop__as_written old_french-novowel   pass=True  acc=0.179 base=0.159
+plant_naibbe_latin_s409        bpe32__drop-lm-spaced__edges-keep__as_written latin-novowel        pass=True  acc=0.204 base=0.186
+plant_naibbe_latin_s409        bpe64__unit-fixed-spaced__edges-keep__as_written old_french-novowel   pass=True  acc=0.198 base=0.172
+plant_naibbe_latin_s409        bpe64__unit-fixed-spaced__edges-keep__reverse_tokens old_french-novowel   pass=True  acc=0.188 base=0.171
+plant_naibbe_latin_s409        bpe64__unit-fixed-spaced__edges-drop__as_written old_french-novowel   pass=True  acc=0.188 base=0.166
+plant_naibbe_latin_s409        bpe64__unit-fixed-spaced__edges-drop__reverse_tokens old_french-novowel   pass=True  acc=0.183 base=0.162
+plant_naibbe_latin_s409        bpe64__drop-lm-spaced__edges-keep__as_written latin-novowel        pass=True  acc=0.216 base=0.203
+plant_naibbe_latin_s409        bpe64__drop-lm-spaced__edges-keep__reverse_tokens latin-novowel        pass=True  acc=0.214 base=0.197
+plant_naibbe_latin_s409        bpe64__drop-lm-spaced__edges-drop__as_written latin-novowel        pass=True  acc=0.197 base=0.188
+plant_naibbe_latin_s409        bpe64__drop-lm-spaced__edges-drop__reverse_tokens latin-novowel        pass=True  acc=0.199 base=0.186
+plant_naibbe_latin_s409        slots__unit-fixed-spaced__edges-keep__as_written old_french-novowel   pass=True  acc=0.167 base=0.114
+plant_naibbe_latin_s409        slots__unit-fixed-spaced__edges-drop__as_written old_french-novowel   pass=True  acc=0.158 base=0.113
+plant_naibbe_latin_s409        slots__unit-fixed-spaced__edges-drop__reverse_tokens occitan-novowel      pass=True  acc=0.148 base=0.110
+plant_naibbe_latin_s409        slots__drop-lm-spaced__edges-keep__as_written old_french-novowel   pass=True  acc=0.183 base=0.153
+plant_naibbe_latin_s409        slots__drop-lm-spaced__edges-keep__reverse_tokens occitan-novowel      pass=True  acc=0.167 base=0.122
+plant_naibbe_latin_s409        slots__drop-lm-spaced__edges-drop__as_written old_french-novowel   pass=True  acc=0.174 base=0.138
+plant_naibbe_latin_s409        slots__drop-lm-spaced__edges-drop__reverse_tokens old_french-novowel   pass=True  acc=0.169 base=0.127
+plant_naibbe_latin_s409        slots__unit-fixed-spaced__edges-keep__reverse_tokens occitan-novowel      pass=False acc=0.157 base=0.111
+done in 149s

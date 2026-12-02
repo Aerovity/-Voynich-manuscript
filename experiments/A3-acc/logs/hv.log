@@ -1,0 +1,37 @@
+plant_homophonic_italian       none__unit-fixed-spaced__edges-keep__as_written italian              pass=True  acc=1.000 base=0.087 exact=1.000
+plant_homophonic_italian       none__unit-fixed-spaced__edges-drop__as_written italian              pass=True  acc=1.000 base=0.090 exact=1.000
+plant_homophonic_italian       none__drop-none-nospace__edges-keep__as_written italian              pass=True  acc=1.000 base=0.111 exact=1.000
+plant_homophonic_italian       none__drop-none-nospace__edges-drop__as_written italian              pass=True  acc=1.000 base=0.097 exact=1.000
+plant_homophonic_italian       none__drop-lm-spaced__edges-keep__as_written  italian              pass=True  acc=0.986 base=0.106 exact=0.986
+plant_homophonic_italian       none__drop-lm-spaced__edges-drop__as_written  italian              pass=True  acc=0.987 base=0.101 exact=0.987
+plant_homophonic_italian       bpe8__unit-fixed-spaced__edges-keep__as_written italian              pass=True  acc=0.800 base=0.177
+plant_homophonic_italian       bpe8__unit-fixed-spaced__edges-drop__as_written italian              pass=True  acc=0.798 base=0.160
+plant_homophonic_italian       bpe8__drop-none-nospace__edges-keep__as_written italian              pass=True  acc=0.808 base=0.179
+plant_homophonic_italian       bpe8__drop-none-nospace__edges-drop__as_written italian              pass=True  acc=0.839 base=0.171
+plant_homophonic_italian       bpe16__unit-fixed-spaced__edges-keep__as_written italian              pass=True  acc=0.669 base=0.189
+plant_homophonic_italian       bpe16__unit-fixed-spaced__edges-drop__as_written italian              pass=True  acc=0.670 base=0.184
+plant_homophonic_italian       slots__unit-fixed-spaced__edges-keep__as_written latin-novowel        pass=False acc=0.245 base=0.179
+plant_homophonic_latin         none__unit-fixed-spaced__edges-keep__as_written latin                pass=True  acc=1.000 base=0.078 exact=1.000
+plant_homophonic_latin         none__unit-fixed-spaced__edges-drop__as_written latin                pass=True  acc=1.000 base=0.086 exact=1.000
+plant_homophonic_latin         none__drop-none-nospace__edges-keep__as_written latin                pass=True  acc=1.000 base=0.098 exact=1.000
+plant_homophonic_latin         none__drop-none-nospace__edges-drop__as_written latin                pass=True  acc=1.000 base=0.091 exact=1.000
+plant_homophonic_latin         none__drop-lm-spaced__edges-keep__as_written  latin                pass=True  acc=0.983 base=0.110 exact=0.983
+plant_homophonic_latin         none__drop-lm-spaced__edges-drop__as_written  latin                pass=True  acc=0.983 base=0.099 exact=0.983
+plant_homophonic_latin         bpe8__unit-fixed-spaced__edges-keep__as_written latin                pass=True  acc=0.801 base=0.160
+plant_homophonic_latin         bpe8__unit-fixed-spaced__edges-drop__as_written latin                pass=True  acc=0.775 base=0.159
+plant_homophonic_latin         bpe8__drop-none-nospace__edges-keep__as_written latin                pass=True  acc=0.781 base=0.169
+plant_homophonic_latin         bpe8__drop-none-nospace__edges-drop__as_written latin                pass=True  acc=0.796 base=0.163
+plant_homophonic_latin         bpe16__unit-fixed-spaced__edges-keep__as_written latin                pass=True  acc=0.651 base=0.195
+plant_homophonic_latin         bpe16__unit-fixed-spaced__edges-drop__as_written latin                pass=True  acc=0.661 base=0.187
+plant_homophonic_latin         slots__unit-fixed-spaced__edges-keep__as_written latin-novowel        pass=False acc=0.272 base=0.175
+Traceback (most recent call last):
+  File "C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A3-acc\accuracy.py", line 272, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A3-acc\accuracy.py", line 169, in main
+    truth, kmeta = truth_per_locus(text, pages)
+                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A3-acc\accuracy.py", line 101, in truth_per_locus
+    assert len(row) == len(l.tokens), l.locus_id
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: plant_verbose_italian_p001.1

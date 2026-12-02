@@ -1,0 +1,10 @@
+plant_verbose_italian          bpe32__drop-none-nospace__edges-drop__as_written old_french-novowel   pass=True  acc=0.219 base=0.204
+plant_verbose_italian          bpe64__drop-none-nospace__edges-keep__as_written italian              pass=True  acc=0.844 base=0.130
+plant_verbose_italian          bpe64__drop-lm-spaced__edges-keep__as_written italian              pass=True  acc=0.946 base=0.100
+plant_verbose_italian          bpe64__drop-lm-spaced__edges-drop__as_written italian              pass=True  acc=0.951 base=0.269
+plant_verbose_italian          slots__unit-fixed-spaced__edges-drop__reverse_tokens latin-novowel        pass=False acc=0.198 base=0.144
+plant_verbose_latin            bpe64__drop-none-nospace__edges-keep__as_written latin                pass=True  acc=0.797 base=0.153
+plant_verbose_latin            bpe64__drop-lm-spaced__edges-keep__as_written latin                pass=True  acc=0.890 base=0.119
+plant_verbose_latin            bpe64__drop-lm-spaced__edges-drop__as_written latin                pass=True  acc=0.894 base=0.279
+plant_verbose_latin            slots__unit-fixed-spaced__edges-keep__as_written old_french-novowel   pass=False acc=0.205 base=0.148
+done in 57s

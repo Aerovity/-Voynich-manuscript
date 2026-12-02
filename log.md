@@ -412,3 +412,14 @@ The language-free class start is the A5 idea doing its first useful work: it tur
 prereg/A4b.yaml: same cells, statistic, rule and controls as A4; new search pinned by SHA-256 of robust.py and classes.py; segmentation fitted on all fit pages outside the held-out fold; two solver seeds; controls judged before any manuscript run; Currier B expected to lack power (development 1 of 4) and will be reported so. PI approval up to 5 USD.
 
 **2026-12-02 04:52Z · DISPATCH · A4b-run: robust two-part attack, controls then manuscript (resumed A4-run worker)** Worker ad45f6ddf62cde690 resumed. Prereg prereg/A4b.yaml at 66f89b8. Lane experiments/A4b/. Controls first (178 inputs), power check, then 312 manuscript inputs if the full-scope condition holds. PI approval up to 5 USD (expected 0.5). Hash check of robust.py and classes.py before launch and at collect. No validation step by the worker.
+
+**2026-12-02 05:02Z · RETURN · A3-acc: passing keys decode 3 plant families; Naibbe and slotted passes are not readings** Agent a27dbeff5e7a828d8. Plants only, local, 0 USD. Measure: letter-alignment accuracy on fold-0 held-out lines (1 minus pooled Levenshtein distance over pooled max length), against a baseline with the key's letters permuted (20 permutations). Check: on the 12 homophonic one-glyph cells it equals exact per-unit accuracy to 4 decimals.
+Homophonic: 24 passing cells, best 1.000 (baseline 0.09), all 24 at or above 0.5: within reach.
+Nomenclator: 22 passing, best 0.83 to 0.85 (baseline 0.15), 18 at or above 0.5: within reach.
+Verbose: 7 passing, best 0.89 to 0.95 (baseline 0.10 to 0.12), 6 at or above 0.5: within reach.
+Naibbe: 77 passing cells, best 0.18 to 0.22 against baseline 0.17 to 0.20, none at or above 0.5: NOT within reach.
+Slotted: 93 passing cells, best 0.375 against baseline 0.359, none at or above 0.5: NOT within reach.
+Deviations: the prereg asks for a share of tokens, this is a letter-alignment measure; verbose and slotted scored against whole plaintext lines; reverse-order cells are lower bounds.
+
+**2026-12-02 05:02Z · VERIFY · A3-acc accepted: the A3 screen passes texts whose keys decode nothing** PI checks: accuracy.json has all 12 plants; maxima and counts at or above 0.5 match the report; analyze.py with the accuracy file ends with "homophonic=yes, naibbe=no, nomenclator=yes, slotted=no, verbose=yes".
+Consequence for A3: 170 passes on Naibbe and slotted plants are passes without a reading. So a pass of the pre-registered screen is not evidence of a reading by itself; the six manuscript passes have the Naibbe-plant profile (G below zero, far above the unit n-gram). The A3 verdict can speak only for the homophonic, nomenclator and verbose families with fixed unit schemes.

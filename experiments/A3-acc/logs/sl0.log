@@ -1,0 +1,25 @@
+plant_slotted_latin            none__unit-fixed-spaced__edges-drop__reverse_tokens italian              pass=True  acc=0.127 base=0.115
+plant_slotted_latin            none__drop-none-nospace__edges-keep__reverse_tokens italian-novowel      pass=True  acc=0.084 base=0.071
+plant_slotted_latin            none__drop-lm-spaced__edges-keep__reverse_tokens italian-novowel      pass=True  acc=0.101 base=0.082
+plant_slotted_latin            bpe8__drop-lm-spaced__edges-keep__as_written  old_french-novowel   pass=True  acc=0.192 base=0.167
+plant_slotted_latin            bpe8__drop-lm-spaced__edges-drop__as_written  old_french-novowel   pass=True  acc=0.230 base=0.192
+plant_slotted_latin            bpe16__unit-fixed-spaced__edges-keep__as_written old_french-novowel   pass=True  acc=0.191 base=0.164
+plant_slotted_latin            bpe16__unit-fixed-spaced__edges-drop__as_written old_french-novowel   pass=True  acc=0.237 base=0.207
+plant_slotted_latin            bpe16__drop-none-nospace__edges-keep__as_written latin-novowel        pass=True  acc=0.200 base=0.180
+plant_slotted_latin            bpe16__drop-none-nospace__edges-drop__reverse_tokens occitan-novowel      pass=True  acc=0.220 base=0.220
+plant_slotted_latin            bpe16__drop-lm-spaced__edges-drop__as_written old_french-novowel   pass=True  acc=0.276 base=0.220
+plant_slotted_latin            bpe32__unit-fixed-spaced__edges-keep__as_written old_french-novowel   pass=True  acc=0.178 base=0.172
+plant_slotted_latin            bpe32__unit-fixed-spaced__edges-drop__as_written old_french-novowel   pass=True  acc=0.282 base=0.225
+plant_slotted_latin            bpe32__drop-none-nospace__edges-keep__reverse_tokens occitan-novowel      pass=True  acc=0.183 base=0.166
+plant_slotted_latin            bpe32__drop-lm-spaced__edges-keep__as_written latin-novowel        pass=True  acc=0.205 base=0.192
+plant_slotted_latin            bpe32__drop-lm-spaced__edges-drop__reverse_tokens latin-novowel        pass=True  acc=0.298 base=0.282
+plant_slotted_latin            bpe64__unit-fixed-spaced__edges-keep__reverse_tokens old_french-novowel   pass=True  acc=0.174 base=0.168
+plant_slotted_latin            bpe64__drop-none-nospace__edges-keep__reverse_tokens latin-novowel        pass=True  acc=0.215 base=0.183
+plant_slotted_latin            bpe64__drop-none-nospace__edges-drop__reverse_tokens old_french-novowel   pass=True  acc=0.324 base=0.289
+plant_slotted_latin            bpe64__drop-lm-spaced__edges-keep__reverse_tokens latin-novowel        pass=True  acc=0.222 base=0.184
+plant_slotted_latin            bpe64__drop-lm-spaced__edges-drop__reverse_tokens latin-novowel        pass=True  acc=0.317 base=0.322
+plant_slotted_latin            slots__unit-fixed-spaced__edges-drop__reverse_tokens old_french-novowel   pass=True  acc=0.154 base=0.100
+plant_slotted_latin            slots__drop-lm-spaced__edges-keep__as_written occitan-novowel      pass=True  acc=0.149 base=0.093
+plant_slotted_latin            slots__drop-lm-spaced__edges-drop__as_written occitan-novowel      pass=True  acc=0.162 base=0.119
+plant_slotted_latin            slots__unit-fixed-spaced__edges-drop__as_written occitan              pass=False acc=0.188 base=0.175
+done in 178s
