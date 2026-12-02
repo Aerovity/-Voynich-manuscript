@@ -1,0 +1,3274 @@
+{
+ "rows": [
+  {
+   "text": "null_glyph_markov",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.6895844022575679,
+   "n_shared": 121,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.04750675509702777,
+   "n_shared": 148,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "german",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.6680851063829787,
+   "n_shared": 84,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.49747036170052095,
+   "n_shared": 121,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.6217489351039839,
+   "n_shared": 148,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.3352326685660019,
+   "n_shared": 84,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.01191789891856103,
+   "n_shared": 121,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.6634625322997416,
+   "n_shared": 148,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.20695339427543835,
+   "n_shared": 84,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.27037891759100724,
+   "n_shared": 121,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.10177057731855345,
+   "n_shared": 148,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.13455328310010764,
+   "n_shared": 84,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.5702134009849276,
+   "n_shared": 120,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.026748971193415638,
+   "n_shared": 143,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.7538629623848916,
+   "n_shared": 83,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.5855081363217685,
+   "n_shared": 120,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.5995260663507109,
+   "n_shared": 143,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.2506851523456392,
+   "n_shared": 83,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.0009750243756093778,
+   "n_shared": 120,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.6819925501751264,
+   "n_shared": 143,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.34595179233621753,
+   "n_shared": 83,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.2394174903795367,
+   "n_shared": 120,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.6536784887788601,
+   "n_shared": 143,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.10836057916861279,
+   "n_shared": 83,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.7042127278159546,
+   "n_shared": 120,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.03383810057954757,
+   "n_shared": 152,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "german",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.526923076923077,
+   "n_shared": 82,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.5644114921223354,
+   "n_shared": 120,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.5578867060843029,
+   "n_shared": 152,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.8326530612244898,
+   "n_shared": 82,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.09342508788989451,
+   "n_shared": 120,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.769933108734925,
+   "n_shared": 152,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.8434616608335984,
+   "n_shared": 82,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.14463094964359624,
+   "n_shared": 120,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.5201836617562655,
+   "n_shared": 152,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r2",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.8665581773799838,
+   "n_shared": 82,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.5963870967741934,
+   "n_shared": 92,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.8545563754933928,
+   "n_shared": 113,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.7554330197859228,
+   "n_shared": 58,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.8564742589703588,
+   "n_shared": 92,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.671771851069448,
+   "n_shared": 113,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.8333333333333334,
+   "n_shared": 58,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.6610341760894424,
+   "n_shared": 92,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.6594333936106087,
+   "n_shared": 113,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.945300220056586,
+   "n_shared": 58,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.640484564282923,
+   "n_shared": 92,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.6764986553309621,
+   "n_shared": 113,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_d_latin_s1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.19183408943616334,
+   "n_shared": 58,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.3152195314038196,
+   "n_shared": 74,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.599089825549897,
+   "n_shared": 100,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "german",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.3622082585278277,
+   "n_shared": 49,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.5079588958291356,
+   "n_shared": 74,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.7447847314691523,
+   "n_shared": 100,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "italian",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.9339919173776381,
+   "n_shared": 49,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.07883817427385893,
+   "n_shared": 74,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.45435944071842677,
+   "n_shared": 100,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "latin",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.014745308310991948,
+   "n_shared": 49,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe16",
+   "K": 0.5063674954517889,
+   "n_shared": 74,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "bpe32",
+   "K": 0.4306764902880107,
+   "n_shared": 100,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_gm_pc_e_latin_s1",
+   "model": "latin_nv",
+   "kind": "null",
+   "scheme": "glyph",
+   "K": 0.3743730050159599,
+   "n_shared": 49,
+   "acc": [
+    null,
+    null
+   ],
+   "oracle_acc": [
+    null,
+    null
+   ],
+   "obj_found_minus_oracle": [
+    null,
+    null
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.5244405182567727,
+   "n_shared": 85,
+   "acc": [
+    0.20553543233955604,
+    0.27011762707545967
+   ],
+   "oracle_acc": [
+    0.7344664251880747,
+    0.7348082721134656
+   ],
+   "obj_found_minus_oracle": [
+    133028.07547358493,
+    129908.16376978887
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.5203772913329774,
+   "n_shared": 110,
+   "acc": [
+    0.18477756106622087,
+    0.21763132192449786
+   ],
+   "oracle_acc": [
+    0.5945017182130584,
+    0.5952694381927046
+   ],
+   "obj_found_minus_oracle": [
+    168835.20644143195,
+    162075.41808347602
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.9809653297076818,
+   "n_shared": 56,
+   "acc": [
+    0.5728150831243615,
+    0.5669455178563846
+   ],
+   "oracle_acc": [
+    0.9999071236184638,
+    0.9994054949254746
+   ],
+   "obj_found_minus_oracle": [
+    63111.79572809383,
+    60930.820409166685
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "italian",
+   "kind": "true",
+   "scheme": "bpe16",
+   "K": 0.9362531873406329,
+   "n_shared": 85,
+   "acc": [
+    0.7941395003250673,
+    0.7875069005053293
+   ],
+   "oracle_acc": [
+    0.7344664251880747,
+    0.7348082721134656
+   ],
+   "obj_found_minus_oracle": [
+    59268.312618045515,
+    57226.30484576445
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "italian",
+   "kind": "true",
+   "scheme": "bpe32",
+   "K": 0.9307367095439417,
+   "n_shared": 110,
+   "acc": [
+    0.6555679390730937,
+    0.66121703681685
+   ],
+   "oracle_acc": [
+    0.5945017182130584,
+    0.5952694381927046
+   ],
+   "obj_found_minus_oracle": [
+    102678.79871659665,
+    94680.90827324419
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "italian",
+   "kind": "true",
+   "scheme": "glyph",
+   "K": 1.0,
+   "n_shared": 56,
+   "acc": [
+    0.9992569889477106,
+    0.9985986666100471
+   ],
+   "oracle_acc": [
+    0.9999071236184638,
+    0.9994054949254746
+   ],
+   "obj_found_minus_oracle": [
+    93.0475650653243,
+    108.21143193321768
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "latin",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.6580750893921335,
+   "n_shared": 85,
+   "acc": [
+    0.42295904151574254,
+    0.43288462355089385
+   ],
+   "oracle_acc": [
+    0.7344664251880747,
+    0.7348082721134656
+   ],
+   "obj_found_minus_oracle": [
+    79853.99894249247,
+    80577.9188301444
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "latin",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.643852864466229,
+   "n_shared": 110,
+   "acc": [
+    0.38079316429831894,
+    0.36451653998046624
+   ],
+   "oracle_acc": [
+    0.5945017182130584,
+    0.5952694381927046
+   ],
+   "obj_found_minus_oracle": [
+    120939.47716891795,
+    112029.02124716621
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_italian_s1",
+   "model": "latin",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.9043062200956937,
+   "n_shared": 56,
+   "acc": [
+    0.7488622643261819,
+    0.7484818888275511
+   ],
+   "oracle_acc": [
+    0.9999071236184638,
+    0.9994054949254746
+   ],
+   "obj_found_minus_oracle": [
+    24278.648185536615,
+    23307.43253849435
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.8426193424129866,
+   "n_shared": 88,
+   "acc": [
+    0.22407081286495506,
+    0.21957728896732814
+   ],
+   "oracle_acc": [
+    0.7144777087774585,
+    0.7183074340321123
+   ],
+   "obj_found_minus_oracle": [
+    160687.6126811342,
+    155405.38304406236
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.7110416100081588,
+   "n_shared": 125,
+   "acc": [
+    0.20103809435536193,
+    0.19667685420343506
+   ],
+   "oracle_acc": [
+    0.573871535823524,
+    0.5799147690585855
+   ],
+   "obj_found_minus_oracle": [
+    200243.90010137012,
+    191799.51349675684
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.874468085106383,
+   "n_shared": 59,
+   "acc": [
+    0.5650662712021504,
+    0.5738022469975463
+   ],
+   "oracle_acc": [
+    0.9999536565019927,
+    0.999870862209978
+   ],
+   "obj_found_minus_oracle": [
+    62758.36624762858,
+    60166.91629618965
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "italian",
+   "kind": "true",
+   "scheme": "bpe16",
+   "K": 0.9755589501458131,
+   "n_shared": 88,
+   "acc": [
+    0.7821392158680137,
+    0.7871378761138135
+   ],
+   "oracle_acc": [
+    0.7144777087774585,
+    0.7183074340321123
+   ],
+   "obj_found_minus_oracle": [
+    99097.08285790833,
+    96245.12404208572
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "italian",
+   "kind": "true",
+   "scheme": "bpe32",
+   "K": 0.904493991803848,
+   "n_shared": 125,
+   "acc": [
+    0.6438965613124479,
+    0.647841246610133
+   ],
+   "oracle_acc": [
+    0.573871535823524,
+    0.5799147690585855
+   ],
+   "obj_found_minus_oracle": [
+    143690.2188486103,
+    139241.6229258814
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "italian",
+   "kind": "true",
+   "scheme": "glyph",
+   "K": 1.0,
+   "n_shared": 59,
+   "acc": [
+    0.9991194735378627,
+    0.9990960354698464
+   ],
+   "oracle_acc": [
+    0.9999536565019927,
+    0.999870862209978
+   ],
+   "obj_found_minus_oracle": [
+    123.31854477524757,
+    126.86274853697978
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "latin",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.7421155456321518,
+   "n_shared": 88,
+   "acc": [
+    0.4235795717860784,
+    0.43110498902328787
+   ],
+   "oracle_acc": [
+    0.7144777087774585,
+    0.7183074340321123
+   ],
+   "obj_found_minus_oracle": [
+    110805.39713849302,
+    106629.36046519736
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "latin",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.9136263128800443,
+   "n_shared": 125,
+   "acc": [
+    0.33923440541292055,
+    0.34337738366837417
+   ],
+   "oracle_acc": [
+    0.573871535823524,
+    0.5799147690585855
+   ],
+   "obj_found_minus_oracle": [
+    148982.95637274254,
+    141350.09211071872
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_italian_s2",
+   "model": "latin",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.9636587619340929,
+   "n_shared": 59,
+   "acc": [
+    0.822782463620354,
+    0.8207137015195213
+   ],
+   "oracle_acc": [
+    0.9999536565019927,
+    0.999870862209978
+   ],
+   "obj_found_minus_oracle": [
+    24208.44159459538,
+    23803.751652281382
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.5563739376770539,
+   "n_shared": 87,
+   "acc": [
+    0.23559514783927218,
+    0.305791208020753
+   ],
+   "oracle_acc": [
+    0.6802501895375285,
+    0.6737712963612144
+   ],
+   "obj_found_minus_oracle": [
+    145184.35334918997,
+    137953.4719998446
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.5127713920817369,
+   "n_shared": 109,
+   "acc": [
+    0.22467778620166792,
+    0.21240272032531726
+   ],
+   "oracle_acc": [
+    0.5391963608794541,
+    0.5271331416952956
+   ],
+   "obj_found_minus_oracle": [
+    183971.90312594903,
+    178608.95147078985
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.7381489841986456,
+   "n_shared": 58,
+   "acc": [
+    0.36770280515542075,
+    0.32125078875411905
+   ],
+   "oracle_acc": [
+    0.9999620924943139,
+    1.0
+   ],
+   "obj_found_minus_oracle": [
+    41814.33597050933,
+    40455.33010949765
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "italian",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.6388491268250787,
+   "n_shared": 87,
+   "acc": [
+    0.36535253980288096,
+    0.39493795134263476
+   ],
+   "oracle_acc": [
+    0.6802501895375285,
+    0.6737712963612144
+   ],
+   "obj_found_minus_oracle": [
+    137486.8797547213,
+    124361.70989542914
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "italian",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.5156900860871979,
+   "n_shared": 109,
+   "acc": [
+    0.3630401819560273,
+    0.3279464348313819
+   ],
+   "oracle_acc": [
+    0.5391963608794541,
+    0.5271331416952956
+   ],
+   "obj_found_minus_oracle": [
+    169885.24807102187,
+    159698.5255407396
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "italian",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.8709882427708929,
+   "n_shared": 58,
+   "acc": [
+    0.7898786959818044,
+    0.8078945523382177
+   ],
+   "oracle_acc": [
+    0.9999620924943139,
+    1.0
+   ],
+   "obj_found_minus_oracle": [
+    47848.9964134249,
+    45912.51942381024
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "latin",
+   "kind": "true",
+   "scheme": "bpe16",
+   "K": 0.9019580222566559,
+   "n_shared": 87,
+   "acc": [
+    0.7619408642911296,
+    0.731402930659749
+   ],
+   "oracle_acc": [
+    0.6802501895375285,
+    0.6737712963612144
+   ],
+   "obj_found_minus_oracle": [
+    65945.9143456202,
+    58356.18162232463
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "latin",
+   "kind": "true",
+   "scheme": "bpe32",
+   "K": 0.8310077519379846,
+   "n_shared": 109,
+   "acc": [
+    0.6056861258529189,
+    0.6009955829769333
+   ],
+   "oracle_acc": [
+    0.5391963608794541,
+    0.5271331416952956
+   ],
+   "obj_found_minus_oracle": [
+    94906.05852111935,
+    89102.23442537832
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s1",
+   "model": "latin",
+   "kind": "true",
+   "scheme": "glyph",
+   "K": 1.0,
+   "n_shared": 58,
+   "acc": [
+    0.9986353297952995,
+    0.9988431606253944
+   ],
+   "oracle_acc": [
+    0.9999620924943139,
+    1.0
+   ],
+   "obj_found_minus_oracle": [
+    77.9041990104597,
+    58.09698677796405
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.6206731536130164,
+   "n_shared": 82,
+   "acc": [
+    0.20434833797731644,
+    0.22358527898694103
+   ],
+   "oracle_acc": [
+    0.6649268082100388,
+    0.6602151311292586
+   ],
+   "obj_found_minus_oracle": [
+    142459.26422171207,
+    138151.12939413387
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.5575899702354109,
+   "n_shared": 109,
+   "acc": [
+    0.23166280758212002,
+    0.21275677231355902
+   ],
+   "oracle_acc": [
+    0.5161492877045641,
+    0.5021045436557902
+   ],
+   "obj_found_minus_oracle": [
+    186706.44582174864,
+    179232.12221454224
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "german",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.6763527054108216,
+   "n_shared": 57,
+   "acc": [
+    0.3886425179545544,
+    0.363708313846818
+   ],
+   "oracle_acc": [
+    1.0,
+    1.0
+   ],
+   "obj_found_minus_oracle": [
+    40571.949073813856,
+    40179.976676075836
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "italian",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.6186046511627907,
+   "n_shared": 82,
+   "acc": [
+    0.3479455280405008,
+    0.3863006799294888
+   ],
+   "oracle_acc": [
+    0.6649268082100388,
+    0.6602151311292586
+   ],
+   "obj_found_minus_oracle": [
+    128327.95197749394,
+    123797.47910358565
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "italian",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.39779005524861877,
+   "n_shared": 109,
+   "acc": [
+    0.257682194576351,
+    0.25966830952980535
+   ],
+   "oracle_acc": [
+    0.5161492877045641,
+    0.5021045436557902
+   ],
+   "obj_found_minus_oracle": [
+    161704.00085185032,
+    158552.4117029414
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "italian",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.8697780678851175,
+   "n_shared": 57,
+   "acc": [
+    0.7533456300773125,
+    0.7523833507213009
+   ],
+   "oracle_acc": [
+    1.0,
+    1.0
+   ],
+   "obj_found_minus_oracle": [
+    56674.05414917506,
+    55129.99770518887
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "latin",
+   "kind": "true",
+   "scheme": "bpe16",
+   "K": 0.9348999682438869,
+   "n_shared": 82,
+   "acc": [
+    0.7307405517836819,
+    0.7192143037018384
+   ],
+   "oracle_acc": [
+    0.6649268082100388,
+    0.6602151311292586
+   ],
+   "obj_found_minus_oracle": [
+    60910.5278998735,
+    56012.24319293664
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "latin",
+   "kind": "true",
+   "scheme": "bpe32",
+   "K": 0.6621387546722581,
+   "n_shared": 109,
+   "acc": [
+    0.5488795573172167,
+    0.580782098787639
+   ],
+   "oracle_acc": [
+    0.5161492877045641,
+    0.5021045436557902
+   ],
+   "obj_found_minus_oracle": [
+    89971.65857399511,
+    90777.13077623624
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_d_latin_s2",
+   "model": "latin",
+   "kind": "true",
+   "scheme": "glyph",
+   "K": 1.0,
+   "n_shared": 57,
+   "acc": [
+    1.0,
+    1.0
+   ],
+   "oracle_acc": [
+    1.0,
+    1.0
+   ],
+   "obj_found_minus_oracle": [
+    0.0,
+    0.0
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.7032299328429805,
+   "n_shared": 58,
+   "acc": [
+    0.28002343292325715,
+    0.29129625801116393
+   ],
+   "oracle_acc": [
+    0.8543497363796133,
+    0.8607952587692096
+   ],
+   "obj_found_minus_oracle": [
+    67141.43880860606,
+    65643.99187390297
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.3239795918367347,
+   "n_shared": 85,
+   "acc": [
+    0.24590793821563053,
+    0.2746468722974921
+   ],
+   "oracle_acc": [
+    0.8026588795819565,
+    0.8042663591813203
+   ],
+   "obj_found_minus_oracle": [
+    60093.11175289971,
+    60842.32984854508
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.2728725529364762,
+   "n_shared": 52,
+   "acc": [
+    0.23346738159070599,
+    0.23854660347551343
+   ],
+   "oracle_acc": [
+    0.41063449508489724,
+    0.42227488151658765
+   ],
+   "obj_found_minus_oracle": [
+    220092.45548326877,
+    217902.20307383128
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "italian_nv",
+   "kind": "true",
+   "scheme": "bpe16",
+   "K": 0.9623254303345242,
+   "n_shared": 58,
+   "acc": [
+    0.8082893966022261,
+    0.8199297084970023
+   ],
+   "oracle_acc": [
+    0.8543497363796133,
+    0.8607952587692096
+   ],
+   "obj_found_minus_oracle": [
+    19834.469816096418,
+    19304.770259679877
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "italian_nv",
+   "kind": "true",
+   "scheme": "bpe32",
+   "K": 0.75115562403698,
+   "n_shared": 85,
+   "acc": [
+    0.6893106893106893,
+    0.703372729893341
+   ],
+   "oracle_acc": [
+    0.8026588795819565,
+    0.8042663591813203
+   ],
+   "obj_found_minus_oracle": [
+    21445.482272453548,
+    24378.995188965288
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "italian_nv",
+   "kind": "true",
+   "scheme": "glyph",
+   "K": 0.3909531502423263,
+   "n_shared": 52,
+   "acc": [
+    0.2322386058981233,
+    0.22843601895734597
+   ],
+   "oracle_acc": [
+    0.41063449508489724,
+    0.42227488151658765
+   ],
+   "obj_found_minus_oracle": [
+    181572.13300975342,
+    178980.8820541607
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "latin_nv",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.9426877470355731,
+   "n_shared": 58,
+   "acc": [
+    0.2885910954891623,
+    0.291365171249397
+   ],
+   "oracle_acc": [
+    0.8543497363796133,
+    0.8607952587692096
+   ],
+   "obj_found_minus_oracle": [
+    54699.30165083986,
+    54859.0605850296
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "latin_nv",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.35932933394862326,
+   "n_shared": 85,
+   "acc": [
+    0.29854760623991394,
+    0.24697319112136062
+   ],
+   "oracle_acc": [
+    0.8026588795819565,
+    0.8042663591813203
+   ],
+   "obj_found_minus_oracle": [
+    52692.65420313866,
+    52073.44075610029
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_italian_s1",
+   "model": "latin_nv",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.8102189781021897,
+   "n_shared": 52,
+   "acc": [
+    0.19844727435210008,
+    0.20042127435492366
+   ],
+   "oracle_acc": [
+    0.41063449508489724,
+    0.42227488151658765
+   ],
+   "obj_found_minus_oracle": [
+    218133.98509755958,
+    214698.92498479813
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.5430839002267573,
+   "n_shared": 62,
+   "acc": [
+    0.32521500325215,
+    0.23374633626432187
+   ],
+   "oracle_acc": [
+    0.8275637782756378,
+    0.8284705568878231
+   ],
+   "obj_found_minus_oracle": [
+    69478.09798782546,
+    68677.57230126346
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.808520112809856,
+   "n_shared": 86,
+   "acc": [
+    0.18318481208833787,
+    0.19560706875581313
+   ],
+   "oracle_acc": [
+    0.7957380860131732,
+    0.8034628317950919
+   ],
+   "obj_found_minus_oracle": [
+    60419.439417441026,
+    59363.10930680076
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.6406962287608785,
+   "n_shared": 51,
+   "acc": [
+    0.2800157312208551,
+    0.2556573973383046
+   ],
+   "oracle_acc": [
+    0.4191808528569021,
+    0.4187768629278649
+   ],
+   "obj_found_minus_oracle": [
+    220078.1745046043,
+    212769.11846808164
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "italian_nv",
+   "kind": "true",
+   "scheme": "bpe16",
+   "K": 0.8751079136690647,
+   "n_shared": 62,
+   "acc": [
+    0.7198814771988148,
+    0.7370770050626165
+   ],
+   "oracle_acc": [
+    0.8275637782756378,
+    0.8284705568878231
+   ],
+   "obj_found_minus_oracle": [
+    27756.516217475117,
+    23308.596397255722
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "italian_nv",
+   "kind": "true",
+   "scheme": "bpe32",
+   "K": 0.9094872951435874,
+   "n_shared": 86,
+   "acc": [
+    0.7075552111584658,
+    0.7170351291407312
+   ],
+   "oracle_acc": [
+    0.7957380860131732,
+    0.8034628317950919
+   ],
+   "obj_found_minus_oracle": [
+    25287.93679593614,
+    24708.863664284872
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "italian_nv",
+   "kind": "true",
+   "scheme": "glyph",
+   "K": 0.674468085106383,
+   "n_shared": 51,
+   "acc": [
+    0.35878420135962696,
+    0.2748692455077417
+   ],
+   "oracle_acc": [
+    0.4191808528569021,
+    0.4187768629278649
+   ],
+   "obj_found_minus_oracle": [
+    174276.74943341909,
+    168409.8779628888
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "latin_nv",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.75,
+   "n_shared": 62,
+   "acc": [
+    0.22598829225988293,
+    0.2102984279243272
+   ],
+   "oracle_acc": [
+    0.8275637782756378,
+    0.8284705568878231
+   ],
+   "obj_found_minus_oracle": [
+    63377.55259141495,
+    59760.3137466769
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "latin_nv",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.45936237090255955,
+   "n_shared": 86,
+   "acc": [
+    0.24238667183262302,
+    0.26107176074980326
+   ],
+   "oracle_acc": [
+    0.7957380860131732,
+    0.8034628317950919
+   ],
+   "obj_found_minus_oracle": [
+    53399.01011611492,
+    52351.5053132567
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_italian_s2",
+   "model": "latin_nv",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.5040169133192389,
+   "n_shared": 51,
+   "acc": [
+    0.21546154278330243,
+    0.25695199627155507
+   ],
+   "oracle_acc": [
+    0.4191808528569021,
+    0.4187768629278649
+   ],
+   "obj_found_minus_oracle": [
+    212731.96301617922,
+    206280.54104166676
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.25102260495156076,
+   "n_shared": 71,
+   "acc": [
+    0.2731697691245149,
+    0.21890547263681592
+   ],
+   "oracle_acc": [
+    0.8224034729987503,
+    0.8229583788375198
+   ],
+   "obj_found_minus_oracle": [
+    75510.34055180522,
+    72794.36524678644
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.5973451327433628,
+   "n_shared": 91,
+   "acc": [
+    0.2362264673311185,
+    0.24343324598964658
+   ],
+   "oracle_acc": [
+    0.7684800664451827,
+    0.7683261967150252
+   ],
+   "obj_found_minus_oracle": [
+    64862.02993628848,
+    63485.24691302475
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.32139491046182844,
+   "n_shared": 48,
+   "acc": [
+    0.26503947514733683,
+    0.2822993447993448
+   ],
+   "oracle_acc": [
+    0.5818970310241299,
+    0.5666461916461917
+   ],
+   "obj_found_minus_oracle": [
+    185150.42245392647,
+    179644.29219067545
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "italian_nv",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.5315592698482516,
+   "n_shared": 71,
+   "acc": [
+    0.25942248240478855,
+    0.2810945273631841
+   ],
+   "oracle_acc": [
+    0.8224034729987503,
+    0.8229583788375198
+   ],
+   "obj_found_minus_oracle": [
+    81075.6339775757,
+    78160.04356284376
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "italian_nv",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.17819113088017255,
+   "n_shared": 91,
+   "acc": [
+    0.27692414174972313,
+    0.2326324535054643
+   ],
+   "oracle_acc": [
+    0.7684800664451827,
+    0.7683261967150252
+   ],
+   "obj_found_minus_oracle": [
+    82463.9225693469,
+    77266.66548806202
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "italian_nv",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.8408337280909522,
+   "n_shared": 48,
+   "acc": [
+    0.24235516512843322,
+    0.23633292383292384
+   ],
+   "oracle_acc": [
+    0.5818970310241299,
+    0.5666461916461917
+   ],
+   "obj_found_minus_oracle": [
+    158334.36070488003,
+    152626.6458624609
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "latin_nv",
+   "kind": "true",
+   "scheme": "bpe16",
+   "K": 0.7350164654226125,
+   "n_shared": 71,
+   "acc": [
+    0.3452608037887259,
+    0.39904137847348625
+   ],
+   "oracle_acc": [
+    0.8224034729987503,
+    0.8229583788375198
+   ],
+   "obj_found_minus_oracle": [
+    30233.49811183568,
+    27745.125377367425
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "latin_nv",
+   "kind": "true",
+   "scheme": "bpe32",
+   "K": 0.4394750937332619,
+   "n_shared": 91,
+   "acc": [
+    0.36766334440753046,
+    0.3668434843740014
+   ],
+   "oracle_acc": [
+    0.7684800664451827,
+    0.7683261967150252
+   ],
+   "obj_found_minus_oracle": [
+    22390.86304848583,
+    24587.83845524839
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s1",
+   "model": "latin_nv",
+   "kind": "true",
+   "scheme": "glyph",
+   "K": 0.6568160152526216,
+   "n_shared": 48,
+   "acc": [
+    0.4044812632047148,
+    0.399518837018837
+   ],
+   "oracle_acc": [
+    0.5818970310241299,
+    0.5666461916461917
+   ],
+   "obj_found_minus_oracle": [
+    145110.35882200347,
+    140333.97545647423
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.511543134872418,
+   "n_shared": 67,
+   "acc": [
+    0.2291780076211214,
+    0.19976255936015996
+   ],
+   "oracle_acc": [
+    0.7926646706586826,
+    0.784491377155711
+   ],
+   "obj_found_minus_oracle": [
+    89178.59438604454,
+    79423.40012668935
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.4308595182785182,
+   "n_shared": 95,
+   "acc": [
+    0.21163294797687862,
+    0.22239212818296655
+   ],
+   "oracle_acc": [
+    0.7687138728323699,
+    0.7851871551093678
+   ],
+   "obj_found_minus_oracle": [
+    74491.48175038083,
+    68917.7501462992
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "german_nv",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.5728643216080401,
+   "n_shared": 51,
+   "acc": [
+    0.18766426214840912,
+    0.18928952855617148
+   ],
+   "oracle_acc": [
+    0.5123301459486663,
+    0.5031785587143366
+   ],
+   "obj_found_minus_oracle": [
+    220536.19717857102,
+    213566.31687745178
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "italian_nv",
+   "kind": "wrong",
+   "scheme": "bpe16",
+   "K": 0.5222522744037373,
+   "n_shared": 67,
+   "acc": [
+    0.2265242242787153,
+    0.19195201199700074
+   ],
+   "oracle_acc": [
+    0.7926646706586826,
+    0.784491377155711
+   ],
+   "obj_found_minus_oracle": [
+    91276.40442956274,
+    87472.84720847593
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "italian_nv",
+   "kind": "wrong",
+   "scheme": "bpe32",
+   "K": 0.31117119331448934,
+   "n_shared": 95,
+   "acc": [
+    0.19205202312138728,
+    0.17252842231234625
+   ],
+   "oracle_acc": [
+    0.7687138728323699,
+    0.7851871551093678
+   ],
+   "obj_found_minus_oracle": [
+    86450.80235229403,
+    81197.86176352302
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "italian_nv",
+   "kind": "wrong",
+   "scheme": "glyph",
+   "K": 0.3801341156747695,
+   "n_shared": 51,
+   "acc": [
+    0.23413297545154615,
+    0.1967146417128617
+   ],
+   "oracle_acc": [
+    0.5123301459486663,
+    0.5031785587143366
+   ],
+   "obj_found_minus_oracle": [
+    186742.418208542,
+    179110.68444071448
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "latin_nv",
+   "kind": "true",
+   "scheme": "bpe16",
+   "K": 0.574083129584352,
+   "n_shared": 67,
+   "acc": [
+    0.37901469787697334,
+    0.2565608597850537
+   ],
+   "oracle_acc": [
+    0.7926646706586826,
+    0.784491377155711
+   ],
+   "obj_found_minus_oracle": [
+    33522.4251835217,
+    34720.13396071736
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "latin_nv",
+   "kind": "true",
+   "scheme": "bpe32",
+   "K": 0.4891848955150923,
+   "n_shared": 95,
+   "acc": [
+    0.25426300578034683,
+    0.29306562063692576
+   ],
+   "oracle_acc": [
+    0.7687138728323699,
+    0.7851871551093678
+   ],
+   "obj_found_minus_oracle": [
+    23340.523514373752,
+    19937.68865193054
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "pc_e_latin_s2",
+   "model": "latin_nv",
+   "kind": "true",
+   "scheme": "glyph",
+   "K": 0.978343949044586,
+   "n_shared": 51,
+   "acc": [
+    0.3434546776267964,
+    0.3438946244215023
+   ],
+   "oracle_acc": [
+    0.5123301459486663,
+    0.5031785587143366
+   ],
+   "obj_found_minus_oracle": [
+    175215.0706925438,
+    168754.85564733733
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  }
+ ],
+ "summary": {
+  "bpe16/d/true": {
+   "acc_min": 0.7192143037018384,
+   "acc_mean": 0.7617777679060778,
+   "K": [
+    0.9019580222566559,
+    0.9348999682438869,
+    0.9362531873406329,
+    0.9755589501458131
+   ]
+  },
+  "bpe16/e/true": {
+   "acc_min": 0.2565608597850537,
+   "acc_mean": 0.5581319159106124,
+   "K": [
+    0.574083129584352,
+    0.7350164654226125,
+    0.8751079136690647,
+    0.9623254303345242
+   ]
+  },
+  "bpe16/negatives": {
+   "n": 36,
+   "n_defined": 36,
+   "K_max": 0.9426877470355731,
+   "K_top3": [
+    0.8426193424129866,
+    0.8564742589703588,
+    0.9426877470355731
+   ],
+   "argmax": "pc_e_italian_s1 / latin_nv"
+  },
+  "bpe16/wrong_K_max": 0.9426877470355731,
+  "bpe16/null_K_max": 0.8564742589703588,
+  "bpe32/d/true": {
+   "acc_min": 0.5488795573172167,
+   "acc_mean": 0.6181082685934041,
+   "K": [
+    0.6621387546722581,
+    0.8310077519379846,
+    0.904493991803848,
+    0.9307367095439417
+   ]
+  },
+  "bpe32/e/true": {
+   "acc_min": 0.25426300578034683,
+   "acc_mean": 0.512388651837754,
+   "K": [
+    0.4394750937332619,
+    0.4891848955150923,
+    0.75115562403698,
+    0.9094872951435874
+   ]
+  },
+  "bpe32/negatives": {
+   "n": 36,
+   "n_defined": 36,
+   "K_max": 0.9136263128800443,
+   "K_top3": [
+    0.808520112809856,
+    0.8545563754933928,
+    0.9136263128800443
+   ],
+   "argmax": "pc_d_italian_s2 / latin"
+  },
+  "bpe32/wrong_K_max": 0.9136263128800443,
+  "bpe32/null_K_max": 0.8545563754933928,
+  "glyph/d/true": {
+   "acc_min": 0.9985986666100471,
+   "acc_mean": 0.9991937068732701,
+   "K": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "glyph/e/true": {
+   "acc_min": 0.22843601895734597,
+   "acc_mean": 0.32320968424933605,
+   "K": [
+    0.3909531502423263,
+    0.6568160152526216,
+    0.674468085106383,
+    0.978343949044586
+   ]
+  },
+  "glyph/negatives": {
+   "n": 36,
+   "n_defined": 36,
+   "K_max": 0.9809653297076818,
+   "K_top3": [
+    0.945300220056586,
+    0.9636587619340929,
+    0.9809653297076818
+   ],
+   "argmax": "pc_d_italian_s1 / german"
+  },
+  "glyph/wrong_K_max": 0.9809653297076818,
+  "glyph/null_K_max": 0.945300220056586
+ },
+ "code_sha256": "9cfe03ee01d46bb9106f9c6492906610ccab92cd47375e9e359c19621c0cff67"
+}

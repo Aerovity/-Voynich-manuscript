@@ -53,3 +53,8 @@ data/processed/plants/plant_naibbe_hard_*
 experiments/A4c-dev/runs2/
 experiments/A4c/nulls/
 experiments/A4c/modal/
+experiments/A6c-dev/plants/*.pages.json
+experiments/A6c-dev/plants/*.key.json
+experiments/A6c-dev/modal/
+experiments/A4d-dev/modal/
+experiments/A4d-dev/nulls/

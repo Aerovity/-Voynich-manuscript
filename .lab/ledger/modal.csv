@@ -13,3 +13,4 @@ A4c-dev(var+main+tm),A4c,none,100,2.5,2.19,2026-12-02T07:38Z,2026-12-02T08:15Z,P
 A7(controls+manuscript+pool2),A7,none,100,5.2,5.48,2026-12-02T07:14Z,2026-12-02T08:24Z,PI,experiments/A7/verdict.json
 A4c-dev-r2(plants+nulls o4),A4c,none,100,2.6,2.44,2026-12-02T08:34Z,2026-12-02T09:15Z,PI,experiments/A4c-dev/analysis2.json
 A4c(fresh controls+manuscript),A4c,none,100,2.0,1.67,2026-12-02T09:25Z,2026-12-02T09:55Z,PI,experiments/A4c/verdict.json
+A6c-dev(plants+nulls),A6c,none,100,0.3,0.14,2026-12-02T10:00Z,2026-12-02T10:20Z,PI,experiments/A6c-dev/analysis.json

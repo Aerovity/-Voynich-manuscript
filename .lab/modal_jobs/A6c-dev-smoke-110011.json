@@ -1,0 +1,56 @@
+{
+  "job_id": "A6c-dev-smoke-110011",
+  "hypothesis_id": "A6c-dev",
+  "fn": "voynich.modal_jobs.a6c:run_one",
+  "status": "done",
+  "gpu": "none",
+  "cores": 1.0,
+  "mem_gib": 2.0,
+  "timeout_s": 400,
+  "max_containers": 2,
+  "containers": 2,
+  "scaledown_window_s": 5,
+  "preemptible": true,
+  "region": null,
+  "n_inputs": 2,
+  "smoke_inputs": 1,
+  "est_seconds_per_input": 60,
+  "est_usd_initial": 0.004332,
+  "est_usd": 0.001918,
+  "tier": "auto",
+  "approved_by": "PI",
+  "justification": "A6c-dev, PI approval up to 5 USD (task message)",
+  "cumulative_before_usd": 33.633256,
+  "extra_pip": [
+    "numba==0.68.1",
+    "llvmlite==0.50.0"
+  ],
+  "local_files": {
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\latin.spaced.o4.npz": "/data/latin.spaced.o4.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\italian.spaced.o4.npz": "/data/italian.spaced.o4.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\data\\processed\\lm_dense\\german.spaced.o4.npz": "/data/german.spaced.o4.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\experiments\\A6-dev\\lm\\latin.spaced-novowel.o4.npz": "/data/latin.spaced-novowel.o4.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\experiments\\A6-dev\\lm\\italian.spaced-novowel.o4.npz": "/data/italian.spaced-novowel.o4.npz",
+    "C:\\Users\\House Computer\\Desktop\\Voynich manuscript\\experiments\\A6-dev\\lm\\german.spaced-novowel.o4.npz": "/data/german.spaced-novowel.o4.npz"
+  },
+  "start": "2026-12-02T10:00:11Z",
+  "end": "2026-12-02T10:00:39Z",
+  "wall_clock_s": 27.886,
+  "containers_used": 1,
+  "actual_usd": 0.000327,
+  "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+  "upper_bound_usd": 0.000978,
+  "result_path": "experiments/A6c-dev/modal/A6c-dev-smoke-110011/results.json",
+  "modal_app_id": "ap-Ol3RMRTPlPKIHRlzS1zdCE",
+  "git_commit": "3da7cc9ad39f57357989ef36e9fc2eef177c76e3",
+  "error": null,
+  "smoke": {
+    "wall_clock_s": 16.637,
+    "max_seconds_per_input": 7.0679,
+    "errors": []
+  },
+  "est_seconds_per_input_measured": 7.0679,
+  "container_seconds": {
+    "ta-01M8V35NQ33C5F0VHAEYGHVYHR": 18.661
+  }
+}

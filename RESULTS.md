@@ -151,3 +151,14 @@ Pre-registration `prereg/A4c.yaml` (commit 16c4042). Development on plants and n
 - **Verdict: killed** for a two-part token cipher of the Naibbe type, at the manuscript's hapax share and type count, with the whole text as one system, for Latin, Italian, German, Greek, Old French and vowel-less Italian.
 
 Limits. Not within reach (plant not read, or no plant): Hebrew, Arabic, Occitan, vowel-less Latin, Occitan, Old French and German. Currier A or B alone is not tested: plants cut to 56 or 40 pages are not read. The plants reach the manuscript's hapax share and types but not its edge coupling and token length (fingerprint distance 4.9 to 6.0). A text written with two different keys (one per dialect) has not been used as a plant. The statistic K was chosen on development data; the fresh controls are its only out-of-sample test (3 plants, 130 null pairs). Modal 1.67 USD for the run, 4.63 USD for development.
+
+## A6c-dev — one token per word with a word-internal cipher: not testable with these tools (2026-12-02)
+
+Plants and nulls only; no manuscript page was loaded. Files: `experiments/A6c-dev/`, `src/voynich/ciphers/wordint2.py`.
+
+- Plants: each word is one token; each letter is written with a glyph string from a table that depends on its position class (first, last, other). Variant d: one glyph per letter. Variant e: vowel-less plaintext, one or two glyphs per consonant, token length matched to the manuscript (about 4.0). Fingerprint distance 10 to 18 (variant d has far too high glyph entropy, z about +18 to +20; variant e too few hapaxes).
+- Reading: variant d is read exactly with position-tagged glyphs as units (accuracy 1.00). Variant e, the manuscript-like one, is read at 0.72 to 0.82 for Italian with 16 BPE merges and at 0.26 to 0.40 for Latin.
+- Decision statistic: the fold-pair key agreement K that worked for the Naibbe type does NOT work here. Meaningless glyph-Markov texts reach K 0.86 to 0.95 and wrong-language runs 0.91 to 0.98, the same range as true readings (0.39 to 1.00). Reason: tokens are self-contained, so the same frequent tokens occur in both page sets and the language model pushes them to the same frequent words whether or not there is a text behind them.
+- **Verdict of the round: no power.** No manuscript test was pre-registered or run. "One token = one Latin word under a word-internal cipher" stays open; it is not excluded by word order either (A7). What would be needed: a statistic that a meaningless but token-consistent solution cannot reach, for example agreement on held-out token types never seen in fitting, with a lexicon instead of a letter model.
+
+Modal 0.14 USD.
