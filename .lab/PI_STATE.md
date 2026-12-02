@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 05:12Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 05:58Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -37,20 +37,26 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| R-A3: red-team review (high effort) of the 3 A3 schemes that met the validation rule by the letter (null_excess 0.12-0.17 with interval above 0; G negative). PI position: not readings. No locked pages. | (new red-team agent, id in the task list) | `reviews/A3.md` |
-| A5-run: class-structure test, prereg/A5.yaml at 8c05d12, step 1 only, controls first (approval up to 3 USD logged 05:15Z) | ae7bfd45f94c75ae6 (resumed A5-dev worker) | `experiments/A5/{table.jsonl,power.json,verdict.json,summary.md}` |
+| A6-dev: word-internal cipher (each token = one word, position-dependent tables, homophones, vowel-less), PLANTS ONLY | (cryptanalyst agent dispatched 05:57Z; id in the task list) | `experiments/A6-dev/results.md`, `src/voynich/solvers/wordint.py` |
 
-State at 05:12Z (origin/main 608722e):
-- A4b DONE: two-part token cipher (Naibbe type) killed for all fit pages and for Currier A (0 of 78 cells pass either fold; D +0.18..+0.77, inside the null range; controls 8/8 full plants, 4/4 A size, 1/4 B size, 0/73 negatives). Currier B not tested. Nothing to validation.
-- A3: fold 0 + stability done. 3 stable schemes. A3-acc: passing keys decode homophonic / nomenclator / verbose plants, but Naibbe and slotted plants pass with keys that decode nothing, and the manuscript's passes have that profile (G below 0). Validation step running; expected outcome "passes the screen, not a reading"; if it "shows life" by the letter of the rule, send to red-team with that note.
-- Modal spend about 4.4 USD. Usage 04:14Z: all-models 17, Fable 6 (take a new reading at the next wave boundary).
+## Verdicts so far (origin/main ecc8df4)
+
+- A1 killed: Currier B is not Currier A under a glyph relabelling.
+- A2: no per-line key; line-edge tokens differ (option used in later attacks); no interleave.
+- A3 killed (homophonic / nomenclator / verbose with fixed units; 1,080 cells). Three schemes met the validation rule by the letter; red-team (`reviews/A3.md`) showed artefacts of the null set (no excess over a token-Markov null; split-half key agreement 0.62-0.66 against 0.96-0.99 for real readings). Locked pages unopened (0 of 8 uses).
+- A4 no_power (search too weak) -> A4b killed: two-part token cipher (Naibbe type), 13 language models, all fit pages and Currier A; Currier B not tested. Plants 8 of 8 read.
+- A5 killed: language-free class test (plants 12 of 12 detected incl. German and English); manuscript inside the null range; token order adds nothing to the class structure of token parts.
+- Method lessons now standard: token-order-preserving null in every decoder prereg; split-half key agreement on any candidate; power stated by decode accuracy; controls run before the manuscript.
+- Tools built: `voynich.solvers.classes` (language-free class induction), `voynich.solvers.robust` (class-start search), `voynich.solvers.twopart`, `voynich.units.split2`.
+
+Budget: usage 05:13Z all-models 18, Fable 7 (cap 42 / 30). Modal about 5.2 USD of 100 (ledger `.lab/ledger/modal.csv`).
 
 Workers often hit the 40-turn cap without reporting: check what is on disk, then resume the same agent with SendMessage and a narrowed, write-first instruction.
 
 ## Next steps, in order
 
-1. R-A3 returns: read reviews/A3.md; set the A3 registry status accordingly (expected: killed for homophonic / nomenclator / verbose families with fixed units, the 3 passes recorded as artefacts of a rule that lacked an absolute criterion); RESULTS + REGISTRY. Only if the red-team upholds a candidate: replicator, then PI decision on the locked test.
-2. A5-run returns: verify power and the rule; if a cell passes step 1, the PI runs step 2 (letters against 13 models) per prereg/A5.yaml; otherwise verdict killed for Naibbe-type homophonic ciphers in any language.
-3. Next new attack (design after A5): three-part / syllable model (token = onset + middle + coda, parts map to 0-2 letters), i.e. joint segmentation with multi-letter values; nomenclator with second key.
-4. Anything that shows life: red-team (high effort) + replicator. If a key survives: keys/<id>.json, translate.py, decoded text of every page.
-5. Keep QUEUE.md, REGISTRY.md, RESULTS.md, docs/ATTACK_PLAN.md current; usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD.
+1. A6-dev returns: check plants (round trip, fingerprint distance), decode accuracy, rule and margins, token-Markov null. If at least one variant is within reach at manuscript size: write prereg/A6.yaml (cells = unit tagging x 13 spaced models incl. vowel-less x scope all / A / B; controls first; rule from A6-dev; token-Markov null in the rule), commit, dispatch the Modal run (resume the A6-dev worker or the A4b worker ad45f6ddf62cde690).
+2. A7 design (only family left after A6 for a meaningful text): each token a code group. Readable only if the code is systematic. Idea: numbers in dictionary order (one-part code): the order of code groups correlates with the alphabetical order of plaintext words; test by monotone alignment of token "numeric" order (slot digits) with a language's alphabetically sorted lexicon, scored on held-out pages with a word n-gram model; plants first.
+3. If A6 and A7 are both negative: write the report honestly: no key found; list of excluded families with their limits; what would be needed next. Update README.md, REPORT.md, RESULTS.md, REGISTRY.md; final push.
+4. Anything that shows life: red-team (high effort) + replicator, split-half key agreement, token-Markov null. If a key survives: keys/<id>.json, translate.py, decoded text of every page.
+5. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
