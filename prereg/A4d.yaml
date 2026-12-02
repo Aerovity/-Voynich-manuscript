@@ -1,0 +1,54 @@
+# Pre-registration A4d: Naibbe-type cipher, each Currier dialect as its own system
+# Written by the PI on 2026-12-02. Known before writing: A4c (whole fit text as one system: killed, K at
+# most 0.225) and A4d-dev (PLANTS AND NULLS ONLY, experiments/A4d-dev/results.md):
+#  - a plant written with TWO keys (one per half of the pages) is NOT read by the whole-text test
+#    (K 0.18 and 0.26, accuracy 0.10 to 0.14). So if Currier A and B have different keys, A4c was blind.
+#  - power falls with size: 6 of 6 matched plants pass at 90 plant pages (about 15,000 tokens), 5 of 6 at
+#    82, 4 of 6 at 70, 3 of 6 at 57 (about 9,300 tokens); no null or wrong-language pair above 0.365.
+#  - page counts (metadata only): dev split Currier B 57 pages / 15,919 tokens; Currier A 82 pages / 8,552
+#    tokens (fit alone: B 41 / 11,426; A 56 / 5,693).
+# NOT known: nothing of this pipeline has been run on one dialect of the manuscript alone; no validation
+# page has been used by any decoder so far.
+id: A4d
+kind: decoder
+amends: prereg/A4c.yaml (same pipeline, statistic and threshold; new scopes)
+hypothesis: as A4c, but the pages of one Currier dialect are one system with their own key
+data:
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only
+  pages: voynich.data.load_pages("dev") = fit + validation, restricted to one Currier label; the validation pages serve as extra TRAINING text here (a dialect alone is too small on fit); this is validation call 1 of at most 3 for this leaf and is logged
+  split: inner split by bifolio of the scope's pages (voynich.harness.cell.inner_split, seed 408, k=5), folds 0 and 1; segmentation fitted on the scope's training pages only
+seed: 408
+pipeline: exactly as prereg/A4c.yaml (hard2.py 48a411fd7e96a1a9d2fbec396bd1e9d895343f7968757045d2a64ddc026789dc, robust.py and classes.py as pinned there; config o4; solver seeds 408 and 409, better training objective)
+statistic: K, fold-pair key agreement, experiments/A4c-dev/foldpair.py key_kappa, as in A4c
+rule: a cell passes when K > 0.575 (the A4c threshold, unchanged)
+cells:   # 13 x 2 x 2 = 52
+  language_models: the 13 of A4c
+  scope: [Currier B pages of dev, Currier A pages of dev]
+  line_edges: [keep, drop]
+fresh_controls:   # per scope, on the scope's own skeleton (same pages, loci and tokens per locus); run and judged BEFORE the manuscript batch
+  plants: 6 new matched plants (setting m1; latin, italian, german; cipher seeds 412 and 413; plaintext stretches not used before) poured into the skeleton of the scope; each with its true model and one model of another language group
+  nulls: 5 new texts derived from the scope's own pages with unused seeds (3 token-Markov of order 1 within lines, 2 glyph-Markov), each through all 13 models in both cells = 130 pairs per scope
+  scope_is_testable: at least 5 of the 6 plants pass with their true model, no wrong-language pair and no null pair passes
+  experiments/A4d/power.json is written before the manuscript batch is launched
+interpretation: >
+  A negative result is a verdict only for a testable scope and for the languages within reach (latin,
+  italian, german by these controls; greek, old_french and vowel-less italian by the A4c development
+  plants at full size). The cells of a scope that is not testable are run and reported, not interpreted;
+  a pass there still goes to confirmation, because the nulls bound the false-pass rate.
+confirmation_if_a_cell_passes: >
+  At most 3 passing cells. Red-team (high effort) first: own nulls through the passing model, page split
+  by quire, split-half kappa. Then one locked-test use per cell by the red-team evaluator: the pipeline
+  is refitted on the dialect's dev pages plus its locked pages with inner-split seed 409 and K must
+  exceed 0.575 again; the letters of that key must agree with the dev key (kappa over 0.575). Then the
+  replicator. No decoded text is shown or judged before the red-team review is done.
+verdicts:
+  killed_for_scope: the scope is testable and none of its cells passes
+  not_testable: the scope's fresh controls fail
+  candidate: a cell passes and is confirmed
+flexibility: 52 cells, one statistic, one threshold fixed before A4c; no choice is made on manuscript numbers
+multiple_comparisons: 52 cells; 260 fresh null pairs plus all earlier null and wrong-language pairs (none above 0.40 in about 470) estimate the false-pass rate
+never: no decoded manuscript text is printed, glossed or judged by eye at any stage before review (CLAUDE.md rule 1)
+compute: Modal through voynich.modal_jobs.runner; about 1,400 runs; PI approval up to 6 USD
+validation_calls: 1 (this run)
+locked_uses: 0 at screening
