@@ -1,0 +1,83 @@
+# Pre-registration A4c: two-part token cipher (Naibbe type) at manuscript difficulty, judged by key agreement
+# Written by the PI on 2026-12-02. Known before writing:
+#  - A4b: the manuscript's D values with the order-3 pipeline (+0.18 to +0.77, 78 cells); A5; A7.
+#  - P-hard: the A4b and A5 rules have no power on plants matched to the manuscript's hapax share and types.
+#  - A4c-dev rounds 1 and 2 and experiments/A4c-dev/foldpair.py: PLANTS AND NULLS ONLY (the nulls include
+#    8 texts derived from the manuscript's fit pages: shuffles, glyph Markov, token bag, token Markov).
+#  - NOT known: no key agreement of any kind has been computed for the manuscript; the order-4 pipeline has
+#    never been run on a manuscript page; A4b did not store its manuscript keys.
+id: A4c
+kind: decoder
+amends: prereg/A4b.yaml (same hypothesis; new search config and a new decision statistic)
+hypothesis: >
+  As A4 and A4b: each token is one glyph string for one letter, or a prefix string plus a suffix string
+  for two letters; many strings per letter; no word spaces. New here: the cipher may be as hard as the
+  manuscript looks (hapax share about 0.70 and about 4,300 types at 15,000 tokens, as with 48 tables per
+  role used unevenly). In that regime a true key is found only in part (0.76 to 0.86 of held-out letters
+  on plants) and compression-based scores do not see it; what a true partial key has and a meaningless
+  solution lacks is that independent fits give the SAME letters to the same strings.
+data:
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only
+  split: fit only; inner split by bifolio (voynich.harness.cell.inner_split, seed 408, k=5), folds 0 and 1
+seed: 408
+pipeline:   # voynich.solvers.hard2.run_one, config "o4"; the run stops if a pinned file differs
+  code:
+    src/voynich/solvers/hard2.py: 48a411fd7e96a1a9d2fbec396bd1e9d895343f7968757045d2a64ddc026789dc
+    src/voynich/solvers/robust.py: 1eb7388d3923b5197731bce83e86718ab769ed9e78be96f7c982c0fe57fdd0f4
+    src/voynich/solvers/classes.py: 44447f552f1041237eff125d93b25a3c21fb1d8fcda82f460850114672927a4c
+  settings: >
+    exactly the settings dict of experiments/A4c-dev/results.md with the round-2 changes of results2.md:
+    segmentation fit_split2 (mode eva, lam 1.0) on the training pages; units under 5 training occurrences
+    pooled per role; lines joined per page; robust.solve (class start, 30 classes, 3 starts) under the
+    nospace order-3 model of the language, then the low-temperature polish (final_iters_per_unit 2000)
+    under the nospace order-4 model; solver seeds 408 and 409; the run with the better TRAINING objective
+    gives the main key of a fold; split-half keys stored as in round 2.
+statistic: >
+  K(text, model, cell) = fold-pair key agreement, exactly as in experiments/A4c-dev/foldpair.py (function
+  key_kappa, file committed with this prereg): the main key of fold 0 and the main key of fold 1 are
+  compared on the unit types present in both, pooled units excluded, every unit type counted once;
+  kappa = (agree - chance) / (1 - chance). Fewer than 20 shared units: undefined, counts as not passing.
+  The two keys share about 60 percent of their training pages; the calibration below was made with the
+  same overlap.
+rule: >
+  A cell passes when K > 0.575. Calibration (development, config o4, 105-page texts): 98 null pairs
+  (text x model) at most 0.354; 38 wrong-language pairs at most 0.392; plants with their true model:
+  latin 0.768 to 0.812 (4 plants), italian 0.777 to 0.886 (4), german 0.828, greek 0.825, old_french
+  0.839, vowel-less italian 0.758. The threshold is the midpoint of 0.392 and 0.758.
+  Reported, not decisive: split-half kappa per fold (development rule: over 0.611 on both folds), the
+  seed-pair kappa within each fold, D and nativeness.
+cells:   # 13 x 2 = 26
+  language_models: [latin, italian, occitan, old_french, german, hebrew, arabic, greek, latin vowel-less, italian vowel-less, occitan vowel-less, old_french vowel-less, german vowel-less]
+  scope: all fit pages only    # Currier A and B alone are NOT tested: plants cut to 56 and 40 pages are not read (accuracy 0.05 to 0.14)
+  line_edges: [keep, drop]     # drop = first and last token of every locus removed
+  missing order-4 models (occitan vowel-less, old_french vowel-less) are built with lm_dense exactly as the others before any run
+power_by_language: >
+  From development: within reach = latin, italian, german, greek, old_french, vowel-less italian.
+  Not within reach (their plant is not read): hebrew, vowel-less latin; occitan (one of its two main keys
+  failed). No plant exists for arabic and for the vowel-less occitan, old_french and german models. A
+  negative result is a verdict only for the languages within reach; the other cells are run and reported.
+fresh_controls:   # new texts, never used in development; run and judged BEFORE the manuscript is run
+  plants: 3 new matched plants (setting m1, cipher seed 410, plaintext from the last third of the corpus): latin, italian, german; each with its true model and with two models of other language groups
+  nulls: 5 new texts derived from the fit pages with seeds not used before (3 token-Markov of order 1 over whole tokens within lines, 2 glyph-Markov), each through all 13 models in both cells = 130 pairs
+  condition: >
+    At least 2 of the 3 fresh plants pass with their true model, no wrong-language pair passes and no
+    fresh null pair passes. If this fails the verdict is no_power and the manuscript is not run.
+    experiments/A4c/power.json is written before the manuscript batch is launched.
+confirmation_if_a_cell_passes: >
+  At most 3 passing cells (highest K first). For each: the same statistic on the dev split (fit +
+  validation pages, 161 pages), inner split with seed 409, folds 0 and 1 (this is validation call 1 of at
+  most 3 for the cell); it must exceed 0.575 again, and the letters of the dev keys must agree with the
+  fit keys (kappa over 0.575 between the fold-0 key of each). Then red-team (high effort; own nulls
+  through the passing model, page split by quire, split-half) and replicator. The locked pages are opened
+  only by the red-team evaluator. No decoded text is shown or judged before the red-team review is done.
+verdicts:
+  killed: fresh controls hold and no cell passes; limited to the languages within reach, the whole text as one system (not Currier A or B alone), and ciphers no harder than the matched plants
+  no_power: fresh controls fail
+  candidate: a cell passes and is confirmed on the dev split
+flexibility: 26 cells, one statistic, one threshold fixed here; no choice is made on manuscript numbers
+multiple_comparisons: 26 cells; the 130 fresh null pairs and the 136 development null and wrong-language pairs estimate the false-pass rate directly (0 of 136 above 0.40 in development)
+never: no decoded manuscript text is printed, glossed or judged by eye at any stage before review (CLAUDE.md rule 1)
+compute: Modal through voynich.modal_jobs.runner; about 700 runs; PI approval up to 6 USD
+validation_calls: 0 at screening; at most 3 per confirmed cell
+locked_uses: 0
