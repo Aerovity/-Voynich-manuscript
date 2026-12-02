@@ -30,8 +30,8 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A3-acc | A3 | cryptanalyst | Plant decode accuracy of passing schemes (power statement) | running |
 | A4-dev | A4 | cryptanalyst | Two-part token solver, developed on plants and nulls only | done: reads Naibbe plants blind, 0.95 to 0.97 of letters |
 | A4-run | A4 | modal-runner | Two-part token cipher (`prereg/A4.yaml`): controls first | done: no_power (6 of 8 plants; search misses shorter texts); manuscript NOT run |
-| A4-search | A4 | cryptanalyst | Robust search for the two-part solver, plants and nulls only | running |
-| A4b | A4 | modal-runner | Two-part token cipher on the manuscript with the robust search, after `prereg/A4b.yaml` | todo |
+| A4-search | A4 | cryptanalyst | Robust search for the two-part solver, plants and nulls only | done: class-start search, 8 of 8 full-size plants, A size 4 of 4, B size 1 of 4 |
+| A4b-run | A4 | modal-runner | Two-part token cipher with the robust search (`prereg/A4b.yaml`): controls, then the manuscript | running |
 | A5-dev | A5 | cryptanalyst | Language-free homophone merging (class induction, dialect-tied), plants and nulls only | running |
 | A5 | A5 | cryptanalyst + modal-runner | Class induction on the manuscript, after `prereg/A5.yaml` | todo |
 | A6 | A6 | cryptanalyst | Joint segmentation + key (letters emit glyph strings of variable length), if A3 plants show families out of reach | todo |

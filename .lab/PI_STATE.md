@@ -39,7 +39,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 |---|---|---|
 | A3-stability: top-20 schemes, folds 1-4, manuscript + 10 nulls, Modal (approval up to 5 USD, logged 04:40Z) | a4386823ee716d2b5 (resumed A3-run worker) | `experiments/A3/results/screen_fold{1..4}.jsonl`, `experiments/A3/analysis_stability/report.md` |
 | A3-acc: plant decode accuracy for passing schemes (plants only) | a27dbeff5e7a828d8 | `experiments/A3-acc/accuracy.json`, `summary.md` |
-| A4-search: robust search for the two-part solver (plants only) | a84425186f85040b3 | `experiments/A4-search/results.md`, `src/voynich/solvers/robust.py` |
+| A4b-run: robust two-part attack, prereg/A4b.yaml at 66f89b8, controls then manuscript (approval up to 5 USD, logged 04:51Z); worker must NOT run validation | ad45f6ddf62cde690 (resumed A4-run worker) | `experiments/A4b/results/{table.jsonl,power.json,verdict.json}`, `summary.md` |
 | A5-dev: language-free homophone merging (plants only) | ae7bfd45f94c75ae6 | `experiments/A5-dev/results.md`, `src/voynich/solvers/classes.py` |
 
 State at 04:41Z (origin/main fcb27e8):
@@ -52,7 +52,7 @@ Workers often hit the 40-turn cap without reporting: check what is on disk, then
 ## Next steps, in order
 
 1. A3: when stability and accuracy return: fold stability cost into the Modal ledger; for stable schemes (4 of 5 folds) run the validation step of the prereg (at most 5 schemes; key refitted on all fit, 8 restarts x 3 seeds, scored on validation, nulls regenerated with the validation skeleton, bootstrap interval of null_excess). Report A3 with the power table by token accuracy. Anything that "shows life" by the letter of the rule goes to red-team with the PI note above.
-2. A4b: when A4-search returns with a search that reads 8 of 8 full-size and at least 3 of 4 scope-size plants: write prereg/A4b.yaml (same cells and rule as A4, new search, same controls), commit, dispatch on Modal.
+2. A4b: A4-search done and committed 66f89b8 (class-start search: 8 of 8 full size, A size 4 of 4, B size 1 of 4, 0 of 28 negative controls). When A4b-run returns: check hashes, control counts, that keys were chosen by training objective, cost into the ledger; apply verdict. Any cell passing both folds: PI runs the confirmation on validation (at most 5 cells, 3 calls each), then red-team (high effort) + replicator.
 3. A5: when A5-dev returns: prereg/A5.yaml (class induction on the manuscript, dialect-tied; then mono substitution of the class sequence against the 13 models), commit, dispatch.
 4. A6 joint segmentation + key; A7 nomenclator / fractionation; A8 cribs on survivors.
 5. If a key survives review: keys/<id>.json, translate.py, decoded text of every page.
