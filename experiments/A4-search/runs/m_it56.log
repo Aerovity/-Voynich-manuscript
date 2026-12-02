@@ -1,0 +1,4 @@
+{"start": 0, "objective": 1691.5, "cpu_s": 24.12, "acc_dev": 0.117, "unit_agree_train": 0.106, "relabel_agree_train": 0.409, "pure_group_share": 0.008, "success": false}
+{"start": 1, "objective": -2111.9, "cpu_s": 22.33, "acc_dev": 0.493, "unit_agree_train": 0.507, "relabel_agree_train": 0.551, "pure_group_share": 0.096, "success": false}
+{"start": 2, "objective": 1629.0, "cpu_s": 22.93, "acc_dev": 0.119, "unit_agree_train": 0.126, "relabel_agree_train": 0.391, "pure_group_share": 0.051, "success": false}
+SUMMARY 0 / 3 cpu_s_mean 23.126666666666665

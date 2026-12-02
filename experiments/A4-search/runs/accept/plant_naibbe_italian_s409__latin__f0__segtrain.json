@@ -1,0 +1,79 @@
+{
+ "J_uni": 7.838358351998225,
+ "J_ngram": 7.691725853181611,
+ "n_units": 317,
+ "n_train_units": 20772,
+ "n_heldout_units": 6391,
+ "n_heldout_unk": 0,
+ "input_sha256": {
+  "train": "7038aea1f0836161c75af1563fe8fab05d0d94c9a50214072e8b0e70c280a772",
+  "dev": "ee6435e22f7247c9f1afcaac4469594df3b4ac35c3061f2523110f42b47ea8d9"
+ },
+ "J": 7.899041910829026,
+ "gain": -0.06068355883080123,
+ "gain_ci95": [
+  -0.08932513391551465,
+  -0.036321097517032094
+ ],
+ "gap_to_ngram": 0.20731605764741534,
+ "gap_to_ngram_ci95": [
+  0.17283092945966244,
+  0.24183874732309765
+ ],
+ "nativeness": 1.2417760955494144,
+ "key_bits": 1433.969140070073,
+ "restart_scores": [
+  -1163.9232390333636,
+  -1243.2004395880504,
+  -1201.6584197103948
+ ],
+ "seconds_solve": 38.096,
+ "solver_objective_fit": -31.981719060931937,
+ "lm_bits_per_symbol_heldout": 3.8290698229094127,
+ "n_train_pages": 82,
+ "n_dev_pages": 23,
+ "robust_cfg": {
+  "init": "classes",
+  "n_classes": 30,
+  "starts": 3,
+  "final_top": 1,
+  "class_restarts": 2,
+  "class_ils_iters": 30,
+  "class_time_s": 40.0,
+  "class_solve_restarts": 8,
+  "polish_iters_per_unit": 600,
+  "time_limit_s": 900.0
+ },
+ "seg_fit": "train",
+ "split_seed": 408,
+ "solver_seed": 408,
+ "fold": 0,
+ "text_acc_dev": 0.42219043077412177,
+ "seg_acc_dev": {
+  "n_tokens": 4117,
+  "role_acc": 0.9742530969152295,
+  "role_and_split_acc": 0.9640514938061695
+ },
+ "run_id": "plant_naibbe_italian_s409__latin__f0__segtrain",
+ "text": "plant_naibbe_italian_s409",
+ "lm_file": "latin.nospace.o3.npz",
+ "tag": {
+  "group": "wrong_language",
+  "text": "plant_naibbe_italian_s409",
+  "model": "latin",
+  "fold": 0,
+  "seg": "train",
+  "spec_id": "plant_naibbe_italian_s409__latin__f0__segtrain"
+ },
+ "pages_sha256": "dd4e2287b4ce86ae460d8dd55c502b542c97a70acfdaaae73d77f41a3646c49b",
+ "seconds_wall": 40.768,
+ "job_id": "A4-search-b01",
+ "provenance": {
+  "seed": 408,
+  "git_commit": "b1e9bca59214e010591bfd5435a95733cbc874fc",
+  "data_hashes": {
+   "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+  }
+ }
+}

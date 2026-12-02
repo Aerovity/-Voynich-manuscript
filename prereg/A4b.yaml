@@ -1,0 +1,70 @@
+# Pre-registration A4b: two-part token cipher, robust search (amends A4; A4 itself stays as written)
+# Written by the PI on 2026-12-02. Known before writing: prereg/A4.yaml ended as no_power on its controls
+# (experiments/A4/summary.md); NO manuscript page has gone through the two-part pipeline, with either
+# search. The new search was developed on plants and nulls only (experiments/A4-search/results.md).
+# Also known: the A3 fold-0 screening table (fixed unit schemes; a different attack).
+id: A4b
+kind: decoder
+amends: prereg/A4.yaml
+hypothesis: same as A4 (each token = one glyph string for one letter, or a prefix string plus a suffix string for two letters; several strings per letter; no word spaces)
+data:
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only
+  screening: fit split only; inner split by bifolio of the scope's pages (voynich.harness.cell.inner_split, seed 408, k=5), folds 0 and 1
+  confirmation: segmentation and key refitted on the fit split, scored on the validation pages of the scope
+seed: 408
+pipeline:   # voynich.solvers.robust.pipeline; code pinned by SHA-256, the run stops if either file differs
+  code:
+    src/voynich/solvers/robust.py: 1eb7388d3923b5197731bce83e86718ab769ed9e78be96f7c982c0fe57fdd0f4
+    src/voynich/solvers/classes.py: 44447f552f1041237eff125d93b25a3c21fb1d8fcda82f460850114672927a4c
+  segmentation: >
+    voynich.units.split2.fit_split2 (mode eva, lam 1.0, default starts) fitted on ALL fit pages that are not
+    in the run's held-out fold (ciphertext only, same paragraph and line-edge preprocessing), whatever the
+    scope. For scope "all" this is the scope's own training pages, as in A4. Change from A4 for the Currier
+    scopes: there the segmentation was fitted on the scope's training pages only, which is too little text
+    (73 percent of tokens typed right at Currier A size against 97 percent at full size).
+  rare_units: units with fewer than 5 occurrences in the scope's training stream are pooled per role
+  lines: all loci of a page joined into one line
+  language_model: dense order-3 model, variant nospace
+  search: >
+    voynich.solvers.robust.solve with robust = {init: classes, n_classes: 30, starts: 3, final_top: 1,
+    class_restarts: 2, class_ils_iters: 30, class_time_s: 40, class_solve_restarts: 8, class_solve_ipu: 3000,
+    polish_t0: 0.3, polish_iters_per_unit: 600}: units are first grouped into 30 classes without any
+    language model (class-bigram likelihood, roles given), the classes are mapped to letters by the
+    existing annealer, then the key is refined unit by unit at low temperature. Two runs per cell and
+    fold, solver seeds 408 and 409; the run with the better TRAINING objective gives the key. No held-out
+    number is used for any choice.
+cells: same 78 as A4 (13 language models x scope all / Currier A / Currier B x line edges keep / drop)
+statistic: same as A4 (D = J - J_ngram on the held-out fold with its 95 percent interval; nativeness)
+screening_rule: same as A4 (upper end of the interval of D below -0.15 AND nativeness at most 1.15, on fold 0 AND fold 1)
+controls:   # same code, settings and rule; run and judged BEFORE any manuscript run
+  plants: the 4 Naibbe plants with the model of their true language, folds 0 and 1 = 8 runs, with the share of held-out letters right
+  plants_scope_size: the Latin and Italian seed-408 plants cut to the page count of the Currier A scope and of the Currier B scope (first pages in order), segmentation fitted on all pages of the plant outside the run's held-out fold, folds 0 and 1 = 8 runs
+  wrong_language: each of the 4 full plants with german and with the other Romance model, fold 0 = 8 runs (must not pass)
+  nulls: the same 5 meaningless texts as A4 through all 13 models, fold 0 = 65 runs (must not pass)
+power: >
+  Full scope: at least 7 of the 8 full-size plant runs pass with at least 0.90 of held-out letters right,
+  no wrong-language run passes, no null run passes. Currier scope: at least 3 of its 4 scope-size plant
+  runs pass with at least 0.90 of letters right. If the full-scope condition fails the manuscript is not
+  run. If it holds, all 78 manuscript cells are run; a Currier scope without power is reported as "not
+  tested" when nothing passes in it (a pass in such a scope still goes to confirmation, because the
+  negative controls bound the false-pass rate). Development result, for the record: full size 8 of 8,
+  Currier A size 4 of 4, Currier B size 1 of 4. The plants are easier than the manuscript (fingerprint
+  distance 12.8 to 15.2; hapax share 0.43 to 0.48 against 0.72); this limit is stated with the result.
+confirmation_rule: >
+  As A4: at most 5 passing cells (most negative mean D first) go to validation. Segmentation refitted on
+  all fit pages, key on all fit pages of the scope (same search, seeds 408 and 409, better training
+  objective), then D and nativeness on the validation pages of the scope with a 95 percent bootstrap
+  interval over validation bifolios (key not refitted). "Shows life" = both inequalities hold on
+  validation. Anything that shows life goes to red-team and replicator before any claim; the locked pages
+  are opened only by the red-team evaluator.
+verdicts:
+  killed: no cell passes screening in a scope that has power (limited to this cipher family, these 13 language models, that scope, and texts at least as easy to search as the plants)
+  no_power: the full-scope plant or the negative controls fail
+  candidate: shows life on validation
+flexibility: log2(78) = 6.3 bits for the cell choice plus the key bits plus the segmentation model bits; reported against the total held-out gain in bits
+multiple_comparisons: 78 cells, both folds required; 73 negative-control runs estimate the false-pass rate of the rule directly
+never: no decoded manuscript text is printed, glossed or judged by eye at any stage (CLAUDE.md rule 1)
+compute: Modal through voynich.modal_jobs.runner; about 490 runs of about one minute; PI approval up to 5 USD
+validation_calls: at most 1 per confirmed cell planned, hard maximum 3 per cell, 5 cells
+locked_uses: 0

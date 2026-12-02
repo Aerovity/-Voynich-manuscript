@@ -1,0 +1,79 @@
+{
+ "J_uni": 7.004472111767128,
+ "J_ngram": 6.980604317645479,
+ "n_units": 212,
+ "n_train_units": 6941,
+ "n_heldout_units": 1901,
+ "n_heldout_unk": 0,
+ "input_sha256": {
+  "train": "4bcb64739def6010efee9655b01548829ce6fff03e211b773053ee190498fedf",
+  "dev": "d19b19cc17089bd86154faf6591b5ba95e6b36f2bc065bef8ac7fdeb662f2aff"
+ },
+ "J": 6.957439323168899,
+ "gain": 0.047032788598229125,
+ "gain_ci95": [
+  -0.0035370854370998695,
+  0.09662055580211507
+ ],
+ "gap_to_ngram": -0.023164994476580603,
+ "gap_to_ngram_ci95": [
+  -0.1285851601313021,
+  0.06741245389188998
+ ],
+ "nativeness": 1.2221377978146315,
+ "key_bits": 958.9951346840868,
+ "restart_scores": [
+  1511.794814006982,
+  -1995.762836408343,
+  1689.5960712570813
+ ],
+ "seconds_solve": 35.582,
+ "solver_objective_fit": 1784.6429651945,
+ "lm_bits_per_symbol_heldout": 3.7685142899924275,
+ "n_train_pages": 44,
+ "n_dev_pages": 12,
+ "robust_cfg": {
+  "init": "classes",
+  "n_classes": 30,
+  "starts": 3,
+  "final_top": 1,
+  "class_restarts": 2,
+  "class_ils_iters": 30,
+  "class_time_s": 40.0,
+  "class_solve_restarts": 8,
+  "polish_iters_per_unit": 600,
+  "time_limit_s": 900.0
+ },
+ "seg_fit": "train",
+ "split_seed": 408,
+ "solver_seed": 408,
+ "fold": 0,
+ "text_acc_dev": 0.07572936064556177,
+ "seg_acc_dev": {
+  "n_tokens": 1042,
+  "role_acc": 0.7216890595009597,
+  "role_and_split_acc": 0.6928982725527831
+ },
+ "run_id": "plant_naibbe_latin__first56__latin__f0__segtrain",
+ "text": "plant_naibbe_latin__first56",
+ "lm_file": "latin.nospace.o3.npz",
+ "tag": {
+  "group": "size_A",
+  "text": "plant_naibbe_latin__first56",
+  "model": "latin",
+  "fold": 0,
+  "seg": "train",
+  "spec_id": "plant_naibbe_latin__first56__latin__f0__segtrain"
+ },
+ "pages_sha256": "81a0e9b2579acc31a9fd9bb8ec3c37c004afa0f2b98b9fecda70b6e6de546868",
+ "seconds_wall": 36.684,
+ "job_id": "A4-search-b01",
+ "provenance": {
+  "seed": 408,
+  "git_commit": "b1e9bca59214e010591bfd5435a95733cbc874fc",
+  "data_hashes": {
+   "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+  }
+ }
+}

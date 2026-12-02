@@ -1,0 +1,79 @@
+{
+ "J_uni": 6.631375077031038,
+ "J_ngram": 6.596261832798017,
+ "n_units": 163,
+ "n_train_units": 3394,
+ "n_heldout_units": 825,
+ "n_heldout_unk": 0,
+ "input_sha256": {
+  "train": "ee21634896edfc5fa33fa5cb18c5446f2870154ab1031322374cd0613990a110",
+  "dev": "84b0f5fbed5d97b2987179b8447707c1435f4f9ae8aa40c9ce13f95e6f57cba9"
+ },
+ "J": 6.599060599232017,
+ "gain": 0.03231447779902119,
+ "gain_ci95": [
+  1.2320938211820189e-05,
+  0.0533647163985882
+ ],
+ "gap_to_ngram": 0.0027987664339992335,
+ "gap_to_ngram_ci95": [
+  -0.08264535810258983,
+  0.1028514438430117
+ ],
+ "nativeness": 1.274998980202061,
+ "key_bits": 715.947739912938,
+ "restart_scores": [
+  938.7964191184819,
+  915.0963637144414,
+  1113.474765577228
+ ],
+ "seconds_solve": 36.382,
+ "solver_objective_fit": 1194.6744583691052,
+ "lm_bits_per_symbol_heldout": 3.7733365651108013,
+ "n_train_pages": 22,
+ "n_dev_pages": 6,
+ "robust_cfg": {
+  "init": "classes",
+  "n_classes": 30,
+  "starts": 3,
+  "final_top": 1,
+  "class_restarts": 2,
+  "class_ils_iters": 30,
+  "class_time_s": 40.0,
+  "class_solve_restarts": 8,
+  "polish_iters_per_unit": 600,
+  "time_limit_s": 900.0
+ },
+ "seg_fit": "train",
+ "split_seed": 408,
+ "solver_seed": 408,
+ "fold": 0,
+ "text_acc_dev": 0.05788712011577424,
+ "seg_acc_dev": {
+  "n_tokens": 444,
+  "role_acc": 0.6891891891891891,
+  "role_and_split_acc": 0.6373873873873874
+ },
+ "run_id": "plant_naibbe_italian__first28__italian__f0__segtrain",
+ "text": "plant_naibbe_italian__first28",
+ "lm_file": "italian.nospace.o3.npz",
+ "tag": {
+  "group": "size_halfA",
+  "text": "plant_naibbe_italian__first28",
+  "model": "italian",
+  "fold": 0,
+  "seg": "train",
+  "spec_id": "plant_naibbe_italian__first28__italian__f0__segtrain"
+ },
+ "pages_sha256": "4d792b41a204c4d83c5df7367d3534704bce415deeae0a2a969d54f68af710de",
+ "seconds_wall": 37.089,
+ "job_id": "A4-search-b01",
+ "provenance": {
+  "seed": 408,
+  "git_commit": "b1e9bca59214e010591bfd5435a95733cbc874fc",
+  "data_hashes": {
+   "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+  }
+ }
+}

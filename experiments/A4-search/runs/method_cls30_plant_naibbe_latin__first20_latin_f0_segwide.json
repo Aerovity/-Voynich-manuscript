@@ -1,0 +1,46 @@
+{
+ "seg": "wide",
+ "text": "plant_naibbe_latin__first20",
+ "model": "latin",
+ "fold": 0,
+ "tag": "cls30",
+ "robust": {
+  "init": "classes",
+  "n_classes": 30
+ },
+ "V": 122,
+ "n_train_units": 1488,
+ "starts": [
+  {
+   "start": 0,
+   "objective": -313.6,
+   "cpu_s": 27.35,
+   "acc_dev": 0.029115341545352745,
+   "unit_agree_train": 0.021505376344086023,
+   "relabel_agree_train": 0.43413978494623656,
+   "pure_group_share": 0.0114247311827957,
+   "success": false
+  },
+  {
+   "start": 1,
+   "objective": -246.6,
+   "cpu_s": 22.0,
+   "acc_dev": 0.04479283314669653,
+   "unit_agree_train": 0.02486559139784946,
+   "relabel_agree_train": 0.45026881720430106,
+   "pure_group_share": 0.02486559139784946,
+   "success": false
+  }
+ ],
+ "n_success": 0,
+ "n_run": 2,
+ "cpu_s_mean": 24.675,
+ "train_sha256": "958342e74cfe08fb6b247e2f8739f2dbf5757b7b282d7b390cd103eddb637b77",
+ "lm_file": "latin.nospace.o3.npz",
+ "seed": 408,
+ "git_commit": "b1e9bca59214e010591bfd5435a95733cbc874fc",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ }
+}

@@ -1,0 +1,41 @@
+{"job": "A4-search-b01", "n": 60}
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-5dCrSKYUlHMPquWCZbrJdi
+✓ Created objects.
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\greek.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\arabic.nospace.o3.npz
+├── ✓ Uploaded PythonPackage:voynich
+└── ✓ Created Function invoke.
+[modal-client] 2026-12-02T04:46:35+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.28, time_since_heartbeat_success=62.28, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:46:38+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.11, time_since_heartbeat_success=62.11, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:46:41+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=61.47, time_since_heartbeat_success=61.47, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:46:57+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.02, time_since_heartbeat_success=63.02, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T04:46:57+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.86, time_since_heartbeat_success=62.86, error=ConnectionError('Deadline exceeded'))
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-5dCrSKYUlHMPquWCZbrJdi
+{"ok": 60}

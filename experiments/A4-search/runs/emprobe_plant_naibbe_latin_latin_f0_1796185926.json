@@ -1,0 +1,78 @@
+{
+ "rows": [
+  {
+   "setting": {
+    "from_truth": 1
+   },
+   "seed": 0,
+   "obj_hard": 9267.7,
+   "sec": 8.1,
+   "acc_dev": 0.943,
+   "unit_agree_train": 0.969,
+   "relabel_agree_train": 0.969,
+   "pure_group_share": 1.0
+  },
+  {
+   "setting": {
+    "lm_power": 1.0,
+    "em3_iters": 0,
+    "em2_iters": 60
+   },
+   "seed": 0,
+   "obj_hard": -13575.3,
+   "sec": 1.8,
+   "acc_dev": 0.075,
+   "unit_agree_train": 0.071,
+   "relabel_agree_train": 0.328,
+   "pure_group_share": 0.047
+  },
+  {
+   "setting": {
+    "lm_power": 1.0,
+    "em3_iters": 0,
+    "em2_iters": 60
+   },
+   "seed": 1,
+   "obj_hard": -16682.8,
+   "sec": 1.8,
+   "acc_dev": 0.086,
+   "unit_agree_train": 0.082,
+   "relabel_agree_train": 0.283,
+   "pure_group_share": 0.009
+  },
+  {
+   "setting": {
+    "lm_power": 3.0,
+    "em3_iters": 0,
+    "em2_iters": 60
+   },
+   "seed": 0,
+   "obj_hard": -30291.6,
+   "sec": 1.8,
+   "acc_dev": 0.016,
+   "unit_agree_train": 0.017,
+   "relabel_agree_train": 0.259,
+   "pure_group_share": 0.0
+  },
+  {
+   "setting": {
+    "lm_power": 3.0,
+    "em3_iters": 0,
+    "em2_iters": 60
+   },
+   "seed": 1,
+   "obj_hard": -16480.7,
+   "sec": 1.7,
+   "acc_dev": 0.068,
+   "unit_agree_train": 0.063,
+   "relabel_agree_train": 0.265,
+   "pure_group_share": 0.001
+  }
+ ],
+ "seed": 408,
+ "git_commit": "31087699b4778093d04363bd23c84eea1688ce56",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ }
+}

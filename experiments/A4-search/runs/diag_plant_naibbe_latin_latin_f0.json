@@ -1,0 +1,97 @@
+{
+ "text": "plant_naibbe_latin",
+ "model": "latin",
+ "fold": 0,
+ "V": 322,
+ "n_train_units": 20737,
+ "n_pages": 105,
+ "objective_true_key": 9478.451396329256,
+ "restarts": [
+  {
+   "restart": 0,
+   "objective": 1714.383002164046,
+   "seconds": 7.42,
+   "acc_dev": 0.11624919717405266,
+   "unit_agree_train": 0.12460818826252593,
+   "relabel_agree_train": 0.31306360611467426,
+   "pure_group_share": 0.004147176544341033
+  },
+  {
+   "restart": 1,
+   "objective": 796.5527988804388,
+   "seconds": 4.47,
+   "acc_dev": 0.20247270391779063,
+   "unit_agree_train": 0.18893764768288565,
+   "relabel_agree_train": 0.3275787240198679,
+   "pure_group_share": 0.002652264069055312
+  },
+  {
+   "restart": 2,
+   "objective": 761.6142991219385,
+   "seconds": 4.43,
+   "acc_dev": 0.18368657675016056,
+   "unit_agree_train": 0.17620678015142016,
+   "relabel_agree_train": 0.33693398273617203,
+   "pure_group_share": 0.00163958142450692
+  },
+  {
+   "restart": 3,
+   "objective": 1730.9599735544325,
+   "seconds": 4.3,
+   "acc_dev": 0.15542710340398203,
+   "unit_agree_train": 0.1566282490234846,
+   "relabel_agree_train": 0.3185610261850798,
+   "pure_group_share": 0.011139509090032309
+  },
+  {
+   "restart": 4,
+   "objective": 1750.8845059793966,
+   "seconds": 3.74,
+   "acc_dev": 0.14804110468850354,
+   "unit_agree_train": 0.15527800549742007,
+   "relabel_agree_train": 0.3234315474755268,
+   "pure_group_share": 0.006124318850364083
+  },
+  {
+   "restart": 5,
+   "objective": 1690.0549756785476,
+   "seconds": 3.57,
+   "acc_dev": 0.15542710340398203,
+   "unit_agree_train": 0.16521194001060904,
+   "relabel_agree_train": 0.336403529922361,
+   "pure_group_share": 0.00081979071225346
+  },
+  {
+   "restart": 6,
+   "objective": 1648.7419034874329,
+   "seconds": 3.67,
+   "acc_dev": 0.16987797045600514,
+   "unit_agree_train": 0.1744707527607658,
+   "relabel_agree_train": 0.3157640931668033,
+   "pure_group_share": 0.015479577566668274
+  },
+  {
+   "restart": 7,
+   "objective": 1701.7440931822057,
+   "seconds": 3.48,
+   "acc_dev": 0.1465960179833012,
+   "unit_agree_train": 0.1548922216328302,
+   "relabel_agree_train": 0.32319043256015817,
+   "pure_group_share": 0.010753725225442446
+  }
+ ],
+ "true_key_eval": {
+  "acc_dev": 0.9670841361592807,
+  "unit_agree_train": 1.0,
+  "relabel_agree_train": 1.0,
+  "pure_group_share": 1.0
+ },
+ "train_sha256": "5e6dc291c8b7f9a0182e17f167fbd0e4b47f86ce0d86be59f99d8ea7121d39bb",
+ "lm_file": "latin.nospace.o3.npz",
+ "seed": 408,
+ "git_commit": "31087699b4778093d04363bd23c84eea1688ce56",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ }
+}

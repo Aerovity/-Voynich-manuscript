@@ -1,0 +1,55 @@
+{
+ "text": "plant_naibbe_italian__first56",
+ "model": "italian",
+ "fold": 0,
+ "tag": "cls30",
+ "robust": {
+  "init": "classes",
+  "n_classes": 30
+ },
+ "V": 203,
+ "n_train_units": 6807,
+ "starts": [
+  {
+   "start": 0,
+   "objective": 1691.5,
+   "cpu_s": 24.12,
+   "acc_dev": 0.11683417085427136,
+   "unit_agree_train": 0.10592037608344351,
+   "relabel_agree_train": 0.40899074482150727,
+   "pure_group_share": 0.007933010136624064,
+   "success": false
+  },
+  {
+   "start": 1,
+   "objective": -2111.9,
+   "cpu_s": 22.33,
+   "acc_dev": 0.49309045226130654,
+   "unit_agree_train": 0.5069781107683268,
+   "relabel_agree_train": 0.5510503893051271,
+   "pure_group_share": 0.09607756721022477,
+   "success": false
+  },
+  {
+   "start": 2,
+   "objective": 1629.0,
+   "cpu_s": 22.93,
+   "acc_dev": 0.11871859296482412,
+   "unit_agree_train": 0.125605993829881,
+   "relabel_agree_train": 0.39121492581166445,
+   "pure_group_share": 0.051417658292933745,
+   "success": false
+  }
+ ],
+ "n_success": 0,
+ "n_run": 3,
+ "cpu_s_mean": 23.126666666666665,
+ "train_sha256": "ef8c1174c6003d18f5a3e5fe829b9b5c82ccd27f4c6027119139bbd322a39ff6",
+ "lm_file": "italian.nospace.o3.npz",
+ "seed": 408,
+ "git_commit": "31087699b4778093d04363bd23c84eea1688ce56",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ }
+}
