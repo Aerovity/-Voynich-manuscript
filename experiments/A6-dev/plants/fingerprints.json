@@ -1,0 +1,266 @@
+[
+ {
+  "name": "wordint_a_latin_s1",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 55.5173265964354,
+  "worst3": [
+   [
+    "len_mean",
+    138.3
+   ],
+   [
+    "len_sd",
+    118.3
+   ],
+   [
+    "types_15k",
+    16.6
+   ]
+  ],
+  "len_mean": 11.71191848497324,
+  "n_codes": 92
+ },
+ {
+  "name": "wordint_a_latin_s2",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 53.86129051989083,
+  "worst3": [
+   [
+    "len_mean",
+    129.6
+   ],
+   [
+    "len_sd",
+    118.9
+   ],
+   [
+    "hapax_15k",
+    -21.1
+   ]
+  ],
+  "len_mean": 11.230341704405104,
+  "n_codes": 92
+ },
+ {
+  "name": "wordint_b_latin_s1",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 63.030066261629734,
+  "worst3": [
+   [
+    "len_mean",
+    138.3
+   ],
+   [
+    "len_sd",
+    118.3
+   ],
+   [
+    "types_15k",
+    71.5
+   ]
+  ],
+  "len_mean": 11.71191848497324,
+  "n_codes": 281
+ },
+ {
+  "name": "wordint_b_latin_s2",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 59.894462860420056,
+  "worst3": [
+   [
+    "len_mean",
+    129.6
+   ],
+   [
+    "len_sd",
+    118.9
+   ],
+   [
+    "types_15k",
+    62.7
+   ]
+  ],
+  "len_mean": 11.230341704405104,
+  "n_codes": 269
+ },
+ {
+  "name": "wordint_c_latin_s1",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 28.781753111094396,
+  "worst3": [
+   [
+    "len_sd",
+    52.7
+   ],
+   [
+    "len_mean",
+    40.2
+   ],
+   [
+    "types_15k",
+    39.5
+   ]
+  ],
+  "len_mean": 6.286434746809387,
+  "n_codes": 198
+ },
+ {
+  "name": "wordint_c_latin_s2",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 26.310531431861776,
+  "worst3": [
+   [
+    "len_sd",
+    53.0
+   ],
+   [
+    "h1",
+    35.2
+   ],
+   [
+    "len_mean",
+    35.0
+   ]
+  ],
+  "len_mean": 6.000514615067929,
+  "n_codes": 193
+ },
+ {
+  "name": "wordint_a_italian_s1",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 50.968973381462924,
+  "worst3": [
+   [
+    "len_sd",
+    130.3
+   ],
+   [
+    "len_mean",
+    100.1
+   ],
+   [
+    "hapax_15k",
+    -25.5
+   ]
+  ],
+  "len_mean": 9.601482091395637,
+  "n_codes": 84
+ },
+ {
+  "name": "wordint_a_italian_s2",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 51.51270271146736,
+  "worst3": [
+   [
+    "len_sd",
+    131.6
+   ],
+   [
+    "len_mean",
+    99.4
+   ],
+   [
+    "hapax_15k",
+    -29.3
+   ]
+  ],
+  "len_mean": 9.561959654178674,
+  "n_codes": 84
+ },
+ {
+  "name": "wordint_b_italian_s1",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 54.798206953585144,
+  "worst3": [
+   [
+    "len_sd",
+    130.3
+   ],
+   [
+    "len_mean",
+    100.1
+   ],
+   [
+    "types_15k",
+    45.8
+   ]
+  ],
+  "len_mean": 9.601482091395637,
+  "n_codes": 255
+ },
+ {
+  "name": "wordint_b_italian_s2",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 54.489320040380875,
+  "worst3": [
+   [
+    "len_sd",
+    131.6
+   ],
+   [
+    "len_mean",
+    99.4
+   ],
+   [
+    "types_15k",
+    42.3
+   ]
+  ],
+  "len_mean": 9.561959654178674,
+  "n_codes": 242
+ },
+ {
+  "name": "wordint_c_italian_s1",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 22.27778308711973,
+  "worst3": [
+   [
+    "len_sd",
+    46.8
+   ],
+   [
+    "h1",
+    36.0
+   ],
+   [
+    "len_mean",
+    26.0
+   ]
+  ],
+  "len_mean": 5.500617538081515,
+  "n_codes": 178
+ },
+ {
+  "name": "wordint_c_italian_s2",
+  "tokens": 19432,
+  "round_trip": 1.0,
+  "distance": 23.224598496163463,
+  "worst3": [
+   [
+    "len_sd",
+    49.3
+   ],
+   [
+    "h1",
+    35.2
+   ],
+   [
+    "len_mean",
+    26.9
+   ]
+  ],
+  "len_mean": 5.551255660765747,
+  "n_codes": 183
+ }
+]

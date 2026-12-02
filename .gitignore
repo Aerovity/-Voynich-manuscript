@@ -40,3 +40,7 @@ experiments/*/modal/*/results.json
 experiments/A3/results/raw_fold*/
 experiments/A3/results/keys_fold*/
 experiments/A5/cache/
+experiments/A6-dev/plants/*.pages.json
+experiments/A6-dev/plants/*.key.json
+experiments/A6-dev/lm/
+experiments/P-hard/plants/

@@ -1,0 +1,9 @@
+07:27:23 done main__wordint_a_latin_s2__f0 329s acc=0.9998430202896276
+07:27:25 skip main__wordint_c_latin_s1__f0
+07:27:49 done main__wordint_a_latin_s1__f0 355s acc=1.0
+07:31:48 done main__wordint_c_latin_s2__f0 262s acc=0.34451309208590764
+07:31:56 done main__wordint_a_italian_s1__f0 245s acc=0.999442741710783
+07:32:04 done main__wordint_b_latin_s2__f0 609s acc=0.9997252855068482
+07:32:41 done main__wordint_b_latin_s1__f0 647s acc=0.9374905231235785
+07:35:49 done main__wordint_a_italian_s2__f0 239s acc=0.999582908517935
+07:36:37 done main__wordint_c_italian_s1__f0 235s acc=0.99857324032974

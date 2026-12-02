@@ -1,0 +1,33 @@
+07:38:44 skip main__wordint_a_latin_s1__f0
+07:38:44 skip main__wordint_a_latin_s2__f0
+07:38:44 skip main__wordint_b_latin_s1__f0
+07:38:44 skip main__wordint_b_latin_s2__f0
+07:38:45 skip main__wordint_c_latin_s1__f0
+07:38:45 skip main__wordint_c_latin_s2__f0
+07:38:45 skip main__wordint_a_italian_s1__f0
+07:38:45 skip main__wordint_a_italian_s2__f0
+07:38:45 skip main__wordint_c_italian_s1__f0
+07:40:13 done null__null_line_shuffle__latin 86s acc=None
+07:41:47 done null__null_line_shuffle_r1__latin 87s acc=None
+07:42:45 done main__wordint_c_italian_s2__f0 240s acc=0.9988882712618121
+07:43:25 done null__null_glyph_markov__latin 97s acc=None
+07:44:20 done null__null_glyph_markov_r1__latin 94s acc=None
+07:44:48 done null__null_token_bag__latin 82s acc=None
+07:46:02 done null__null_tokmarkov_r1__latin 73s acc=None
+07:46:17 done main__wordint_b_italian_s2__f0 452s acc=0.9993511910278988
+07:46:28 done main__wordint_b_italian_s1__f0 462s acc=0.9993034271384786
+07:47:14 done null__null_tokmarkov__italian 71s acc=None
+07:47:25 done wrong__wordint_a_latin_s1__german 54s acc=0.15326004548900682
+07:47:35 done null__null_line_shuffle__italian 76s acc=None
+07:48:06 done wrong__wordint_a_latin_s1__italian 50s acc=0.22403335860500379
+07:48:44 done null__null_tokmarkov__latin 262s acc=None
+07:50:02 done wrong__wordint_c_latin_s1__german 115s acc=0.07936731107205625
+07:50:32 done wrong__wordint_c_latin_s1__italian 107s acc=0.098207381370826
+07:50:43 done wrong__wordint_a_italian_s1__german 40s acc=0.08572490015788985
+07:50:43 done wrong__wordint_b_latin_s1__german 198s acc=0.15034116755117513
+07:50:46 done wrong__wordint_b_latin_s1__italian 189s acc=0.210841546626232
+07:51:10 done wrong__wordint_a_italian_s1__latin 37s acc=0.2091111730286988
+07:52:00 done wrong__wordint_c_italian_s1__german 72s acc=0.12943880786303108
+07:52:29 done wrong__wordint_c_italian_s1__latin 77s acc=0.13950538998097653
+07:53:05 done wrong__wordint_b_italian_s1__latin 141s acc=0.20674282529952634
+07:53:11 done wrong__wordint_b_italian_s1__german 147s acc=0.08572490015788985
