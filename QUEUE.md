@@ -36,9 +36,11 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A4b-run | A4 | modal-runner | Two-part token cipher with the robust search (`prereg/A4b.yaml`): controls, then the manuscript | done: killed for all pages and Currier A (0 of 78 cells; controls 8 of 8); Currier B not tested |
 | A5-dev | A5 | cryptanalyst | Language-free homophone merging (class induction, dialect-tied), plants and nulls only | done: classes recovered at purity 0.96 to 1.00, also on German and English plants |
 | A5-run | A5 | cryptanalyst | Class-structure test on the manuscript (`prereg/A5.yaml`, step 1), controls first | done: killed (controls 12 of 12; manuscript inside the null range; token order adds nothing) |
-| A6 | A6 | cryptanalyst | Word-internal cipher: each token one word, position-dependent tables and abbreviation, robust class-start search; plants first | todo |
-| A7 | A7 | cryptanalyst | Code groups as numbers in dictionary order (one-part code): alignment of code order with alphabetical order; plants first | todo |
-| A8 | A8 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | todo |
+| A6-dev | A6 | cryptanalyst | Word-internal cipher (position tables), solver developed on plants and nulls only | done (partial): spaced order-4 model reads 10 of 12 plants, order-3 is not identifiable; plants far from the manuscript; manuscript NOT run (see log.md 06:58Z) |
+| P-hard | A4b, A5 | cryptanalyst | Power of A4b and A5 on Naibbe-type plants as hard as the manuscript (hapax share), plants only | running |
+| A7 | A7 | statistician | Token-order test (`prereg/A7.yaml`): bits per token that token order contributes, manuscript against real texts of 10 languages on the same skeleton; covers every cipher with one token per word | running |
+| A8 | A8 | cryptanalyst | Lexicon-and-channel decoder (token = word through a position-dependent letter-to-glyph-string channel, with deletions): only for languages A7 leaves compatible; plants first | waits for A7 |
+| A9 | A9 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | todo, survivors only |
 | W4 | W4 | red-team, replicator | Review and replication of anything that shows life; locked test | todo |
 | W5 | W5 | PI | Short report; if a key survives: key file, `translate.py`, decoded book | todo |
 
