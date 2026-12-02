@@ -1,0 +1,54 @@
+{
+ "prereg": "prereg/A4b.yaml",
+ "git_commit": "056191ba3742851f7585caa59088cfd71108ed69",
+ "code_sha256": {
+  "src/voynich/solvers/robust.py": "1eb7388d3923b5197731bce83e86718ab769ed9e78be96f7c982c0fe57fdd0f4",
+  "src/voynich/solvers/classes.py": "44447f552f1041237eff125d93b25a3c21fb1d8fcda82f460850114672927a4c"
+ },
+ "robust": {
+  "init": "classes",
+  "n_classes": 30,
+  "starts": 3,
+  "final_top": 1,
+  "class_restarts": 2,
+  "class_ils_iters": 30,
+  "class_time_s": 40,
+  "class_solve_restarts": 8,
+  "class_solve_ipu": 3000,
+  "polish_t0": 0.3,
+  "polish_iters_per_unit": 600
+ },
+ "rows": 245,
+ "jobs": [
+  {
+   "job_id": "A4b-controls-b01",
+   "status": "done",
+   "n_inputs": 179,
+   "est_usd": 0.116335,
+   "actual_usd": 0.182834,
+   "wall_clock_s": 290.464,
+   "error": null
+  },
+  {
+   "job_id": "A4b-manuscript-b01",
+   "status": "done",
+   "n_inputs": 313,
+   "est_usd": 0.129145,
+   "actual_usd": 0.23088,
+   "wall_clock_s": 303.76,
+   "error": null
+  },
+  {
+   "job_id": "A4b-smoke-001",
+   "status": "done",
+   "n_inputs": 1,
+   "est_usd": 0.00285,
+   "actual_usd": 0.000397,
+   "wall_clock_s": 37.854,
+   "error": null
+  }
+ ],
+ "task_cost_usd": 0.4141,
+ "keys_note": "robust.run_one returns no key map; keys/ not produced",
+ "collected": "2026-12-02T05:08:42Z"
+}

@@ -44,3 +44,21 @@ Controls at the manuscript settings (paragraph text only; `experiments/A4/summar
 
 What this means: the decision rule is safe (no false pass in 73 control runs) but a true key could be missed. Next step: a more robust search, developed on plants only (A4-search), then a new pre-registration before any manuscript page is run. Cost 0.16 USD.
 
+## A4b — two-part token cipher with a robust search: killed for the whole text and for Currier A (2026-12-02)
+
+Pre-registration `prereg/A4b.yaml` (66f89b8), amending A4. The search now starts from a language-free grouping of units into 30 classes (`voynich.solvers.classes`), maps classes to letters, then refines (`voynich.solvers.robust`; developed on plants only, `experiments/A4-search/results.md`).
+
+Controls, run before the manuscript (`experiments/A4b/summary.md`): full-size Naibbe plants 8 of 8 read (0.93 to 0.98 of held-out letters right, D = J - J_ngram -0.60 to -0.42); plants cut to Currier A size 4 of 4; Currier B size 1 of 4; wrong language 0 of 8 pass; meaningless texts 0 of 65 pass (D -0.04 to +0.51).
+
+Manuscript (78 cells: 13 language models x all pages / Currier A / Currier B x line edges kept / dropped; fit folds 0 and 1): no cell passes on either fold. D ranges from +0.18 to +0.77 bits per unit; the best cell is +0.183 [+0.104, +0.260] (Currier A, vowel-less Old French). Every value lies inside the range of the meaningless texts and 0.6 bits or more from a true reading.
+
+Verdict: **killed** for the whole fit text and for Currier A; Currier B **not tested** (too short for the method). Limits: this covers a cipher of the Naibbe type (one or two letters per token) in the 13 language models; the plants are easier to search than the manuscript (hapax share 0.43 to 0.48 against 0.72). Cost 0.41 USD.
+
+## A3 — unit scheme x language grid: screening and power (2026-12-02, validation step pending)
+
+Pre-registration `prereg/A3.yaml`. 1,080 cells x 23 texts on fold 0 (24,840 solves, 2.01 USD), top-20 schemes on folds 1 to 4 (13,200 solves, 1.38 USD).
+
+Screen: 6 of 72 manuscript schemes pass fold 0; 3 are stable on at least 4 of 5 folds (BPE with 16, 32, 64 merges, token boundaries dropped, some units standing for the space, line edges kept; best models vowel-less Latin and Old French). Meaningless texts: 0 schemes, one text 1.
+
+Power by decode accuracy (`experiments/A3-acc/summary.md`): passing keys recover the plaintext for homophonic (1.00), nomenclator (0.85) and verbose (0.89 to 0.95) plants. Naibbe and slotted plants also pass (77 and 93 cells) but their keys recover nothing above chance (0.22 against 0.20; 0.38 against 0.36). So a pass of this screen is not by itself a reading. The manuscript's passing cells have the profile of those empty passes: the key plus language model predicts held-out text worse than the unit unigram in the three stable schemes (G -0.19 to -0.42) and 1.1 to 1.3 bits per unit worse than the unit n-gram.
+
