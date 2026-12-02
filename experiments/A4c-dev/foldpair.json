@@ -1,0 +1,3583 @@
+{
+ "config": "o4",
+ "rows": [
+  {
+   "text": "ngm_plant_naibbe_hard_italian_m2",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.19153249722315083,
+    "agree": 0.24444444444444444,
+    "chance": 0.06544721592340641,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.38625141358361714,
+    0.23679919981440387
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_italian_m2",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.08014932397740887,
+    "agree": 0.13333333333333333,
+    "chance": 0.05781809019904258,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.016290880745234545,
+    0.13787123920587102
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_italian_m2",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1776453481967791,
+    "agree": 0.24761904761904763,
+    "chance": 0.08508944318468128,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.1793678038571395,
+    0.15149671646972204
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_italian_m2",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.08946379534614828,
+    "agree": 0.1746031746031746,
+    "chance": 0.09350466112370874,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.30761290309105077,
+    0.14769877073725327
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_italian_m2",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.11642890013805798,
+    "agree": 0.1873015873015873,
+    "chance": 0.0802116402116402,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.12936114555923786,
+    -0.06259055597603999
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_italian_m2",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.20521737222593986,
+    "agree": 0.2698412698412698,
+    "chance": 0.08131015369110607,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.25057079748058153,
+    0.20836680466137694
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_italian_m2",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.057963538179543195,
+    "agree": 0.02857142857142857,
+    "chance": 0.0817939027462837,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.462412685302574,
+    0.39748700544120535
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_latin_m1",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.19176588965285932,
+    "agree": 0.24369747899159663,
+    "chance": 0.06425315224128868,
+    "n_shared": 357
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.31994482980528566,
+    0.22123677283227303
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_latin_m1",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.09581097743859765,
+    "agree": 0.1484593837535014,
+    "chance": 0.058227212453608894,
+    "n_shared": 357
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.24992826441726873,
+    0.12965406868401683
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_latin_m1",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1665654743071174,
+    "agree": 0.23529411764705882,
+    "chance": 0.08246435829233653,
+    "n_shared": 357
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.2376746678649935,
+    0.1123555855313758
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_latin_m1",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1526456728512059,
+    "agree": 0.23529411764705882,
+    "chance": 0.0975370540373012,
+    "n_shared": 357
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.2535970016948016,
+    0.17790186956644585
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_latin_m1",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.10605570224001364,
+    "agree": 0.17647058823529413,
+    "chance": 0.07876876240692356,
+    "n_shared": 357
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.08010943441450898,
+    0.11949852123856412
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_latin_m1",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.13393031946135056,
+    "agree": 0.20168067226890757,
+    "chance": 0.0782273693791242,
+    "n_shared": 357
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.1207069859604282,
+    0.21368437606927254
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ngm_plant_naibbe_hard_latin_m1",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.0698407489291143,
+    "agree": 0.028011204481792718,
+    "chance": 0.09146403659503018,
+    "n_shared": 357
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.10630718553061634,
+    0.3345439755109529
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_italian_m2",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.17267896010341516,
+    "agree": 0.23076923076923078,
+    "chance": 0.07021490795529257,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.34987274041059274,
+    0.3244575735521129
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_italian_m2",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.16552951322554935,
+    "agree": 0.21474358974358973,
+    "chance": 0.05897641354372123,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.12470022706048757,
+    0.0425398806668463
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_italian_m2",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.20476976454340282,
+    "agree": 0.2724358974358974,
+    "chance": 0.08508999013806706,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.27362449139959755,
+    0.291595482350529
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_italian_m2",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.3012001855140662,
+    "agree": 0.36538461538461536,
+    "chance": 0.09184952333990795,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.3231687937837434,
+    0.22835239985329597
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_italian_m2",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.06265374041383302,
+    "agree": 0.019230769230769232,
+    "chance": 0.07705662393162394,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.08918220314275614,
+    0.1706003550647382
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_italian_m2",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.3071720966747042,
+    "agree": 0.36538461538461536,
+    "chance": 0.084021614069691,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.19730642470842188,
+    0.3798515330345771
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_italian_m2",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.09119493272878479,
+    "agree": 0.016025641025641024,
+    "chance": 0.09825977975016437,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.25967925997226254,
+    -0.09106309383088552
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_latin_m1",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.17829444449072415,
+    "agree": 0.2388888888888889,
+    "chance": 0.07374228395061729,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.25976539895230355,
+    0.33419413019427696
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_latin_m1",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1659933714775669,
+    "agree": 0.21944444444444444,
+    "chance": 0.06408950617283951,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.011901980759541402,
+    0.04591740965302419
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_latin_m1",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.10087036959172516,
+    "agree": 0.175,
+    "chance": 0.082445987654321,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.1298717873666917,
+    0.19945701335515112
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_latin_m1",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.3538618577747533,
+    "agree": 0.41388888888888886,
+    "chance": 0.09290123456790123,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.27103629045442446,
+    0.10695579097991474
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_latin_m1",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.13903061224489796,
+    "agree": 0.20833333333333334,
+    "chance": 0.08049382716049383,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.07885948319095851,
+    0.15366153809210678
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_latin_m1",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.09873732494350307,
+    "agree": 0.17222222222222222,
+    "chance": 0.0815354938271605,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.3708791327169004,
+    0.19512911007250325
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "nshuf_plant_naibbe_hard_latin_m1",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.0850001697965837,
+    "agree": 0.013888888888888888,
+    "chance": 0.09114197530864197,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.08040435885043301,
+    -0.05390765137023062
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_italian_m2",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.005080295952811218,
+    "agree": 0.05555555555555555,
+    "chance": 0.060329360502370886,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.12866336022839378,
+    0.008753312562751627
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_italian_m2",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.015652173913043483,
+    "agree": 0.0457516339869281,
+    "chance": 0.06045751633986928,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.0046286617627376014,
+    -0.004539112097914697
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_italian_m2",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.07108718151477446,
+    "agree": 0.016339869281045753,
+    "chance": 0.08162458883335469,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.07552188514074647,
+    0.2532821349571523
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_italian_m2",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.2571596106485282,
+    "agree": 0.3235294117647059,
+    "chance": 0.08934597804263317,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.2015993450815956,
+    -0.11913979397514216
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_italian_m2",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.07477409119128096,
+    "agree": 0.14052287581699346,
+    "chance": 0.07106241189286172,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.13270714608665193,
+    0.10894637127895175
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_italian_m2",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.25460669704775113,
+    "agree": 0.31699346405228757,
+    "chance": 0.0836964415395788,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.09514085757244954,
+    0.4835135194824309
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_italian_m2",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.20134361723294436,
+    "agree": 0.27124183006535946,
+    "chance": 0.087519757358281,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.20859856171430854,
+    -0.051588472969696285
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_latin_m1",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.2505684659439365,
+    "agree": 0.3047337278106509,
+    "chance": 0.07227513042260425,
+    "n_shared": 338
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.04625452173377534,
+    0.025408141123267478
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_latin_m1",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.04629664005940227,
+    "agree": 0.10059171597633136,
+    "chance": 0.05693077973460313,
+    "n_shared": 338
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.15469905642539591,
+    0.057262287706477726
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_latin_m1",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.19636318677660802,
+    "agree": 0.2603550295857988,
+    "chance": 0.07962781415216554,
+    "n_shared": 338
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.28636282261403656,
+    -0.05506179197613052
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_latin_m1",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.2025090637048973,
+    "agree": 0.27218934911242604,
+    "chance": 0.08737439165295333,
+    "n_shared": 338
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.17466215160404702,
+    0.1950674086852687
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_latin_m1",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.12527862782878083,
+    "agree": 0.1893491124260355,
+    "chance": 0.07324673505829628,
+    "n_shared": 338
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.30391394394293886,
+    0.20608460006718288
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_latin_m1",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.29575257101349545,
+    "agree": 0.35502958579881655,
+    "chance": 0.08417072231364449,
+    "n_shared": 338
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.3213845109428368,
+    0.1742482995661523
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "ntm_plant_naibbe_hard_latin_m1",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.24296143802062486,
+    "agree": 0.3047337278106509,
+    "chance": 0.08159728300829802,
+    "n_shared": 338
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.11508304709944525,
+    -0.08066220873347243
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1554095668240608,
+    "agree": 0.20915032679738563,
+    "chance": 0.06362937331795462,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.24489080146684755,
+    0.12010687073290766
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.04215885947046843,
+    "agree": 0.016339869281045753,
+    "chance": 0.05613225682429834,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.05377734320945544,
+    0.2788978216328787
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.05905150906833451,
+    "agree": 0.13398692810457516,
+    "chance": 0.07963817335212953,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.29064810940091024,
+    0.11815130544646121
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.06273235287240758,
+    "agree": 0.1437908496732026,
+    "chance": 0.08648383100516895,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.18116270787956276,
+    0.1419519925771102
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.07281743743512858,
+    "agree": 0.006535947712418301,
+    "chance": 0.07396727754282541,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.09824433772284873,
+    0.21730267353137586
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.16060116466937105,
+    "agree": 0.22875816993464052,
+    "chance": 0.08119740270836003,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.367665850433246,
+    0.1634119103563741
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.060917721518987326,
+    "agree": 0.026143790849673203,
+    "chance": 0.08206245461147421,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.2937016005311717,
+    0.2671359563526819
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.12116431507610265,
+    "agree": 0.1715210355987055,
+    "chance": 0.057299357987452997,
+    "n_shared": 309
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.0922203037278193,
+    0.25957556051629765
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.01715363496350528,
+    "agree": 0.07766990291262135,
+    "chance": 0.06157245944219268,
+    "n_shared": 309
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.06277337554181328,
+    0.19128349045322462
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.13931490808217467,
+    "agree": 0.20711974110032363,
+    "chance": 0.07878007142782333,
+    "n_shared": 309
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.1074639440087161,
+    0.2689706689248623
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.17244457669989585,
+    "agree": 0.24271844660194175,
+    "chance": 0.084917418125072,
+    "n_shared": 309
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.1330389322975608,
+    0.3404017066029779
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.0621678464008684,
+    "agree": 0.016181229773462782,
+    "chance": 0.07376336653365591,
+    "n_shared": 309
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.11444640917468087,
+    0.16991427017064364
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.15150346079655055,
+    "agree": 0.2168284789644013,
+    "chance": 0.0769891392004692,
+    "n_shared": 309
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.10801163323218221,
+    -0.06874770505525357
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_glyph_markov_r1",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.05808675471826901,
+    "agree": 0.025889967637540454,
+    "chance": 0.07936657554906212,
+    "n_shared": 309
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.11479341568772339,
+    0.2616912338831597
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_line_shuffle",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.13715201865617255,
+    "agree": 0.190625,
+    "chance": 0.06197265625,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.26644235273952904,
+    0.25596921450481946
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_line_shuffle",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.032668292784622764,
+    "agree": 0.09375,
+    "chance": 0.06314453125,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.04505554122203666,
+    -0.05413231411408588
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_line_shuffle",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.17299524429898425,
+    "agree": 0.2375,
+    "chance": 0.077998046875,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.10164358142190173,
+    0.11961414334656043
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_line_shuffle",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.2597488433575678,
+    "agree": 0.321875,
+    "chance": 0.08392578125,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.4130928710422095,
+    0.1681619521429246
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_line_shuffle",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1297071129707113,
+    "agree": 0.1875,
+    "chance": 0.06640625,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.10928347446341481,
+    -0.08771866869221978
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_line_shuffle",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.19002850214829622,
+    "agree": 0.25625,
+    "chance": 0.0817578125,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.21874039608754706,
+    0.3714813097641243
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_line_shuffle",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.10478643666997446,
+    "agree": 0.171875,
+    "chance": 0.07494140625,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.23937366202276766,
+    0.17966841108414403
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_line_shuffle_r1",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1546629780241495,
+    "agree": 0.20625,
+    "chance": 0.061025390624999995,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.29609338231897814,
+    0.27361220006201015
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_line_shuffle_r1",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.08683788456331103,
+    "agree": 0.14375,
+    "chance": 0.06232421875000001,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.03260068414010861,
+    -0.008457549951460908
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_line_shuffle_r1",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.20360917543896806,
+    "agree": 0.265625,
+    "chance": 0.07787109375,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.025844340493751086,
+    0.08251750320770208
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_line_shuffle_r1",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.04840067788661387,
+    "agree": 0.128125,
+    "chance": 0.08377929687499999,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.12473766398175229,
+    0.4062104266544233
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_line_shuffle_r1",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.12812935542351747,
+    "agree": 0.1875,
+    "chance": 0.06809570312499999,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.3189940823005672,
+    -0.09058074829128482
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_line_shuffle_r1",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.13748461309902799,
+    "agree": 0.20625,
+    "chance": 0.0797265625,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.33707626577732913,
+    0.30349342652805417
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_line_shuffle_r1",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.2515093087208016,
+    "agree": 0.30625,
+    "chance": 0.073134765625,
+    "n_shared": 320
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.28857097484022987,
+    0.2665592600948856
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_token_bag",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.14103513800766532,
+    "agree": 0.19365079365079366,
+    "chance": 0.061254724111866964,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.11370494656801858,
+    0.2446580015676479
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_token_bag",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.0612940571134551,
+    "agree": 0.11746031746031746,
+    "chance": 0.05983371126228269,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.25853093424729495,
+    -0.006621568043324466
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_token_bag",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.11278344390533716,
+    "agree": 0.1873015873015873,
+    "chance": 0.08399092970521542,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.09968256044094392,
+    0.2813051864900407
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_token_bag",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1848763657274295,
+    "agree": 0.2571428571428571,
+    "chance": 0.08865709246661628,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.29317725608549144,
+    0.07647122555911356
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_token_bag",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.05720823798627002,
+    "agree": 0.022222222222222223,
+    "chance": 0.07513227513227513,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.23561574343101013,
+    0.04899657026100173
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_token_bag",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1795348837209302,
+    "agree": 0.24444444444444444,
+    "chance": 0.07911312673217435,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.3002561420265197,
+    0.21341873757704524
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_token_bag",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.0404024886704048,
+    "agree": 0.044444444444444446,
+    "chance": 0.0815520282186949,
+    "n_shared": 315
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.1467237894567263,
+    0.24276474487189767
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_tokmarkov",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.16400193568588753,
+    "agree": 0.21492537313432836,
+    "chance": 0.060913343729115624,
+    "n_shared": 335
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.26401666861121204,
+    0.2309528043251671
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.04223893922987785,
+    "agree": 0.10149253731343283,
+    "chance": 0.06186678547560704,
+    "n_shared": 335
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.017700035647615017,
+    0.09652047532395826
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.08842657815002797,
+    "agree": 0.1582089552238806,
+    "chance": 0.07655157050568055,
+    "n_shared": 335
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.28861914886455337,
+    0.18021212787290083
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.07055479565010721,
+    "agree": 0.14626865671641792,
+    "chance": 0.081461349966585,
+    "n_shared": 335
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.16462299187887272,
+    0.04047788743488209
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_tokmarkov",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.12737109270638525,
+    "agree": 0.18507462686567164,
+    "chance": 0.0661260859879706,
+    "n_shared": 335
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.15318552351099643,
+    0.185395858163676
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1593881194807702,
+    "agree": 0.22388059701492538,
+    "chance": 0.07672087324571174,
+    "n_shared": 335
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.09060645330711772,
+    0.1753423179525408
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_tokmarkov",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.13425049717069049,
+    "agree": 0.19701492537313434,
+    "chance": 0.07249721541546002,
+    "n_shared": 335
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.12234684208410063,
+    0.2198170758413909
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r1",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1903473607298722,
+    "agree": 0.23780487804878048,
+    "chance": 0.058614663890541346,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.2682435331705181,
+    0.2580316250595233
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r1",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.027089303122507458,
+    "agree": 0.03048780487804878,
+    "chance": 0.05605852171326591,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.2988536882424707,
+    0.3056869756514353
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r1",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.11506320544041711,
+    "agree": 0.18597560975609756,
+    "chance": 0.08013273349196907,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.19996256562237041,
+    0.13553538814275878
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r1",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1028501123572656,
+    "agree": 0.1798780487804878,
+    "chance": 0.08585849196906603,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.08721968713459281,
+    0.17988203246185597
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r1",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": -0.04929570424576873,
+    "agree": 0.024390243902439025,
+    "chance": 0.07022419690660321,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.1562244388208226,
+    0.22306199952109146
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r1",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.11963190184049079,
+    "agree": 0.18902439024390244,
+    "chance": 0.07882212968471149,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.06121427959186182,
+    0.12833428052520776
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r1",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.1112454168177606,
+    "agree": 0.1798780487804878,
+    "chance": 0.07722337894110648,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.13358040682021025,
+    0.21149740558160168
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r2",
+   "model": "german",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.22276020818922992,
+    "agree": 0.2679738562091503,
+    "chance": 0.058172070571147844,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.055590873886387525,
+    -0.09137213929868032
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r2",
+   "model": "hebrew",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.0658723559362577,
+    "agree": 0.12418300653594772,
+    "chance": 0.062422572514844725,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.012831337577230501,
+    -0.07253166050576204
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r2",
+   "model": "italian",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.0933280658130185,
+    "agree": 0.16666666666666666,
+    "chance": 0.08088769276773891,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    -0.08658175611610802,
+    0.09842476445457421
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r2",
+   "model": "italian_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.20593804792518997,
+    "agree": 0.27450980392156865,
+    "chance": 0.08635567516767055,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.21706055981640004,
+    0.20668976914537962
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r2",
+   "model": "latin",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.09530739700911019,
+    "agree": 0.1568627450980392,
+    "chance": 0.0680400700585245,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.21798632421841999,
+    -0.08151145888806177
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r2",
+   "model": "latin_nv",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.17530755201375417,
+    "agree": 0.24183006535947713,
+    "chance": 0.0806634200521167,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.2978259776325538,
+    0.11535595116260226
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "null_tokmarkov_r2",
+   "model": "old_french",
+   "kind": "null",
+   "fold_pair": {
+    "kappa": 0.10381421631120145,
+    "agree": 0.16666666666666666,
+    "chance": 0.07013328207099834,
+    "n_shared": 306
+   },
+   "acc_dev": [
+    null,
+    null
+   ],
+   "split_half_kappa": [
+    0.2302901790891664,
+    0.28394267177780536
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_german_m1",
+   "model": "german",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.8282969223409344,
+    "agree": 0.8383561643835616,
+    "chance": 0.05858510039407018,
+    "n_shared": 365
+   },
+   "acc_dev": [
+    0.7707309338829872,
+    0.760431654676259
+   ],
+   "split_half_kappa": [
+    0.7383010354557098,
+    0.7599329477613777
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_german_m1",
+   "model": "hebrew",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.16713867266518861,
+    "agree": 0.2273972602739726,
+    "chance": 0.07235128541940326,
+    "n_shared": 365
+   },
+   "acc_dev": [
+    0.02029491041699699,
+    0.01870503597122302
+   ],
+   "split_half_kappa": [
+    -0.06796166634170266,
+    0.032537915020214254
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_german_m1",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.37010289041924976,
+    "agree": 0.42191780821917807,
+    "chance": 0.08225933571026459,
+    "n_shared": 365
+   },
+   "acc_dev": [
+    0.15459013794196924,
+    0.1510791366906475
+   ],
+   "split_half_kappa": [
+    0.140158997636278,
+    0.43653244706280625
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_greek_m1",
+   "model": "greek",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.8248125864676169,
+    "agree": 0.8347107438016529,
+    "chance": 0.05650039083547724,
+    "n_shared": 363
+   },
+   "acc_dev": [
+    0.7913266122579613,
+    0.7743005480242284
+   ],
+   "split_half_kappa": [
+    0.7778318372418545,
+    0.7865266668300629
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_greek_m1",
+   "model": "hebrew",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.012084885792969386,
+    "agree": 0.0743801652892562,
+    "chance": 0.06305732000698192,
+    "n_shared": 363
+   },
+   "acc_dev": [
+    0.012642022723635783,
+    0.016584943755408133
+   ],
+   "split_half_kappa": [
+    0.011933218887139307,
+    -0.014205060691265417
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_greek_m1",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.027853761609146453,
+    "agree": 0.09917355371900827,
+    "chance": 0.07336323414460154,
+    "n_shared": 363
+   },
+   "acc_dev": [
+    0.1982717234757561,
+    0.10455725411018171
+   ],
+   "split_half_kappa": [
+    0.2572987354894084,
+    0.22331114760319332
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_hebrew_m1",
+   "model": "greek",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.15236476918719907,
+    "agree": 0.2136986301369863,
+    "chance": 0.07235879151810846,
+    "n_shared": 365
+   },
+   "acc_dev": [
+    0.040127388535031845,
+    0.023020124511365283
+   ],
+   "split_half_kappa": [
+    0.19877320319670183,
+    0.3016837763038621
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_hebrew_m1",
+   "model": "hebrew",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.11027548891890378,
+    "agree": 0.1643835616438356,
+    "chance": 0.06081441170951398,
+    "n_shared": 365
+   },
+   "acc_dev": [
+    0.13136942675159236,
+    0.157231793832344
+   ],
+   "split_half_kappa": [
+    0.050214884011345336,
+    -0.015293476995874942
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_hebrew_m1",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.21372152229257782,
+    "agree": 0.27671232876712326,
+    "chance": 0.08011259148057798,
+    "n_shared": 365
+   },
+   "acc_dev": [
+    0.026910828025477708,
+    0.03576082235413349
+   ],
+   "split_half_kappa": [
+    0.10708789813011607,
+    -0.08064666052279154
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.3334919313270687,
+    "agree": 0.375,
+    "chance": 0.06227691850089232,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    0.18808727504379677,
+    0.22726619738543313
+   ],
+   "split_half_kappa": [
+    0.288321278866582,
+    0.12879095476026975
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1",
+   "model": "italian",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.8625945061740709,
+    "agree": 0.8719512195121951,
+    "chance": 0.06809562760261749,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    0.8085682433508521,
+    0.8135325384283867
+   ],
+   "split_half_kappa": [
+    0.8856555998670239,
+    0.7974965918939847
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.3915024903712367,
+    "agree": 0.43902439024390244,
+    "chance": 0.07809711481261154,
+    "n_shared": 328
+   },
+   "acc_dev": [
+    0.2925625099538143,
+    0.26418618014653067
+   ],
+   "split_half_kappa": [
+    0.3878275815564933,
+    0.032799970174586995
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1@p40",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.2624782716662528,
+    "agree": 0.3181818181818182,
+    "chance": 0.07552800734618915,
+    "n_shared": 132
+   },
+   "acc_dev": [
+    0.0815956482320943,
+    0.045989304812834225
+   ],
+   "split_half_kappa": [
+    0.2300660268700102,
+    -0.10294152989925856
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1@p40",
+   "model": "italian",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": -0.07296786389413988,
+    "agree": 0.022727272727272728,
+    "chance": 0.08918732782369146,
+    "n_shared": 132
+   },
+   "acc_dev": [
+    0.10879419764279238,
+    0.12620320855614972
+   ],
+   "split_half_kappa": [
+    0.16351757073760703,
+    -0.026534284503194686
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1@p40",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": -0.06773695585057116,
+    "agree": 0.007575757575757576,
+    "chance": 0.07053489439853076,
+    "n_shared": 132
+   },
+   "acc_dev": [
+    0.09791477787851315,
+    0.13475935828877006
+   ],
+   "split_half_kappa": [
+    0.12085805307250734,
+    -0.02968075899253714
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1@p56",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": -0.07166482910694598,
+    "agree": 0.0,
+    "chance": 0.0668724279835391,
+    "n_shared": 162
+   },
+   "acc_dev": [
+    0.06253908692933083,
+    0.06425153793574846
+   ],
+   "split_half_kappa": [
+    0.17299060228663315,
+    0.19568497182208824
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1@p56",
+   "model": "italian",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": -0.08629737609329446,
+    "agree": 0.006172839506172839,
+    "chance": 0.08512421886907484,
+    "n_shared": 162
+   },
+   "acc_dev": [
+    0.08192620387742339,
+    0.14285714285714285
+   ],
+   "split_half_kappa": [
+    -0.033828716032271174,
+    0.17763675705086043
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1@p56",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": -0.08133498145859085,
+    "agree": 0.0,
+    "chance": 0.07521719250114312,
+    "n_shared": 162
+   },
+   "acc_dev": [
+    0.12570356472795496,
+    0.09159261790840738
+   ],
+   "split_half_kappa": [
+    0.21763611431931634,
+    0.12555096532591042
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1_s409",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.30789274607043793,
+    "agree": 0.3575418994413408,
+    "chance": 0.07173621297712306,
+    "n_shared": 358
+   },
+   "acc_dev": [
+    0.0956188039654621,
+    0.10995670995670996
+   ],
+   "split_half_kappa": [
+    0.06355910840842728,
+    0.16107236813817366
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1_s409",
+   "model": "italian",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.8863093148807434,
+    "agree": 0.8938547486033519,
+    "chance": 0.06636809088355544,
+    "n_shared": 358
+   },
+   "acc_dev": [
+    0.7999680204669012,
+    0.7968253968253968
+   ],
+   "split_half_kappa": [
+    0.819613287640892,
+    0.8655148218105293
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m1_s409",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.06760650944743629,
+    "agree": 0.1340782122905028,
+    "chance": 0.07129147030367342,
+    "n_shared": 358
+   },
+   "acc_dev": [
+    0.16933162775823474,
+    0.2448773448773449
+   ],
+   "split_half_kappa": [
+    0.23499716738702295,
+    0.029778968399381458
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m2",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.2657289593208037,
+    "agree": 0.3141025641025641,
+    "chance": 0.06587976660092044,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    0.1653883029721956,
+    0.155944859276278
+   ],
+   "split_half_kappa": [
+    0.07708761136686262,
+    0.38323555142093035
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m2",
+   "model": "italian",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.7968324043926935,
+    "agree": 0.8108974358974359,
+    "chance": 0.06922871466140697,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    0.775647171620326,
+    0.7937966685812752
+   ],
+   "split_half_kappa": [
+    0.8587958446994238,
+    0.7889390597638393
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m2",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.0395960669678448,
+    "agree": 0.10897435897435898,
+    "chance": 0.07223865877712032,
+    "n_shared": 312
+   },
+   "acc_dev": [
+    0.13646532438478748,
+    0.24813325674899483
+   ],
+   "split_half_kappa": [
+    0.12389733685111895,
+    0.029541906893952013
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m2_s409",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.26161479963324524,
+    "agree": 0.3057324840764331,
+    "chance": 0.059748874193679254,
+    "n_shared": 314
+   },
+   "acc_dev": [
+    0.19378254694650465,
+    0.19409465914025184
+   ],
+   "split_half_kappa": [
+    0.25993891741226116,
+    0.3199265510626812
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m2_s409",
+   "model": "italian",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.7772660802758802,
+    "agree": 0.7929936305732485,
+    "chance": 0.07061138382895858,
+    "n_shared": 314
+   },
+   "acc_dev": [
+    0.7940665930250908,
+    0.7976552323056882
+   ],
+   "split_half_kappa": [
+    0.8893291559406536,
+    0.9046989066992114
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_m2_s409",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.2594827018844745,
+    "agree": 0.31528662420382164,
+    "chance": 0.07535802669479492,
+    "n_shared": 314
+   },
+   "acc_dev": [
+    0.14154962916206407,
+    0.17585757707338254
+   ],
+   "split_half_kappa": [
+    0.08772092119806646,
+    0.33876303728561413
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_nv_m1",
+   "model": "german_nv",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.23702649735563372,
+    "agree": 0.2959770114942529,
+    "chance": 0.07726416963931827,
+    "n_shared": 348
+   },
+   "acc_dev": [
+    0.10063593004769475,
+    0.12471064814814815
+   ],
+   "split_half_kappa": [
+    0.20017783103589099,
+    0.07950352052564917
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_nv_m1",
+   "model": "italian_nv",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.758211217786761,
+    "agree": 0.7787356321839081,
+    "chance": 0.08488571806050997,
+    "n_shared": 348
+   },
+   "acc_dev": [
+    0.8478537360890303,
+    0.8572048611111112
+   ],
+   "split_half_kappa": [
+    0.3114406608569965,
+    0.04773580939480716
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_italian_nv_m1",
+   "model": "latin_nv",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.19237125132067293,
+    "agree": 0.2614942528735632,
+    "chance": 0.0855875941339675,
+    "n_shared": 348
+   },
+   "acc_dev": [
+    0.13068362480127185,
+    0.06322337962962964
+   ],
+   "split_half_kappa": [
+    0.28739364649830756,
+    0.10281662553245736
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.08094219123078066,
+    "agree": 0.14166666666666666,
+    "chance": 0.06607253086419754,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    0.1798746182285806,
+    0.10928405122235157
+   ],
+   "split_half_kappa": [
+    0.3364325132721138,
+    0.13324065614757258
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1",
+   "model": "italian",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": -0.0206255609330571,
+    "agree": 0.06111111111111111,
+    "chance": 0.08008487654320988,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    0.21668542035042598,
+    0.06795692665890571
+   ],
+   "split_half_kappa": [
+    0.19670653856700523,
+    0.39111340004108835
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1",
+   "model": "latin",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.7789321693525634,
+    "agree": 0.7944444444444444,
+    "chance": 0.07016975308641976,
+    "n_shared": 360
+   },
+   "acc_dev": [
+    0.7911911268284841,
+    0.7823050058207218
+   ],
+   "split_half_kappa": [
+    0.7507997335649104,
+    -0.04326530783146491
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1@p40",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": -0.07015457788347206,
+    "agree": 0.0,
+    "chance": 0.06555555555555555,
+    "n_shared": 120
+   },
+   "acc_dev": [
+    0.04986400725294651,
+    0.03333333333333333
+   ],
+   "split_half_kappa": [
+    0.15183309690941726,
+    -0.09689464457913173
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1@p40",
+   "model": "italian",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.07797641688855075,
+    "agree": 0.15833333333333333,
+    "chance": 0.08715277777777779,
+    "n_shared": 120
+   },
+   "acc_dev": [
+    0.10244786944696282,
+    0.08064516129032258
+   ],
+   "split_half_kappa": [
+    0.17901309289772882,
+    -0.09361902589320097
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1@p40",
+   "model": "latin",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.16473317865429235,
+    "agree": 0.225,
+    "chance": 0.07215277777777777,
+    "n_shared": 120
+   },
+   "acc_dev": [
+    0.07978241160471441,
+    0.05161290322580645
+   ],
+   "split_half_kappa": [
+    0.18586101993368231,
+    0.28740789323240806
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1@p56",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.17780590049829947,
+    "agree": 0.23636363636363636,
+    "chance": 0.07122130394857668,
+    "n_shared": 165
+   },
+   "acc_dev": [
+    0.09142857142857143,
+    0.08100558659217877
+   ],
+   "split_half_kappa": [
+    0.1866286471381401,
+    0.26182574666378866
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1@p56",
+   "model": "italian",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.15917663108899768,
+    "agree": 0.23030303030303031,
+    "chance": 0.08459136822773186,
+    "n_shared": 165
+   },
+   "acc_dev": [
+    0.12253968253968255,
+    0.13687150837988826
+   ],
+   "split_half_kappa": [
+    -0.08569656935424176,
+    0.09145423004061815
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1@p56",
+   "model": "latin",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.0794332503813117,
+    "agree": 0.15757575757575756,
+    "chance": 0.0848852157943067,
+    "n_shared": 165
+   },
+   "acc_dev": [
+    0.04888888888888889,
+    0.11243016759776536
+   ],
+   "split_half_kappa": [
+    0.13364012349649626,
+    -0.08254963591416328
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1_s409",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": -0.015958184929922747,
+    "agree": 0.05,
+    "chance": 0.06492214532871972,
+    "n_shared": 340
+   },
+   "acc_dev": [
+    0.20548387096774193,
+    0.10806916426512968
+   ],
+   "split_half_kappa": [
+    0.4259313423687875,
+    0.3794140997637929
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1_s409",
+   "model": "italian",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.05457961484264916,
+    "agree": 0.12941176470588237,
+    "chance": 0.07915224913494809,
+    "n_shared": 340
+   },
+   "acc_dev": [
+    0.22096774193548388,
+    0.10979827089337175
+   ],
+   "split_half_kappa": [
+    0.19599065371715757,
+    0.03392448738034844
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m1_s409",
+   "model": "latin",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.7915970132620083,
+    "agree": 0.8058823529411765,
+    "chance": 0.06854671280276817,
+    "n_shared": 340
+   },
+   "acc_dev": [
+    0.7709677419354839,
+    0.7907780979827089
+   ],
+   "split_half_kappa": [
+    0.20718414167525542,
+    0.29030379032355214
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m2",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.018394016790553313,
+    "agree": 0.07868852459016394,
+    "chance": 0.0614243482934695,
+    "n_shared": 305
+   },
+   "acc_dev": [
+    0.1864760681015098,
+    0.06799072194839084
+   ],
+   "split_half_kappa": [
+    0.11140828088977897,
+    0.26285355137455907
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m2",
+   "model": "italian",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.257811581595467,
+    "agree": 0.32131147540983607,
+    "chance": 0.08555764579414137,
+    "n_shared": 305
+   },
+   "acc_dev": [
+    0.04079665917121748,
+    0.06291678747463032
+   ],
+   "split_half_kappa": [
+    -0.060716398395941104,
+    0.34951144863355355
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m2",
+   "model": "latin",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.7677504211182131,
+    "agree": 0.7836065573770492,
+    "chance": 0.06827196990056436,
+    "n_shared": 305
+   },
+   "acc_dev": [
+    0.7714423385801478,
+    0.7657291968686576
+   ],
+   "split_half_kappa": [
+    0.46760212778941324,
+    0.16386769065730442
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m2_s409",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.30721541086378606,
+    "agree": 0.36253776435045315,
+    "chance": 0.07985505791294348,
+    "n_shared": 331
+   },
+   "acc_dev": [
+    0.09077786688051323,
+    0.08784076157507573
+   ],
+   "split_half_kappa": [
+    0.056110735585536003,
+    0.2961111257694417
+   ],
+   "seeds": [
+    408,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m2_s409",
+   "model": "italian",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.19979107595881213,
+    "agree": 0.26586102719033233,
+    "chance": 0.0825658765436606,
+    "n_shared": 331
+   },
+   "acc_dev": [
+    0.06335204490777867,
+    0.06908986008942737
+   ],
+   "split_half_kappa": [
+    0.08692739754043757,
+    0.018351292427550556
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_m2_s409",
+   "model": "latin",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.8118304337172262,
+    "agree": 0.824773413897281,
+    "chance": 0.06878360000365094,
+    "n_shared": 331
+   },
+   "acc_dev": [
+    0.7876503608660785,
+    0.7744122313572768
+   ],
+   "split_half_kappa": [
+    0.07768441291152926,
+    0.062155072308835144
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_nv_m1",
+   "model": "german_nv",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.15981803545687703,
+    "agree": 0.2235294117647059,
+    "chance": 0.07583044982698961,
+    "n_shared": 340
+   },
+   "acc_dev": [
+    0.0687873405457775,
+    0.09970588235294117
+   ],
+   "split_half_kappa": [
+    0.21439657511284474,
+    0.1926396853761546
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_nv_m1",
+   "model": "italian_nv",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.1412079943912488,
+    "agree": 0.22647058823529412,
+    "chance": 0.09928200692041524,
+    "n_shared": 340
+   },
+   "acc_dev": [
+    0.06426610689488131,
+    0.08573529411764706
+   ],
+   "split_half_kappa": [
+    0.1365728537319549,
+    0.13169521459923464
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_latin_nv_m1",
+   "model": "latin_nv",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.19415302971643328,
+    "agree": 0.26176470588235295,
+    "chance": 0.08390138408304498,
+    "n_shared": 340
+   },
+   "acc_dev": [
+    0.14306475052478604,
+    0.11426470588235293
+   ],
+   "split_half_kappa": [
+    0.030062593757065603,
+    -0.07702423286089015
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_occitan_m1",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.27222438503254776,
+    "agree": 0.32463768115942027,
+    "chance": 0.07201848351186727,
+    "n_shared": 345
+   },
+   "acc_dev": [
+    0.07344905175184828,
+    0.09881596257857038
+   ],
+   "split_half_kappa": [
+    0.4017599789381585,
+    0.2812575195297048
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_occitan_m1",
+   "model": "latin",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": -0.07114649623705209,
+    "agree": 0.008695652173913044,
+    "chance": 0.07453896240285654,
+    "n_shared": 345
+   },
+   "acc_dev": [
+    0.09803921568627451,
+    0.1815524046192077
+   ],
+   "split_half_kappa": [
+    0.011466131192622424,
+    0.2883745646800195
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_occitan_m1",
+   "model": "occitan",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": -0.0013374822578884197,
+    "agree": 0.07536231884057971,
+    "chance": 0.07659735349716447,
+    "n_shared": 345
+   },
+   "acc_dev": [
+    0.08003857280617165,
+    0.767285484578278
+   ],
+   "split_half_kappa": [
+    0.8010482487304188,
+    0.7779083513110367
+   ],
+   "seeds": [
+    408,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_old_french_m1",
+   "model": "german",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.2721445274058558,
+    "agree": 0.3265895953757225,
+    "chance": 0.07480203147448963,
+    "n_shared": 346
+   },
+   "acc_dev": [
+    0.12395228884590587,
+    0.1308519918580983
+   ],
+   "split_half_kappa": [
+    0.12392088539436666,
+    0.31926350663829345
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_old_french_m1",
+   "model": "italian",
+   "kind": "wrong",
+   "fold_pair": {
+    "kappa": 0.29246583471029114,
+    "agree": 0.35260115606936415,
+    "chance": 0.0849928163319857,
+    "n_shared": 346
+   },
+   "acc_dev": [
+    0.11299161831076725,
+    0.17970340215178832
+   ],
+   "split_half_kappa": [
+    0.07809363720068944,
+    0.22288836096523393
+   ],
+   "seeds": [
+    409,
+    409
+   ]
+  },
+  {
+   "text": "plant_naibbe_hard_old_french_m1",
+   "model": "old_french",
+   "kind": "true",
+   "fold_pair": {
+    "kappa": 0.8388261325259112,
+    "agree": 0.8497109826589595,
+    "chance": 0.06753483243676701,
+    "n_shared": 346
+   },
+   "acc_dev": [
+    0.7941650548033526,
+    0.7817679558011049
+   ],
+   "split_half_kappa": [
+    0.06920709389996269,
+    0.8496583646803247
+   ],
+   "seeds": [
+    409,
+    408
+   ]
+  }
+ ],
+ "code_sha256": "a86f9fd94731776df2293a4aa0d8da42c836bf9fd8a0a17cacae15d760aaa280",
+ "null_n": 98,
+ "null_q50_q90_max": [
+  0.12775022406495135,
+  0.22882057713864834,
+  0.3538618577747533
+ ],
+ "wrong_n": 38,
+ "wrong_q50_q90_max": [
+  0.16347835406103284,
+  0.30741861142578164,
+  0.3915024903712367
+ ]
+}

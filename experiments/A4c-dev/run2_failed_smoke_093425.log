@@ -1,0 +1,64 @@
+{"job": "A4c-dev-r2-093425", "n": 848}
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-3VV7HUBhb5LFFJuug5SH88
+✓ Created objects.
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace-novowel.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace-novowel.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\greek.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\greek.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace-novowel.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace-novowel.o3.npz
+├── ✓ Uploaded PythonPackage:voynich
+└── ✓ Created Function invoke.
+Stopping app - local entrypoint completed.
+[modal-client] 2026-12-02T08:36:40+0000 Received a cancellation signal while processing input ('in-01M8TY8H83MJ6JR3FP8K2QFVKS:1796200482071-0',)
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-3VV7HUBhb5LFFJuug5SH88
+Traceback (most recent call last):
+  File "C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A4c-dev\run2.py", line 177, in <module>
+    launch(False)
+    ~~~~~~^^^^^^^
+  File "C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A4c-dev\run2.py", line 142, in launch
+    res = runner.run_map(job, "A4c-dev", R1.FN, inputs, cores=1.0, mem_gib=2.0, timeout_s=to,
+                         max_containers=min(80, len(inputs)), est_seconds_per_input=spi, smoke_inputs=1,
+                         local_files=local_files(), extra_pip=R1.a4.EXTRA_PIP, allow_failures=True,
+                         approved_by="PI", justification="A4c-dev round 2, PI approval up to 6 USD (task message)",
+                         meta={"seed": 408, "task": "A4c-dev-r2", "code_sha256": CODE})
+  File "C:\Users\House Computer\Desktop\Voynich manuscript\src\voynich\modal_jobs\runner.py", line 425, in run_map
+    raise RunnerError(f"{job_id} failed: {failure}. See {job_path} and {res_path}")
+voynich.modal_jobs.runner.RunnerError: A4c-dev-r2-093425 failed: smoke failed: TimeoutError: . See C:\Users\House Computer\Desktop\Voynich manuscript\.lab\modal_jobs\A4c-dev-r2-093425.json and C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A4c-dev\modal\A4c-dev-r2-093425\results.json

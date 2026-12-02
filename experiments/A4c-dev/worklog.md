@@ -35,3 +35,29 @@ load_pages never called; no manuscript rows of A4b/A5 tables read. Seeds: split 
   runs already in runs/ (but nothing is written to runs/ until the whole batch returns).
 - Batch finished: {'ok': 1052}, actual 2.19 USD (est 1.70). analyze.py -> analysis.md, analysis.json. results.md updated.
   No rule reaches 7/8; best kappa>0.60 4/8. o4 variant best accuracy; not run on nulls (next step).
+
+## Round 2 (task A4c-dev round 2)
+Plants and nulls only; load_pages never called. Seeds: cipher 408, split 408, solver 408/409.
+- make_texts2.py: P-hard m1 plants (glyph seed 408, encryption rng 408, plaintext from corpus line 0) for german,
+  old_french, occitan, hebrew, greek (norm.txt) and latin_nv, italian_nv (norm_novowel.txt). The builder has 23
+  letter tables, so the plaintext (restricted to the LM alphabet) is relabelled bijectively into the builder
+  alphabet (relabel_fwd/inv in the key; truth mapped back). Letters beyond 23 dropped: german q (0 occurrences in
+  the used prefix), old_french w (0.02%), greek y (0.20%). arabic SKIPPED (30 case-distinct letters, 7 would be lost).
+  All 7: token round trip 1.0, decoded text == plaintext exactly, re-parse identical, 0 fallbacks.
+  hapax15k/types15k: german .707/4557, old_french .702/4482, occitan .700/4517, hebrew .710/4737, greek .699/4712,
+  latin_nv .678/3925, italian_nv .664/3897 (manuscript .716/4293). Manifest runs2/texts2_manifest.json.
+- New LMs (A3 rule, 90/10 split): latin/italian/german .nospace-novowel.o4.npz (heldout 3.155/3.000/3.224 bits vs o3
+  3.280/3.163/3.309).
+- hard2.py: run JSON now has key_units (unit -> letter, main key) and split_half.half_keys / half_counts / n_lines.
+- run2.py: 848 inputs = 19 matched texts (8 r1 + 7 new + 4 cuts p56/p40 of latin_m1, italian_m1) x {true + 2 wrong
+  models} x {A, o4} x 2 folds x 2 seeds + 14 nulls x 7 r1 models x o4 x 2 x 2. Config A matched/wrong runs of the
+  8 r1 plants are rerun (to get key_units). Wrong models: WRONG dict in run2.py.
+- smoke A4c-dev-r2-smoke (2 ok; key_units and half keys present). Full batch launched, log run2.log.
+- Job A4c-dev-r2-093425 FAILED in the runner's own smoke (first input = full 105-page split-half run, > 120 s
+  smoke limit); est 4.08 USD, charged 0.18 USD (upper bound). Log kept as run2_failed_smoke_093425.log.
+  Fix: inputs sorted so the first is a 40-page cut under config A; relaunched (log run2.log).
+- tests/test_hard2.py: + relabel bijection / encrypt-decrypt round trip test (3 passed).
+- Job A4c-dev-r2-094213 (relaunch): runner smoke 55 s ok; {'ok': 848}, 2.26 USD measured (upper bound 2.45), wall 1747 s.
+- analyze2.py -> analysis2.json/md, results2.md. Chosen o4, kappa > 0.611, margin 0.127. Power: italian, german,
+  occitan, greek (105 pp). No power: latin, old_french, hebrew, latin_nv, italian_nv, all 56/40-page cuts.
+  Kappa and main-key accuracy disagree on several plants (see results2.md caveat).

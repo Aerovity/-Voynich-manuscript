@@ -120,6 +120,7 @@ def pipeline(pages, lm, lm_spec: dict, *, solver_seed: int, fold: int, truth: di
                 "robust_cfg": {k: v for k, v in rc.items() if k != "roles"}, "solver_seed": int(solver_seed),
                 "fold": fold, "split_seed": split_seed})
     umap = tp.unit_letter_map(run["key"], V)
+    out["key_units"] = {str(vocab[i]): (umap.get(i) if isinstance(umap.get(i), str) else None) for i in range(V)}
     if truth is not None:
         ix = {u: i for i, u in enumerate(vocab)}
         dvf = [t for ln in dv_tok for t in ln]
@@ -136,6 +137,9 @@ def pipeline(pages, lm, lm_spec: dict, *, solver_seed: int, fold: int, truth: di
             maps.append({int(k): v for k, v in m.items()})
             cnts.append(Counter(x for ln in h for x in ln if x < V))
         out["split_half"] = key_agreement(maps[0], maps[1], cnts[0], cnts[1])
+        out["split_half"]["half_keys"] = [{str(vocab[k]): v for k, v in m.items() if k < V} for m in maps]
+        out["split_half"]["half_counts"] = [{str(vocab[k]): int(n) for k, n in c.items()} for c in cnts]
+        out["split_half"]["n_lines"] = [len(h) for h in halves]
     return out
 
 
