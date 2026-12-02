@@ -1,0 +1,4 @@
+unrelated {'H_id': 8.229396272295455, 'H_perm': 5.603166346901783, 'H_self': 2.7659899931913117, 'closure': 0.4806946053853249, 'seconds': 68.6}
+related {'H_id': 4.992048748742065, 'H_perm': 4.967510774456303, 'H_self': 2.3375706488445323, 'closure': 0.00924399198724189, 'seconds': 70.5}
+wrote C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A1\runs\corpus_composite.json
+total seconds 145.0

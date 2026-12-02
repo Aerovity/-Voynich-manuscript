@@ -1,0 +1,7 @@
+shuffle 0 {'H_id_fit': 6.341531112513576, 'H_perm_fit': 6.127058359091552, 'seconds': 239.9}
+shuffle 1 {'H_id_fit': 6.343394920506802, 'H_perm_fit': 6.114549679767308, 'seconds': 253.3}
+shuffle 2 {'H_id_fit': 6.341261067117948, 'H_perm_fit': 6.118810581522227, 'seconds': 279.7}
+shuffle 3 {'H_id_fit': 6.372665937812061, 'H_perm_fit': 6.118480301145419, 'seconds': 182.8}
+shuffle 4 {'H_id_fit': 6.359229227077223, 'H_perm_fit': 6.122299757088507, 'seconds': 140.3}
+wrote C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A1\runs\shuffles_composite_0-4.json
+total seconds 1104.1

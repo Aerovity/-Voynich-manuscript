@@ -1,0 +1,637 @@
+{
+ "H_id_prereg": "A1",
+ "prereg_commit": "ab31214",
+ "seed": 408,
+ "git_head": "8af0f26464952825a43f92bc1cbeced6995dab74",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "time": "2026-12-02T04:13:59",
+ "solver": {
+  "restarts": 50,
+  "swaps": 20000,
+  "t0": 1.0,
+  "t1": 0.01
+ },
+ "validation_calls": [
+  {
+   "n": 1,
+   "time": "2026-12-02T04:13:33",
+   "what": "score stored keys (main, reverse, 10 shuffles, 10 plants) on validation; composite + atomic if present"
+  },
+  {
+   "n": 2,
+   "time": "2026-12-02T04:13:59",
+   "what": "score stored keys (main, reverse, 10 shuffles, 10 plants) on validation; composite + atomic if present"
+  }
+ ],
+ "validation_calls_used": 2,
+ "composite": {
+  "view": "composite",
+  "q": 39,
+  "pooled_to_OTHER": [
+   "@137;",
+   "@138;",
+   "@145;",
+   "@146;",
+   "@149;",
+   "@151;",
+   "@152;",
+   "@153;",
+   "@154;",
+   "@156;",
+   "@159;",
+   "@161;",
+   "@163;",
+   "@165;",
+   "@167;",
+   "@168;",
+   "@174;",
+   "@175;",
+   "@185;",
+   "@186;",
+   "@187;",
+   "@188;",
+   "@189;",
+   "@190;",
+   "@199;",
+   "@201;",
+   "@206;",
+   "@208;",
+   "@210;",
+   "@243;",
+   "c",
+   "h",
+   "j",
+   "u",
+   "v",
+   "z",
+   "{@131;o}",
+   "{@246;k@191;@191;h}",
+   "{@246;kh}",
+   "{@246;thh}",
+   "{aifhh}",
+   "{c'h@148;h}",
+   "{c'ha}",
+   "{c'hh}",
+   "{c'o}",
+   "{c'th}",
+   "{c'y}",
+   "{c'}",
+   "{c@132;h}",
+   "{c@132;}",
+   "{c@133;h}",
+   "{c@148;h}",
+   "{c@155;h}",
+   "{c@162;h}",
+   "{c@176;h}",
+   "{c@178;}",
+   "{c@179;h}",
+   "{c@196;h}",
+   "{c@245;h}",
+   "{ca}",
+   "{cfhh}",
+   "{ch'h}",
+   "{chh}",
+   "{ck@191;h}",
+   "{ckah}",
+   "{ckh'h}",
+   "{ckhhh}",
+   "{ckhy}",
+   "{ckoh}",
+   "{cko}",
+   "{cky}",
+   "{co}",
+   "{cp}",
+   "{cr}",
+   "{cs}",
+   "{ctah}",
+   "{cthhh}",
+   "{cto}",
+   "{cts}",
+   "{cty}",
+   "{cy}",
+   "{e'e}",
+   "{ifh}",
+   "{ih}",
+   "{ikhh}",
+   "{iphh}",
+   "{iph}",
+   "{kh}",
+   "{ofa}",
+   "{oh}",
+   "{oph}",
+   "{ph}",
+   "{ykhh}",
+   "{ykh}",
+   "{yko}"
+  ],
+  "sizes": {
+   "A_fit_lines": 828,
+   "B_fit_lines": 1231,
+   "A_val_lines": 360,
+   "B_val_lines": 455,
+   "B_val_glyphs": 18993,
+   "B_val_bifolios": 4,
+   "A_val_bifolios": 6
+  },
+  "main_B_onto_A": {
+   "H_id": 2.8293784372753,
+   "H_perm": 2.829931545592652,
+   "H_self": 2.092714194323219,
+   "n_predicted_symbols": 23486,
+   "closure": -0.0007508282404688144,
+   "closure_ci95": [
+    -0.004810004801474243,
+    -0.00011537205471463151
+   ],
+   "n_bifolios": 4,
+   "key_change_val": {
+    "glyphs_moved": 11,
+    "share_occurrences_moved": 0.001737482230295372,
+    "moved": [
+     [
+      "P",
+      "F"
+     ],
+     [
+      "F",
+      "P"
+     ],
+     [
+      "'",
+      "{cthh}"
+     ],
+     [
+      "{cthh}",
+      "{ckhh}"
+     ],
+     [
+      "{ith}",
+      "{ct}"
+     ],
+     [
+      "x",
+      "'"
+     ],
+     [
+      "{ckhh}",
+      "{cphh}"
+     ],
+     [
+      "{ck}",
+      "x"
+     ],
+     [
+      "{ct}",
+      "{i'h}"
+     ],
+     [
+      "{cphh}",
+      "{ith}"
+     ],
+     [
+      "{i'h}",
+      "{ck}"
+     ]
+    ]
+   },
+   "key_change_fit": {
+    "glyphs_moved": 11,
+    "share_occurrences_moved": 0.0023011108089450454,
+    "moved": [
+     [
+      "P",
+      "F"
+     ],
+     [
+      "F",
+      "P"
+     ],
+     [
+      "'",
+      "{cthh}"
+     ],
+     [
+      "{cthh}",
+      "{ckhh}"
+     ],
+     [
+      "{ith}",
+      "{ct}"
+     ],
+     [
+      "x",
+      "'"
+     ],
+     [
+      "{ckhh}",
+      "{cphh}"
+     ],
+     [
+      "{ck}",
+      "x"
+     ],
+     [
+      "{ct}",
+      "{i'h}"
+     ],
+     [
+      "{cphh}",
+      "{ith}"
+     ],
+     [
+      "{i'h}",
+      "{ck}"
+     ]
+    ]
+   },
+   "closure_fit_insample": 0.0010939097225863058,
+   "H_fit": {
+    "H_id_fit": 2.8000965644678075,
+    "H_perm_fit": 2.7991643704262694,
+    "H_self_fit_insample": 1.94792931310255
+   },
+   "gain_bits_total": -12.990301941329129,
+   "flexibility_bits_log2_q_factorial": 153.83711172929117,
+   "gain_exceeds_flexibility": false
+  },
+  "reverse_A_onto_B": {
+   "H_id": 2.8709211781492177,
+   "H_perm": 2.874828610287935,
+   "H_self": 2.5122352874907996,
+   "n_predicted_symbols": 13542,
+   "closure": -0.010893743636094801,
+   "closure_ci95": [
+    -0.021033812590625894,
+    0.0005893218975947878
+   ],
+   "n_bifolios": 6,
+   "key_change_val": {
+    "glyphs_moved": 11,
+    "share_occurrences_moved": 0.003931479921370402,
+    "moved": [
+     [
+      "n",
+      "?"
+     ],
+     [
+      "?",
+      "'"
+     ],
+     [
+      "'",
+      "x"
+     ],
+     [
+      "{cthh}",
+      "{ith}"
+     ],
+     [
+      "{ith}",
+      "{cphh}"
+     ],
+     [
+      "x",
+      "{ck}"
+     ],
+     [
+      "{ckhh}",
+      "{cthh}"
+     ],
+     [
+      "{ck}",
+      "{ct}"
+     ],
+     [
+      "{ct}",
+      "{i'h}"
+     ],
+     [
+      "{cphh}",
+      "{ckhh}"
+     ],
+     [
+      "{i'h}",
+      "n"
+     ]
+    ]
+   },
+   "key_change_fit": {
+    "glyphs_moved": 11,
+    "share_occurrences_moved": 0.0038665132336018412,
+    "moved": [
+     [
+      "n",
+      "?"
+     ],
+     [
+      "?",
+      "'"
+     ],
+     [
+      "'",
+      "x"
+     ],
+     [
+      "{cthh}",
+      "{ith}"
+     ],
+     [
+      "{ith}",
+      "{cphh}"
+     ],
+     [
+      "x",
+      "{ck}"
+     ],
+     [
+      "{ckhh}",
+      "{cthh}"
+     ],
+     [
+      "{ck}",
+      "{ct}"
+     ],
+     [
+      "{ct}",
+      "{i'h}"
+     ],
+     [
+      "{cphh}",
+      "{ckhh}"
+     ],
+     [
+      "{i'h}",
+      "n"
+     ]
+    ]
+   },
+   "closure_fit_insample": 0.0029132799784948064,
+   "H_fit": {
+    "H_id_fit": 2.9179096796090827,
+    "H_perm_fit": 2.915569271783684,
+    "H_self_fit_insample": 2.114551319727798
+   },
+   "gain_bits_total": -52.91444602250748,
+   "flexibility_bits_log2_q_factorial": 153.83711172929117,
+   "gain_exceeds_flexibility": false
+  },
+  "shuffled": [
+   {
+    "index": 0,
+    "closure": -4.865693311734211,
+    "H_perm": 6.413760717200988
+   },
+   {
+    "index": 1,
+    "closure": -3.7902545939283083,
+    "H_perm": 5.621523468307146
+   },
+   {
+    "index": 2,
+    "closure": -4.116022144399957,
+    "H_perm": 5.861504774253697
+   },
+   {
+    "index": 3,
+    "closure": -4.154392335991856,
+    "H_perm": 5.88977072239467
+   },
+   {
+    "index": 4,
+    "closure": -4.072674986922895,
+    "H_perm": 5.829572473306732
+   },
+   {
+    "index": 5,
+    "closure": -4.352491546019038,
+    "H_perm": 6.035703326978749
+   },
+   {
+    "index": 6,
+    "closure": -3.7167295919662426,
+    "H_perm": 5.5673602283987105
+   },
+   {
+    "index": 7,
+    "closure": -3.8728001996549968,
+    "H_perm": 5.682331864458818
+   },
+   {
+    "index": 8,
+    "closure": -3.170290507867167,
+    "H_perm": 5.164818094191436
+   },
+   {
+    "index": 9,
+    "closure": -4.070820165639869,
+    "H_perm": 5.82820609279046
+   }
+  ],
+  "plant": {
+   "plants": [
+    {
+     "index": 0,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 7.694337201457499,
+     "H_perm": 2.632666765123596,
+     "H_self": 2.5972407925862586,
+     "closure": 0.993049773891724,
+     "pass": true
+    },
+    {
+     "index": 1,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 8.381210976229854,
+     "H_perm": 2.632666765123596,
+     "H_self": 2.5972407925862586,
+     "closure": 0.9938751460653242,
+     "pass": true
+    },
+    {
+     "index": 2,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9976598333801366,
+     "H_id": 7.483949963537415,
+     "H_perm": 2.6307842316898884,
+     "H_self": 2.5972407925862586,
+     "closure": 0.9931357815801629,
+     "pass": true
+    },
+    {
+     "index": 3,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 7.523986180992814,
+     "H_perm": 2.6318376085647777,
+     "H_self": 2.5972407925862586,
+     "closure": 0.9929777544299466,
+     "pass": true
+    },
+    {
+     "index": 4,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 7.985320132717387,
+     "H_perm": 2.632666765123596,
+     "H_self": 2.5972407925862586,
+     "closure": 0.9934251204741029,
+     "pass": true
+    },
+    {
+     "index": 5,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 8.634882765565177,
+     "H_perm": 2.63234223321454,
+     "H_self": 2.5972407925862586,
+     "closure": 0.9941862335021892,
+     "pass": true
+    },
+    {
+     "index": 6,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 7.324778208832762,
+     "H_perm": 2.6320448277654083,
+     "H_self": 2.5972407925862586,
+     "closure": 0.992638020154099,
+     "pass": true
+    },
+    {
+     "index": 7,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 8.467796875210295,
+     "H_perm": 2.63234223321454,
+     "H_self": 2.5972407925862586,
+     "closure": 0.9940207639388411,
+     "pass": true
+    },
+    {
+     "index": 8,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 8.103080712302184,
+     "H_perm": 2.632666765123596,
+     "H_self": 2.5972407925862586,
+     "closure": 0.9935657459980848,
+     "pass": true
+    },
+    {
+     "index": 9,
+     "recovery_half2": 0.998299801643525,
+     "recovery_A_val": 0.9973790133857531,
+     "H_id": 7.72639732388319,
+     "H_perm": 2.632666765123596,
+     "H_self": 2.5972407925862586,
+     "closure": 0.9930932167265365,
+     "pass": true
+    }
+   ],
+   "n_pass": 10,
+   "n": 10,
+   "passes": true
+  }
+ },
+ "corpus_controls_composite": {
+  "unrelated_source": {
+   "letters": 22,
+   "H_id": 8.229396272295455,
+   "H_perm": 5.603166346901783,
+   "H_self": 2.7659899931913117,
+   "H_id_fit": 8.226104703247346,
+   "H_perm_fit": 5.617916558358949,
+   "key": [
+    10,
+    37,
+    1,
+    21,
+    20,
+    27,
+    32,
+    5,
+    24,
+    6,
+    26,
+    38,
+    11,
+    30,
+    31,
+    23,
+    34,
+    12,
+    28,
+    8,
+    22,
+    17,
+    18,
+    16,
+    4,
+    14,
+    0,
+    7,
+    19,
+    33,
+    36,
+    15,
+    13,
+    35,
+    3,
+    9,
+    2,
+    25,
+    29,
+    39,
+    40,
+    41,
+    42
+   ],
+   "seconds": 68.6,
+   "closure": 0.4806946053853249
+  },
+  "related_not_substituted": {
+   "q": 22,
+   "pooled": [],
+   "H_id": 4.992048748742065,
+   "H_perm": 4.967510774456303,
+   "H_self": 2.3375706488445323,
+   "key_change": {
+    "glyphs_moved": 3,
+    "share_occurrences_moved": 0.007083739925548448,
+    "moved": [
+     [
+      "z",
+      "x"
+     ],
+     [
+      "x",
+      "y"
+     ],
+     [
+      "y",
+      "z"
+     ]
+    ]
+   },
+   "seconds": 70.5,
+   "closure": 0.00924399198724189
+  },
+  "note": "val chunks sized like B_fit (not B_val) so that no validation data is read before the plant gate"
+ },
+ "decision_composite": {
+  "verdict": "killed",
+  "controls_used": {
+   "shuffled_max": -3.170290507867167,
+   "unrelated_source": 0.4806946053853249,
+   "related_not_substituted": 0.00924399198724189
+  },
+  "key_moves_enough": false,
+  "closure": -0.0007508282404688144,
+  "closure_lo": -0.004810004801474243
+ }
+}

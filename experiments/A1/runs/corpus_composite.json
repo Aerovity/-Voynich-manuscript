@@ -1,0 +1,101 @@
+{
+ "stage": "corpus",
+ "view": "composite",
+ "smoke": false,
+ "seed": 408,
+ "git_head": "8af0f26464952825a43f92bc1cbeced6995dab74",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "time": "2026-12-02T04:10:45",
+ "solver": {
+  "restarts": 50,
+  "swaps": 20000,
+  "t0": 1.0,
+  "t1": 0.01
+ },
+ "note": "val chunks sized like B_fit (not B_val) so that no validation data is read before the plant gate",
+ "unrelated_source": {
+  "letters": 22,
+  "H_id": 8.229396272295455,
+  "H_perm": 5.603166346901783,
+  "H_self": 2.7659899931913117,
+  "H_id_fit": 8.226104703247346,
+  "H_perm_fit": 5.617916558358949,
+  "key": [
+   10,
+   37,
+   1,
+   21,
+   20,
+   27,
+   32,
+   5,
+   24,
+   6,
+   26,
+   38,
+   11,
+   30,
+   31,
+   23,
+   34,
+   12,
+   28,
+   8,
+   22,
+   17,
+   18,
+   16,
+   4,
+   14,
+   0,
+   7,
+   19,
+   33,
+   36,
+   15,
+   13,
+   35,
+   3,
+   9,
+   2,
+   25,
+   29,
+   39,
+   40,
+   41,
+   42
+  ],
+  "seconds": 68.6,
+  "closure": 0.4806946053853249
+ },
+ "related_not_substituted": {
+  "q": 22,
+  "pooled": [],
+  "H_id": 4.992048748742065,
+  "H_perm": 4.967510774456303,
+  "H_self": 2.3375706488445323,
+  "key_change": {
+   "glyphs_moved": 3,
+   "share_occurrences_moved": 0.007083739925548448,
+   "moved": [
+    [
+     "z",
+     "x"
+    ],
+    [
+     "x",
+     "y"
+    ],
+    [
+     "y",
+     "z"
+    ]
+   ]
+  },
+  "seconds": 70.5,
+  "closure": 0.00924399198724189
+ }
+}
