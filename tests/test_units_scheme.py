@@ -172,3 +172,74 @@ def test_composite_groups_match_glyphs():
         tok = "".join(rng.choice(ALPH + ["i", "c", "h"]) for _ in range(rng.randint(1, 7)))
         g = _composite_groups(to_glyphs(tok, "atomic"))
         assert len(g) == len(to_glyphs(tok, "composite")) and "".join(g) == tok
+
+
+# ---- A3-prep additions: nulls="line_edges" and rare-unit pooling (min_count) -----------------------
+
+
+def test_existing_scheme_ids_and_json_unchanged():
+    sc = UnitScheme("composite", "bpe:16", "drop", "none", "as_written", ("kinds:paragraph",))
+    assert sc.scheme_id == "composite__bpe16__drop__none__as_written__kinds-paragraph"
+    assert "min_count" not in sc.to_dict()
+    assert UnitScheme.from_json(sc.to_json()) == sc
+    for s in named_schemes():
+        assert "__min" not in s.scheme_id and "min_count" not in s.to_json()
+
+
+def test_line_edges_drops_first_and_last_token():
+    pages = _pages(seed=3, n_lines=10)
+    sc = UnitScheme("composite", "none", "unit", "line_edges")
+    out = apply(sc, fit(sc, pages), pages)
+    by_id = {ul.locus_id: ul for ul in out}
+    for p in pages:
+        for l in p.loci:
+            if len(l.tokens) < 3:
+                assert l.locus_id not in by_id
+                continue
+            inner = l.tokens[1:-1]
+            exp = []
+            for i, t in enumerate(inner):
+                if i:
+                    exp.append(SPACE)
+                exp.extend(to_glyphs(t, "composite"))
+            assert list(by_id[l.locus_id].units) == exp
+            assert by_id[l.locus_id].n_tokens == len(inner)
+
+
+def test_line_edges_keeps_inner_separators():
+    toks = ("qo", "ke", "dy", "ar", "ol")
+    seps = (".", ",", ".", ",")
+    pages = [Page("f1r", "A", "A-1", "H", "A", "1", (Locus("f1r.1", "P0", "@", toks, seps, "x"),))]
+    sc = UnitScheme("composite", "none", "drop_uncertain", "line_edges")
+    (ul,) = apply(sc, fit(sc, pages), pages)
+    # inner tokens ke , dy . ar  ->  "ke" and "dy" joined, then a space before "ar"
+    assert "".join(ul.units) == "kedy" + SPACE + "ar"
+
+
+@pytest.mark.parametrize("grouping", ["none", "bpe:8", "slots"])
+def test_min_count_pools_rare_and_unseen_units(grouping):
+    from collections import Counter
+    from voynich.units.scheme import OTHER
+    train, test = _pages(seed=5, n_pages=4), _pages(seed=6, n_pages=2)
+    base = UnitScheme("composite", grouping, "unit")
+    pooled = UnitScheme("composite", grouping, "unit", min_count=5)
+    assert pooled.scheme_id == base.scheme_id + "__min5"
+    st0, st = fit(base, train), fit(pooled, train)
+    c = Counter(u for ul in apply(base, st0, train) for u in ul.units)
+    for pages in (train, test):
+        a0, a1 = apply(base, st0, pages), apply(pooled, st, pages)
+        assert [ul.locus_id for ul in a0] == [ul.locus_id for ul in a1]
+        for u0, u1 in zip(a0, a1):
+            assert len(u0.units) == len(u1.units)
+            for x, y in zip(u0.units, u1.units):
+                assert y == (x if c.get(x, 0) >= 5 else OTHER)
+    assert UnitScheme.from_json(pooled.to_json()) == pooled
+    json.dumps(st)
+
+
+def test_min_count_zero_is_identity():
+    pages = _pages(seed=7)
+    a = UnitScheme("composite", "bpe:8", "drop")
+    b = UnitScheme("composite", "bpe:8", "drop", min_count=0)
+    assert a == b and a.scheme_id == b.scheme_id
+    assert apply(a, fit(a, pages), pages) == apply(b, fit(b, pages), pages)

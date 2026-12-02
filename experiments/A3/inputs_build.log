@@ -1,0 +1,25 @@
+== null_line_shuffle,null_line_shuffle_r1,null_line_shuffle_r2 04:37:52
+3 texts x 48 unit schemes = 144 files (fold 0)
+done in 152.0s; index has 192 files, 6.4 MB
+== null_line_shuffle_r3,null_glyph_markov,null_glyph_markov_r1 04:40:26
+3 texts x 48 unit schemes = 144 files (fold 0)
+done in 132.6s; index has 336 files, 11.4 MB
+== null_glyph_markov_r2,null_glyph_markov_r3,null_token_bag 04:42:41
+3 texts x 48 unit schemes = 144 files (fold 0)
+done in 150.3s; index has 480 files, 16.4 MB
+== null_token_bag_r1,plant_homophonic_italian,plant_homophonic_latin 04:45:14
+3 texts x 48 unit schemes = 144 files (fold 0)
+done in 122.1s; index has 624 files, 21.9 MB
+== plant_nomenclator_italian,plant_nomenclator_latin,plant_slotted_italian 04:47:18
+3 texts x 48 unit schemes = 144 files (fold 0)
+done in 196.2s; index has 768 files, 27.3 MB
+== plant_slotted_latin,plant_verbose_italian,plant_verbose_latin 04:50:37
+3 texts x 48 unit schemes = 144 files (fold 0)
+done in 175.8s; index has 912 files, 31.4 MB
+== plant_naibbe_italian,plant_naibbe_italian_s409,plant_naibbe_latin 04:53:35
+3 texts x 48 unit schemes = 144 files (fold 0)
+done in 167.6s; index has 1056 files, 36.3 MB
+== plant_naibbe_latin_s409 04:56:25
+1 texts x 48 unit schemes = 48 files (fold 0)
+done in 61.4s; index has 1104 files, 37.9 MB
+ALL DONE 04:57:28

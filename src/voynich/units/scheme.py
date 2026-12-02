@@ -9,6 +9,8 @@ Pipeline, per locus (line):
 
 1. tokens -> glyphs under ``view`` (``voynich.glyphs.to_glyphs``);
 2. glyph-level nulls (``line_initial`` / ``para_initial``); a token left empty is removed;
+   ``line_edges`` removes the first and the last token of every line before anything else (a line
+   with fewer than 3 tokens becomes empty and is dropped: no UnitLine is produced for it);
 3. ``order=reverse_tokens`` reverses the glyphs inside every token;
 4. the spaces rule joins tokens into *words* (maximal glyph runs between space units):
    ``unit`` -> "_" between every pair of tokens; ``mark`` -> "_" for "." and "-", "~" for ",";
@@ -18,7 +20,11 @@ Pipeline, per locus (line):
    token separately (the chunk grammar is token-level) and the words are then formed from the
    token chunks, so slot units never cross a token boundary;
 6. unit-set nulls (``units:a+b+c``) delete those unit strings;
-7. ``order=reverse_lines`` reverses the unit order of the line.
+7. ``order=reverse_lines`` reverses the unit order of the line;
+8. rare-unit pooling (``min_count`` > 0): ``fit`` counts the units of steps 1-7 on the training pages;
+   ``apply`` maps every unit with fewer than ``min_count`` training occurrences (including units
+   unseen in training) to the single unit ``OTHER`` = "<OTHER>". ``min_count=0`` (default) is off and
+   leaves scheme_id, to_dict and the output of every existing scheme unchanged.
 
 Unit strings are the concatenation of the glyph strings they cover, so with ``nulls=none`` and
 ``order=as_written`` the units of a word concatenate back to its glyphs.
@@ -53,17 +59,18 @@ from voynich.types import Page
 
 __all__ = [
     "UnitScheme", "UnitLine", "fit", "apply", "to_ints", "named_schemes", "SPACE", "SPACE_UNCERTAIN",
-    "NULL_RULES", "slot_report", "locus_kind",
+    "NULL_RULES", "slot_report", "locus_kind", "OTHER",
 ]
 
 SPACE = "_"
 SPACE_UNCERTAIN = "~"
 SPACE_UNITS = frozenset({SPACE, SPACE_UNCERTAIN})
+OTHER = "<OTHER>"
 
 VIEWS = ("atomic", "composite")
 SPACES = ("unit", "drop", "drop_uncertain", "mark")
 ORDERS = ("as_written", "reverse_tokens", "reverse_lines")
-NULL_RULES = ("none", "line_initial", "para_initial", "units:")  # "units:a+b+c"
+NULL_RULES = ("none", "line_initial", "para_initial", "line_edges", "units:")  # "units:a+b+c"
 
 # slot thresholds (fixed a priori; see module docstring)
 SLOT_MIN_COUNT = 30
@@ -90,6 +97,7 @@ class UnitScheme:
     nulls: str = "none"             # none | line_initial | para_initial | units:a+b+c
     order: str = "as_written"       # as_written | reverse_tokens | reverse_lines
     scope: tuple[str, ...] = ()     # () = all; items: currier:A, section:H, kinds:paragraph
+    min_count: int = 0              # rare-unit pooling threshold (0 = off), see step 8
 
     def __post_init__(self) -> None:
         object.__setattr__(self, "scope", tuple(sorted(set(self.scope))))
@@ -100,7 +108,10 @@ class UnitScheme:
             raise ValueError(f"grouping {g!r}")
         if self.spaces not in SPACES:
             raise ValueError(f"spaces {self.spaces!r}")
-        if not (self.nulls in ("none", "line_initial", "para_initial") or self.nulls.startswith("units:")):
+        if int(self.min_count) < 0:
+            raise ValueError(f"min_count {self.min_count!r}")
+        object.__setattr__(self, "min_count", int(self.min_count))
+        if not (self.nulls in ("none", "line_initial", "para_initial", "line_edges") or self.nulls.startswith("units:")):
             raise ValueError(f"nulls {self.nulls!r}")
         if self.order not in ORDERS:
             raise ValueError(f"order {self.order!r}")
@@ -114,11 +125,14 @@ class UnitScheme:
     def scheme_id(self) -> str:
         sc = "+".join(s.replace(":", "-") for s in self.scope) or "all"
         nl = self.nulls if not self.nulls.startswith("units:") else "units" + _short(self.nulls)
-        return "__".join([self.view, self.grouping.replace(":", ""), self.spaces, nl, self.order, sc])
+        sid = "__".join([self.view, self.grouping.replace(":", ""), self.spaces, nl, self.order, sc])
+        return sid + (f"__min{self.min_count}" if self.min_count else "")
 
     def to_dict(self) -> dict:
         d = asdict(self)
         d["scope"] = list(self.scope)
+        if not self.min_count:
+            del d["min_count"]  # keeps the serialisation of pre-existing schemes unchanged
         return d
 
     def to_json(self) -> str:
@@ -179,8 +193,13 @@ def _prepared(scheme: UnitScheme, pages: Iterable[Page]):
             kind = locus_kind(l.locus_type)
             if not _in_scope(scheme, p, kind):
                 continue
-            toks = [to_glyphs(t, scheme.view) for t in l.tokens]
-            seps = ["." if s in ("-", "~") else s for s in l.seps]
+            raw_toks, raw_seps = list(l.tokens), list(l.seps)
+            if scheme.nulls == "line_edges":
+                if len(raw_toks) < 3:
+                    continue
+                raw_toks, raw_seps = raw_toks[1:-1], raw_seps[1:len(raw_toks) - 2]
+            toks = [to_glyphs(t, scheme.view) for t in raw_toks]
+            seps = ["." if s in ("-", "~") else s for s in raw_seps]
             seps = [s if s in (".", ",") else "." for s in seps]
             drop_first = scheme.nulls == "line_initial" or (
                 scheme.nulls == "para_initial" and "<%>" in l.raw)
@@ -503,6 +522,10 @@ def fit(scheme: UnitScheme, pages: Sequence[Page]) -> dict:
         state["slots"] = _slots_learn(scheme, pages)
     elif g.startswith("mdl:"):
         state["mdl"] = _mdl_learn(_fit_words(scheme, pages), int(g[4:]))
+    if scheme.min_count:
+        c = Counter(u for ul in _apply(scheme, state, pages, pool=False) for u in ul.units)
+        state["kept_units"] = sorted(u for u, n in c.items() if n >= scheme.min_count)
+        state["n_pooled_types"] = sum(1 for n in c.values() if n < scheme.min_count)
     return state
 
 
@@ -510,7 +533,12 @@ def apply(scheme: UnitScheme, state: dict, pages: Sequence[Page]) -> list[UnitLi
     """Rewrite ``pages`` as unit lines (one per locus in scope). Does not mutate ``state``."""
     if state.get("scheme_id") != scheme.scheme_id:
         raise ValueError("state was fitted for a different scheme")
+    return _apply(scheme, state, pages, pool=True)
+
+
+def _apply(scheme: UnitScheme, state: dict, pages: Sequence[Page], pool: bool) -> list[UnitLine]:
     g = scheme.grouping
+    kept = set(state["kept_units"]) if (pool and scheme.min_count) else None
     cache: dict = {}
     if g.startswith("mdl:"):
         mdl = {"floor": state["mdl"]["floor"],
@@ -547,6 +575,8 @@ def apply(scheme: UnitScheme, state: dict, pages: Sequence[Page]) -> list[UnitLi
             line = [u for u in line if u not in drop]
         if scheme.order == "reverse_lines":
             line = line[::-1]
+        if kept is not None:
+            line = [u if u in kept else OTHER for u in line]
         out.append(UnitLine(l.locus_id, p.folio, kind, p.currier, p.section, tuple(line), len(toks)))
     return out
 
