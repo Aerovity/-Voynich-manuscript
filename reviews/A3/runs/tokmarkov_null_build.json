@@ -1,0 +1,38 @@
+{
+ "seed_base": 408,
+ "n_states": 4259,
+ "files": {
+  "null_tokmarkov": {
+   "rng": [
+    408,
+    300
+   ],
+   "n_tokens": 19432,
+   "unigram_fallbacks": 916,
+   "bigram_mass_overlap_with_fit": 0.6214384260092376
+  },
+  "null_tokmarkov_r1": {
+   "rng": [
+    409,
+    300
+   ],
+   "n_tokens": 19432,
+   "unigram_fallbacks": 906,
+   "bigram_mass_overlap_with_fit": 0.6279767260512267
+  },
+  "null_tokmarkov_r2": {
+   "rng": [
+    410,
+    300
+   ],
+   "n_tokens": 19432,
+   "unigram_fallbacks": 948,
+   "bigram_mass_overlap_with_fit": 0.6318157279107433
+  }
+ },
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "seconds": 7.577406167984009
+}

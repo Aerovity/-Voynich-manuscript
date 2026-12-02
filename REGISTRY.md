@@ -6,8 +6,8 @@ Statuses: `untested / running / killed / weakened / indeterminate / surviving / 
 |---|---|---|---|---|---|---|
 | H0 | Published claims | Feely, Brumbaugh, Stojko, Bax labels, Tucker–Talbert, Hauer–Kondrak, Ardıç, Cheshire, Naibbe, 2026 Zenodo claims; Newbold/Strong/Levitov/Gibbs if any fixed key exists | 2 | deferred (decoding-only focus) | — | — |
 | H1 | Language + substitution | 19 languages × {simple, homophonic+nulls, verbose 1→n respaced, key-switching, positional, abbreviation, syllabic}; run as one grid | 3 | untested | — | — |
-| H1-VH | Language + substitution | Respaced verbose-homophonic beyond Naibbe | 1 | untested | — | — |
-| H2-NOM | Codes | Nomenclator + second key + miscopy-rate parameter | 1 | untested | — | — |
+| H1-VH | Language + substitution | Respaced verbose-homophonic beyond Naibbe | 1 | killed (within tested families) | `prereg/A3.yaml`, `prereg/A4.yaml`, `prereg/A4b.yaml` | A3 grid (72 unit schemes x 15 language models): no reading; 3 schemes met the validation rule by the letter and were shown to be artefacts of the null set (`reviews/A3.md`). Power by decode accuracy: homophonic, nomenclator, verbose plants read at 0.85 to 1.00. A4b two-part token cipher (Naibbe type): 0 of 78 cells, plants 8 of 8 read; killed for all fit pages and Currier A, Currier B not tested (`experiments/A4b/summary.md`). Limits: 13 language models; plants easier than the manuscript. |
+| H2-NOM | Codes | Nomenclator + second key + miscopy-rate parameter | 1 | weakened | `prereg/A3.yaml` | The library nomenclator plants (letter-level homophonic plus code words) are read by the A3 grid at 0.85; no such reading on the manuscript. Second key and miscopying not yet tested. |
 | H2 | Codes | Word-level codebook, word-class code, number code | 3 | untested | — | — |
 | H3 | Transposition / state | Within-line, column/route, autokey-like, periodic disk, line-as-record | 3 | untested | — | — |
 | H4 | Fixed-rule anagram | Alphagram sort, reversal | 4 | deferred (decoding-only focus) | — | — |

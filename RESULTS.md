@@ -62,3 +62,16 @@ Screen: 6 of 72 manuscript schemes pass fold 0; 3 are stable on at least 4 of 5 
 
 Power by decode accuracy (`experiments/A3-acc/summary.md`): passing keys recover the plaintext for homophonic (1.00), nomenclator (0.85) and verbose (0.89 to 0.95) plants. Naibbe and slotted plants also pass (77 and 93 cells) but their keys recover nothing above chance (0.22 against 0.20; 0.38 against 0.36). So a pass of this screen is not by itself a reading. The manuscript's passing cells have the profile of those empty passes: the key plus language model predicts held-out text worse than the unit unigram in the three stable schemes (G -0.19 to -0.42) and 1.1 to 1.3 bits per unit worse than the unit n-gram.
 
+## A3 — closed: validation and red-team review (2026-12-02)
+
+Validation (one call per scheme, `experiments/A3/validation/summary.md`): the three stable schemes meet the pre-registered rule by the letter (excess over the 10 meaningless texts 0.165 [0.036, 0.204], 0.162 [0.032, 0.194], 0.117 [0.025, 0.147]; language specificity 0.51 to 0.65).
+
+Red-team review (`reviews/A3.md`, high effort, no locked pages): **artefacts of the rule**, all three.
+- Against a meaningless text that keeps token order (token-level Markov copy, 3 seeds) the manuscript's excess is -0.040, +0.075, +0.017: none reaches the 0.10 threshold. Real readings beat their own Markov copies by 0.38 and 0.58.
+- Keys fitted on disjoint halves of the pages agree at 0.62 to 0.66 on the manuscript; 0.96 to 0.99 for plants that were really read; 0.41 to 0.89 (median 0.69) for plants that passed without a reading.
+- The audit found no leak and no coding error; the weakness was in the design: none of the 10 pre-registered nulls keeps token order, and the passing schemes are exactly those that drop token boundaries.
+
+Verdict: **killed**. No reading in the 1,080 cells for homophonic, nomenclator and verbose ciphers with fixed units (the families this grid can read). Locked pages not opened. Total A3 cost 3.69 USD.
+
+Method notes kept from this: decoder pre-registrations now include a token-order-preserving null; candidates are checked by key agreement between disjoint halves; power is stated by decode accuracy.
+

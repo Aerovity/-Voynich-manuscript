@@ -1,0 +1,538 @@
+{
+ "seed": 408,
+ "rows": [
+  {
+   "group": "manuscript",
+   "text": "ms_fit",
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.860158903955754,
+    "chance": 0.12654996490573966,
+    "kappa": 0.8398980016880362,
+    "agree_letters_only": 0.8801529961750956,
+    "n_units": 106,
+    "weight": 35619
+   },
+   "halves": {
+    "agree": 0.6616151657699784,
+    "chance": 0.12388613843307687,
+    "kappa": 0.6137661449336929,
+    "agree_letters_only": 0.6287601593109478,
+    "n_units": 93,
+    "weight": 35501
+   }
+  },
+  {
+   "group": "manuscript",
+   "text": "ms_fit",
+   "a3_scheme": "bpe16__drop-lm-spaced__edges-keep__as_written",
+   "model": "old_french-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.99902951539062,
+    "chance": 0.1272144602910952,
+    "kappa": 0.9988880606228837,
+    "agree_letters_only": 0.9987762702846502,
+    "n_units": 58,
+    "weight": 47399
+   },
+   "halves": {
+    "agree": 0.6158075020087115,
+    "chance": 0.1331041626838673,
+    "kappa": 0.5568181534003788,
+    "agree_letters_only": 0.5309527736544065,
+    "n_units": 46,
+    "weight": 47294
+   }
+  },
+  {
+   "group": "manuscript",
+   "text": "ms_fit",
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-keep__as_written",
+   "model": "old_french-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.8659361670833946,
+    "chance": 0.12785053826708248,
+    "kappa": 0.8462834195296902,
+    "agree_letters_only": 0.8375271085232168,
+    "n_units": 74,
+    "weight": 40794
+   },
+   "halves": {
+    "agree": 0.6255744795890781,
+    "chance": 0.13094178439337992,
+    "kappa": 0.5691594490599627,
+    "agree_letters_only": 0.5558555825242718,
+    "n_units": 62,
+    "weight": 40689
+   }
+  },
+  {
+   "group": "real_reading",
+   "text": "plant_verbose_latin",
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.9790762049500651,
+    "chance": 0.07512042878052358,
+    "kappa": 0.9773767356301898,
+    "agree_letters_only": 0.9768064496721015,
+    "n_units": 83,
+    "weight": 36848
+   },
+   "halves": {
+    "agree": 0.9615175857577073,
+    "chance": 0.07449871462660138,
+    "kappa": 0.9584199235047343,
+    "agree_letters_only": 0.9573431201492089,
+    "n_units": 83,
+    "weight": 36848
+   }
+  },
+  {
+   "group": "real_reading",
+   "text": "plant_verbose_italian",
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "model": "italian",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 1.0,
+    "chance": 0.07383940562773207,
+    "kappa": 1.0,
+    "agree_letters_only": 1.0,
+    "n_units": 87,
+    "weight": 29687
+   },
+   "halves": {
+    "agree": 0.9708786949341063,
+    "chance": 0.0731801944062543,
+    "kappa": 0.9685793237367885,
+    "agree_letters_only": 0.9674588527739069,
+    "n_units": 84,
+    "weight": 29669
+   }
+  },
+  {
+   "group": "real_reading",
+   "text": "plant_homophonic_latin",
+   "a3_scheme": "none__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 1.0,
+    "chance": 0.0751378098910142,
+    "kappa": 1.0,
+    "agree_letters_only": 1.0,
+    "n_units": 23,
+    "weight": 98358
+   },
+   "halves": {
+    "agree": 0.9838845790164001,
+    "chance": 0.07507323451165436,
+    "kappa": 0.9825765438033451,
+    "agree_letters_only": 0.9997920046590957,
+    "n_units": 22,
+    "weight": 98353
+   }
+  },
+  {
+   "group": "real_reading",
+   "text": "plant_nomenclator_italian",
+   "a3_scheme": "none__drop-lm-spaced__edges-keep__as_written",
+   "model": "italian",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 1.0,
+    "chance": 0.07106300929839392,
+    "kappa": 1.0,
+    "agree_letters_only": 1.0,
+    "n_units": 23,
+    "weight": 91000
+   },
+   "halves": {
+    "agree": 0.9923736263736264,
+    "chance": 0.07112318222436903,
+    "kappa": 0.991789682463347,
+    "agree_letters_only": 1.0,
+    "n_units": 23,
+    "weight": 91000
+   }
+  },
+  {
+   "group": "empty_pass",
+   "text": "plant_naibbe_latin",
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.880275764731428,
+    "chance": 0.1215648134047117,
+    "kappa": 0.8637073775099913,
+    "agree_letters_only": 0.8578060023854808,
+    "n_units": 89,
+    "weight": 36843
+   },
+   "halves": {
+    "agree": 0.5939790433791194,
+    "chance": 0.1171689248280316,
+    "kappa": 0.5400921330937621,
+    "agree_letters_only": 0.5244415668501133,
+    "n_units": 88,
+    "weight": 36838
+   }
+  },
+  {
+   "group": "empty_pass",
+   "text": "plant_naibbe_latin",
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.7013822521619543,
+    "chance": 0.11294586539510393,
+    "kappa": 0.6633601759028455,
+    "agree_letters_only": 0.6455762739998894,
+    "n_units": 58,
+    "weight": 42901
+   },
+   "halves": {
+    "agree": 0.8307340839685758,
+    "chance": 0.11219372458037256,
+    "kappa": 0.8093436364240391,
+    "agree_letters_only": 0.7990980023241658,
+    "n_units": 57,
+    "weight": 42897
+   }
+  },
+  {
+   "group": "empty_pass",
+   "text": "plant_naibbe_italian_s409",
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-keep__as_written",
+   "model": "old_french-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 1.0,
+    "chance": 0.12780130152807714,
+    "kappa": 1.0,
+    "agree_letters_only": 1.0,
+    "n_units": 59,
+    "weight": 42638
+   },
+   "halves": {
+    "agree": 0.8209200309648361,
+    "chance": 0.12315520484600675,
+    "kappa": 0.7957677686805298,
+    "agree_letters_only": 0.7825257100532718,
+    "n_units": 57,
+    "weight": 42629
+   }
+  },
+  {
+   "group": "empty_pass",
+   "text": "plant_nomenclator_latin",
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.9991459266695635,
+    "chance": 0.11947706706308284,
+    "kappa": 0.9990300385163305,
+    "agree_letters_only": 0.998990846803463,
+    "n_units": 86,
+    "weight": 66739
+   },
+   "halves": {
+    "agree": 0.694458185306771,
+    "chance": 0.11850739665551469,
+    "kappa": 0.6533813062821311,
+    "agree_letters_only": 0.6523372138559579,
+    "n_units": 83,
+    "weight": 66711
+   }
+  },
+  {
+   "group": "empty_pass",
+   "text": "plant_slotted_italian",
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-keep__as_written",
+   "model": "old_french-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.21333490168401656,
+    "chance": 0.12062490102662074,
+    "kappa": 0.10542713884624377,
+    "agree_letters_only": 0.13837579153170504,
+    "n_units": 56,
+    "weight": 51009
+   },
+   "halves": {
+    "agree": 0.40759846226267066,
+    "chance": 0.11947283009368256,
+    "kappa": 0.32721946808256114,
+    "agree_letters_only": 0.2530195427919755,
+    "n_units": 55,
+    "weight": 50984
+   }
+  },
+  {
+   "group": "empty_pass",
+   "text": "plant_slotted_italian",
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "model": "old_french-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.8607048481201434,
+    "chance": 0.13201734132694246,
+    "kappa": 0.8395185082466897,
+    "agree_letters_only": 0.8247305923536276,
+    "n_units": 88,
+    "weight": 38221
+   },
+   "halves": {
+    "agree": 0.8872383347742933,
+    "chance": 0.1345368580937945,
+    "kappa": 0.8697094540879623,
+    "agree_letters_only": 0.8572457307454907,
+    "n_units": 85,
+    "weight": 38169
+   }
+  },
+  {
+   "group": "empty_pass",
+   "text": "plant_slotted_latin",
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.7036563538736896,
+    "chance": 0.10358871332495795,
+    "kappa": 0.6694110722038044,
+    "agree_letters_only": 0.8656810317709972,
+    "n_units": 54,
+    "weight": 27377
+   },
+   "halves": {
+    "agree": 0.6341454505606896,
+    "chance": 0.1003252102175422,
+    "kappa": 0.5933480035293927,
+    "agree_letters_only": 0.6314853999153618,
+    "n_units": 54,
+    "weight": 27377
+   }
+  },
+  {
+   "group": "null",
+   "text": "null_tokmarkov",
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.9834436169329162,
+    "chance": 0.12230146001513507,
+    "kappa": 0.9811365949550636,
+    "agree_letters_only": 0.9808296467269346,
+    "n_units": 113,
+    "weight": 36119
+   },
+   "halves": {
+    "agree": 0.7264263680071145,
+    "chance": 0.12340960392733916,
+    "kappa": 0.6879116709257115,
+    "agree_letters_only": 0.6833504889346371,
+    "n_units": 96,
+    "weight": 35983
+   }
+  },
+  {
+   "group": "null",
+   "text": "null_tokmarkov",
+   "a3_scheme": "bpe16__drop-lm-spaced__edges-keep__as_written",
+   "model": "old_french-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.7607893302017363,
+    "chance": 0.13139785047845345,
+    "kappa": 0.7246027195189093,
+    "agree_letters_only": 0.7191708440590706,
+    "n_units": 65,
+    "weight": 47686
+   },
+   "halves": {
+    "agree": 0.8354150895786021,
+    "chance": 0.12689747876453378,
+    "kappa": 0.8114941757486792,
+    "agree_letters_only": 0.7930897747700116,
+    "n_units": 49,
+    "weight": 47556
+   }
+  },
+  {
+   "group": "null",
+   "text": "null_tokmarkov",
+   "a3_scheme": "bpe32__drop-lm-spaced__edges-keep__as_written",
+   "model": "old_french-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.9590491652329836,
+    "chance": 0.13262915873766168,
+    "kappa": 0.9527873974787783,
+    "agree_letters_only": 0.9509478324761205,
+    "n_units": 81,
+    "weight": 41269
+   },
+   "halves": {
+    "agree": 0.8479544957339751,
+    "chance": 0.13240206432512633,
+    "kappa": 0.8247511917513334,
+    "agree_letters_only": 0.8206861785724876,
+    "n_units": 65,
+    "weight": 41139
+   }
+  },
+  {
+   "group": "null",
+   "text": "null_line_shuffle",
+   "a3_scheme": "bpe16__drop-lm-spaced__edges-keep__as_written",
+   "model": "old_french-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.6347042562620018,
+    "chance": 0.1336147204254475,
+    "kappa": 0.5783680166895488,
+    "agree_letters_only": 0.5578990450204638,
+    "n_units": 58,
+    "weight": 47389
+   },
+   "halves": {
+    "agree": 0.030314569186181802,
+    "chance": 0.1283017253246135,
+    "kappa": -0.1124094873021532,
+    "agree_letters_only": 0.05373078365204349,
+    "n_units": 45,
+    "weight": 47271
+   }
+  },
+  {
+   "group": "null",
+   "text": "null_glyph_markov",
+   "a3_scheme": "bpe64__drop-lm-spaced__edges-keep__as_written",
+   "model": "latin-novowel",
+   "variants_done": [
+    "full_s408",
+    "full_s409",
+    "halfA_s408",
+    "halfB_s408"
+   ],
+   "seed": {
+    "agree": 0.6451345984112974,
+    "chance": 0.12336287939607062,
+    "kappa": 0.5951969255599967,
+    "agree_letters_only": 0.6349064720690863,
+    "n_units": 111,
+    "weight": 36256
+   },
+   "halves": {
+    "agree": 0.5760617120106171,
+    "chance": 0.12402120916614108,
+    "kappa": 0.5160404653338365,
+    "agree_letters_only": 0.5638420245398773,
+    "n_units": 99,
+    "weight": 36168
+   }
+  }
+ ],
+ "definition": "R-A3 check 2: key agreement (no text is read or decoded).\n\nFor each (text, a3_scheme, model): the unit scheme is fitted on ALL fit-skeleton pages of the text (shared unit\ninventory, vocab by frequency as make_inputs). Four solves with the unchanged solver (cells.json config,\n8 restarts): full stream seed 408 and 409; bifolio half A and half B (random halving of the bifolios, rng 408),\nseed 408. Agreement = frequency-weighted share of units with the same assigned symbol (word space counted as a\nsymbol); for halves, only units with >= 5 occurrences in each half. Chance = sum_l q1(l) q2(l) (q = weighted\nshare of units given to symbol l by each key); kappa = (agree - chance) / (1 - chance).\n\n"
+}
