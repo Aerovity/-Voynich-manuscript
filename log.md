@@ -385,3 +385,5 @@ One more point: the closest null now has D -0.08 (A4-dev: +0.09), still far from
 Decision: A4 is reported as no_power, manuscript not tested. Next: make the search robust on plants only (task A4-search), then a new pre-registration (A4b) before any manuscript run. Nothing in prereg/A4.yaml is changed after the fact.
 
 **2026-12-02 04:25Z · MODAL · A4 controls: 0.158 USD** Jobs A4-smoke-001..003, A4-controls-m01, A4-controls-b01, A4-diag-d01: actual 0.1578 USD in total (estimates 0.18). Folded into .lab/ledger/modal.csv as one row.
+
+**2026-12-02 04:26Z · DISPATCH · A4-search: robust search for the two-part solver, plants only** Worker: cryptanalyst (Opus, medium). Owns src/voynich/solvers/robust.py, tests/test_robust.py, experiments/A4-search/. No manuscript pages. Target: 8 of 8 full-size paragraph-only plant runs and at least 3 of 4 at Currier A size and at B size, negative controls still failing the rule. Ideas given: letter-swap moves, staged search, EM (hidden Markov model with the language model as transitions), language-free class start, tempering. Modal under 3 USD.

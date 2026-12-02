@@ -27,7 +27,9 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A3-analysis | A3 | statistician | Blind rule script for the grid (`experiments/A3/analyze.py`) | done |
 | A3-run | A3 | modal-runner | Unit scheme x language grid on Modal (PI approval up to 25 USD) | running |
 | A4-dev | A4 | cryptanalyst | Two-part token solver, developed on plants and nulls only | done: reads Naibbe plants blind, 0.95 to 0.97 of letters |
-| A4-run | A4 | modal-runner | Two-part token cipher on the manuscript (`prereg/A4.yaml`, 78 cells, 2 folds, controls first) | running |
+| A4-run | A4 | modal-runner | Two-part token cipher (`prereg/A4.yaml`): controls first | done: no_power (6 of 8 plants; search misses shorter texts); manuscript NOT run |
+| A4-search | A4 | cryptanalyst | Robust search for the two-part solver, plants and nulls only | running |
+| A4b | A4 | modal-runner | Two-part token cipher on the manuscript with the robust search, after `prereg/A4b.yaml` | todo |
 | A5-dev | A5 | cryptanalyst | Language-free homophone merging (class induction, dialect-tied), plants and nulls only | running |
 | A5 | A5 | cryptanalyst + modal-runner | Class induction on the manuscript, after `prereg/A5.yaml` | todo |
 | A6 | A6 | cryptanalyst | Joint segmentation + key (letters emit glyph strings of variable length), if A3 plants show families out of reach | todo |
