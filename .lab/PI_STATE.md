@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 05:58Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 06:50Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -37,7 +37,8 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| A6-dev: word-internal cipher (each token = one word, position-dependent tables, homophones, vowel-less), PLANTS ONLY | aabddb92deb26d776 | `experiments/A6-dev/results.md`, `src/voynich/solvers/wordint.py` |
+| A6-dev: word-internal cipher, PLANTS ONLY. Reported partial at 06:40Z; its local batch (74 jobs) may still be running; resume once more to finalise tables, rule, failing tests. Findings: order-3 model not identifiable for position tables, order-4 reads variants a/b/c in most cases; plants far from the manuscript (distance 22-63, two glyphs per letter). | aabddb92deb26d776 | `experiments/A6-dev/results.md`, `tables.md` |
+| P-hard: power of A4b and A5 on Naibbe-type plants as hard as the manuscript (hapax 0.716), PLANTS ONLY | (cryptanalyst dispatched 06:50Z; id in the task list) | `experiments/P-hard/results.md` |
 
 ## Verdicts so far (origin/main ecc8df4)
 
@@ -45,7 +46,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 - A2: no per-line key; line-edge tokens differ (option used in later attacks); no interleave.
 - A3 killed (homophonic / nomenclator / verbose with fixed units; 1,080 cells). Three schemes met the validation rule by the letter; red-team (`reviews/A3.md`) showed artefacts of the null set (no excess over a token-Markov null; split-half key agreement 0.62-0.66 against 0.96-0.99 for real readings). Locked pages unopened (0 of 8 uses).
 - A4 no_power (search too weak) -> A4b killed: two-part token cipher (Naibbe type), 13 language models, all fit pages and Currier A; Currier B not tested. Plants 8 of 8 read.
-- A5 killed: language-free class test (plants 12 of 12 detected incl. German and English); manuscript inside the null range; token order adds nothing to the class structure of token parts.
+- A5 killed: language-free class test (plants 12 of 12 detected incl. German and English); manuscript inside the null range. Token order is worth only 0.04-0.11 bits per unit to the class model (Naibbe plants 0.6): weak, not zero (corrected 06:48Z).
 - Method lessons now standard: token-order-preserving null in every decoder prereg; split-half key agreement on any candidate; power stated by decode accuracy; controls run before the manuscript.
 - Tools built: `voynich.solvers.classes` (language-free class induction), `voynich.solvers.robust` (class-start search), `voynich.solvers.twopart`, `voynich.units.split2`.
 
@@ -56,7 +57,7 @@ Workers often hit the 40-turn cap without reporting: check what is on disk, then
 ## Next steps, in order
 
 1. A6-dev returns: check plants (round trip, fingerprint distance), decode accuracy, rule and margins, token-Markov null. If at least one variant is within reach at manuscript size: write prereg/A6.yaml (cells = unit tagging x 13 spaced models incl. vowel-less x scope all / A / B; controls first; rule from A6-dev; token-Markov null in the rule), commit, dispatch the Modal run (resume the A6-dev worker or the A4b worker ad45f6ddf62cde690).
-2. A7 design (only family left after A6 for a meaningful text): each token a code group. Readable only if the code is systematic. Idea: numbers in dictionary order (one-part code): the order of code groups correlates with the alphabetical order of plaintext words; test by monotone alignment of token "numeric" order (slot digits) with a language's alphabetically sorted lexicon, scored on held-out pages with a word n-gram model; plants first.
+2. A7 (each token a code group) is probably NOT testable: exact words cannot be recovered without the code book, and an alignment of code order with a reference lexicon has enormous freedom; PI view at 06:50Z: state it as a limit in the report instead of spending budget, unless a sharper idea appears. Original idea for the record: Readable only if the code is systematic. Idea: numbers in dictionary order (one-part code): the order of code groups correlates with the alphabetical order of plaintext words; test by monotone alignment of token "numeric" order (slot digits) with a language's alphabetically sorted lexicon, scored on held-out pages with a word n-gram model; plants first.
 3. If A6 and A7 are both negative: write the report honestly: no key found; list of excluded families with their limits; what would be needed next. Update README.md, REPORT.md, RESULTS.md, REGISTRY.md; final push.
 4. Anything that shows life: red-team (high effort) + replicator, split-half key agreement, token-Markov null. If a key survives: keys/<id>.json, translate.py, decoded text of every page.
 5. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
