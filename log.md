@@ -588,3 +588,5 @@ Both dispatched after the A4c verdict (killed). Usage 21 / 9.
 **2026-12-02 11:13Z · DECISION · Run ends here; waiting for the user** The run stops below both limits because no further test with power could be designed inside the tested families. The next step proposed in REPORT.md section 6 (a held-out-type statistic for word-internal ciphers against a Latin lexicon) is new work and is the user's call.
 
 **2026-12-02 11:14Z · PUSH · Final report pushed (aa212e3)** aa212e3 "Final report: no key found; attacks, exclusions, open questions, next steps" committed and pushed to origin/main. Files: REPORT.md (new), README.md, QUEUE.md, REGISTRY.md, docs/ATTACK_PLAN.md, log.md, .lab/PI_STATE.md, .lab/ledger/claude_usage.csv.
+
+**2026-12-02 11:16Z · VERIFY · Final test suite: 564 passed, 1 xfailed** uv run pytest -q -x on the final tree (docs-only commits aa212e3 and 82b9747 after it started): 564 passed, 1 xfailed, 253 s.
