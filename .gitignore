@@ -31,3 +31,9 @@ vendor/*/.git
 vendor/*
 !vendor/.gitkeep
 !vendor/MANIFEST.json
+
+# Large raw run outputs (re-creatable; tables and manifests are committed)
+experiments/A3/results/raw/
+experiments/A3/results/keys/
+experiments/A3/modal/
+experiments/*/modal/*/results.json
