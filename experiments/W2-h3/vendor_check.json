@@ -1,0 +1,103 @@
+{
+ "seed": 408,
+ "git_commit": "8f0884dce7954f775baaf4a2d107c6dbf84bdd3b",
+ "tables_sha256": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+ "checks": [
+  {
+   "vendor_module": "naibbe",
+   "input": "divina_commedia.txt",
+   "seed": 408,
+   "lines": 400,
+   "clean_text_equal_vendor_clean_line": true,
+   "lines_identical_ciphertext": 400,
+   "tokens": 7306,
+   "vendor_decrypt_exact_tokens": 7245,
+   "our_retries": 202,
+   "our_fallbacks": 0
+  },
+  {
+   "vendor_module": "naibbe",
+   "input": "divina_commedia.txt",
+   "seed": 409,
+   "lines": 400,
+   "clean_text_equal_vendor_clean_line": true,
+   "lines_identical_ciphertext": 400,
+   "tokens": 7333,
+   "vendor_decrypt_exact_tokens": 7281,
+   "our_retries": 227,
+   "our_fallbacks": 0
+  },
+  {
+   "vendor_module": "naibbe",
+   "input": "nathist_book16.txt",
+   "seed": 408,
+   "lines": 400,
+   "clean_text_equal_vendor_clean_line": true,
+   "lines_identical_ciphertext": 400,
+   "tokens": 12996,
+   "vendor_decrypt_exact_tokens": 12899,
+   "our_retries": 498,
+   "our_fallbacks": 0
+  },
+  {
+   "vendor_module": "naibbe",
+   "input": "nathist_book16.txt",
+   "seed": 409,
+   "lines": 400,
+   "clean_text_equal_vendor_clean_line": true,
+   "lines_identical_ciphertext": 400,
+   "tokens": 12995,
+   "vendor_decrypt_exact_tokens": 12911,
+   "our_retries": 496,
+   "our_fallbacks": 0
+  },
+  {
+   "vendor_module": "naibbe_v2",
+   "input": "divina_commedia.txt",
+   "seed": 408,
+   "lines": 400,
+   "clean_text_equal_vendor_clean_line": true,
+   "lines_identical_ciphertext": 400,
+   "tokens": 7282,
+   "vendor_decrypt_exact_tokens": 7282,
+   "our_retries": 269,
+   "our_fallbacks": 0
+  },
+  {
+   "vendor_module": "naibbe_v2",
+   "input": "divina_commedia.txt",
+   "seed": 409,
+   "lines": 400,
+   "clean_text_equal_vendor_clean_line": true,
+   "lines_identical_ciphertext": 400,
+   "tokens": 7332,
+   "vendor_decrypt_exact_tokens": 7332,
+   "our_retries": 299,
+   "our_fallbacks": 0
+  },
+  {
+   "vendor_module": "naibbe_v2",
+   "input": "nathist_book16.txt",
+   "seed": 408,
+   "lines": 400,
+   "clean_text_equal_vendor_clean_line": true,
+   "lines_identical_ciphertext": 400,
+   "tokens": 12914,
+   "vendor_decrypt_exact_tokens": 12914,
+   "our_retries": 584,
+   "our_fallbacks": 0
+  },
+  {
+   "vendor_module": "naibbe_v2",
+   "input": "nathist_book16.txt",
+   "seed": 409,
+   "lines": 400,
+   "clean_text_equal_vendor_clean_line": true,
+   "lines_identical_ciphertext": 400,
+   "tokens": 12964,
+   "vendor_decrypt_exact_tokens": 12964,
+   "our_retries": 642,
+   "our_fallbacks": 0
+  }
+ ]
+}
