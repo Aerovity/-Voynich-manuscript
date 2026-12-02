@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 10:15Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 10:35Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -37,7 +37,9 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| A4d-dev: power of the A4c pipeline (config o4, statistic K = fold-pair key agreement, `experiments/A4c-dev/foldpair.py`) at about 80 pages and on a matched plant written with TWO keys (one per half of the pages). PLANTS AND NULLS ONLY. If there is power at dialect size on the dev split, the PI pre-registers A4d (Currier A alone, B alone, pages from load_pages("dev"); counts as validation call 1 for that leaf) | ae2cb47a85c621ca9 (resumed) | `experiments/A4d-dev/results.md` |
+| A4d-run: prereg/A4d.yaml (f3aa350). Each Currier dialect as its own system on load_pages("dev") pages (B 57 pages / 15,919 tokens; A 82 / 8,552). Fresh controls per scope on the scope skeleton, power.json, then 52 manuscript cells; K > 0.575 passes. Validation call 1 of 3 for leaf A4d. Modal up to 6 USD | ae2cb47a85c621ca9 | `experiments/A4d/{power.json,verdict.json,summary.md,table.jsonl}` |
+
+A4d-dev is DONE (4f0804b): a plant written with TWO keys is NOT read as one text (K 0.18 / 0.26) -> A4c is blind if Currier A and B have different keys; power by size: 6/6 plants at 90 plant pages (15k tokens), 5/6 at 82, 4/6 at 70, 3/6 at 57.
 
 A6c-dev is DONE (e171c30): NO POWER (glyph-Markov nulls reach K 0.86-0.95, wrong language 0.91-0.98; true 0.39-1.00); no manuscript run; one-token-one-word under a word-internal cipher stays open, A8 not started for the same reason.
 
@@ -63,8 +65,9 @@ Workers often hit the 40-turn cap without reporting: check what is on disk, then
 
 ## Next steps, in order
 
-1. A4d-dev returns: if plants at about 80 pages are read and K separates (same threshold logic: midpoint between highest null/wrong and lowest true), write prereg/A4d.yaml: Currier A pages alone and Currier B pages alone from the dev split (state that this uses validation pages as training material = validation call 1 of 3; fresh controls first; 13 models x 2 dialects x line edges). If no power at that size: Currier A / B alone stays "not testable". The two-key plant result goes into the limits of A4c either way (does the whole-text test still see a text written with two keys?).
-2. (A6c-dev done: no power, recorded in RESULTS.md and log.md 10:08Z.)
-3. Then the final report: README.md, REPORT.md (what was tested, with power; what is excluded; what is open; what would be needed next), RESULTS.md, REGISTRY.md, QUEUE.md, docs/ATTACK_PLAN.md; final push. Tell the user plainly: no key found.
-4. Anything that passes a pre-registered rule: confirmation per its prereg, red-team (high effort), replicator; no decoded text before review.
-5. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
+1. A4d-run returns: check power.json per scope was written before the manuscript batch; recompute K for the manuscript cells from stored keys with foldpair.key_kappa (as done for A4c); log, RESULTS.md, REGISTRY.md (H1-VH), QUEUE.md, ledger, commit, push. Log the validation call (1 of 3, leaf A4d).
+   - A cell passes: red-team (high effort) first, then one locked use by the red-team evaluator as the prereg says, then replicator. No decoded text before review.
+   - Nothing passes: killed_for_scope where testable; otherwise not_testable.
+2. Then the final report: README.md, REPORT.md (what was tested with power; excluded; open; what would be needed next), RESULTS.md, REGISTRY.md, QUEUE.md, docs/ATTACK_PLAN.md; final push. Tell the user plainly: no key found (unless A4d passes).
+   Open list for the report: one-token-one-Latin-word (A6c no power, A7 not testable); Naibbe type for hebrew, arabic, occitan, other vowel-less models; a dialect that is not testable in A4d; ciphers harder than the matched plants; lists or reordered text; fixed-unit families only within the A3 grid.
+3. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
