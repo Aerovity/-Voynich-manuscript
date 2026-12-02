@@ -1,0 +1,5 @@
+[latin] fetching la_pliny_nh_12_32 ...
+  retry 1 in 35s: https://la.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Naturalis+Historia%2FLiber+XIV&prop=te
+  retry 1 in 56s: https://la.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Naturalis+Historia%2FLiber+XVII&prop=t
+  retry 1 in 55s: https://la.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Naturalis+Historia%2FLiber+XX&prop=tex
+  retry 1 in 56s: https://la.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Naturalis+Historia%2FLiber+XXIII&prop=

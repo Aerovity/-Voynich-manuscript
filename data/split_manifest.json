@@ -1,0 +1,1338 @@
+{
+ "about": "Frozen bifolio split (prereg/TOKENISATION.yaml). Built by scripts/build_split.py.",
+ "seed": 408,
+ "transliteration": "ZL3b",
+ "raw_file": "data/raw/ZL3b-n.txt",
+ "raw_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "prereg_sha256": "c1fb2c61a39a324f4abfdae6831b687e8797aaf845589e99fd9486f4413a88c4",
+ "tokenisation": {
+  "transliteration": "ZL3b",
+  "uncertain_space": "separator",
+  "alternative": "first",
+  "ligature": "keep",
+  "rare_glyph": "code",
+  "unreadable": "keep",
+  "breaks": "separator",
+  "break_sep": "raw",
+  "kinds": "all",
+  "include_nonexistent": false,
+  "drop_empty_loci": true,
+  "drop_empty_pages": true
+ },
+ "shares_target": {
+  "fit": 0.5,
+  "validation": 0.25,
+  "locked": 0.25
+ },
+ "assignment_rule": {
+  "rng": "numpy.random.default_rng(408); one stream; strata in sorted label order; rng.permutation over the stratum's bifolios in bifolio order",
+  "gap": "relative",
+  "gap_definition": "(target - share) / target",
+  "ties": [
+   "fit",
+   "validation",
+   "locked"
+  ]
+ },
+ "min_stratum_bifolios": 3,
+ "stratum_merges": [
+  {
+   "from": "A/S",
+   "into": "B/S",
+   "rule": "same section",
+   "bifolios": [
+    "H-2"
+   ]
+  },
+  {
+   "from": "none/A",
+   "into": "none/Z",
+   "rule": "same language (no stratum with this section)",
+   "bifolios": [
+    "I-1"
+   ]
+  },
+  {
+   "from": "none/C",
+   "into": "none/Z",
+   "rule": "same language (no stratum with this section)",
+   "bifolios": [
+    "J-1"
+   ]
+  },
+  {
+   "from": "B/T",
+   "into": "B/H",
+   "rule": "same language (no stratum with this section)",
+   "bifolios": [
+    "H-1",
+    "N-1"
+   ]
+  }
+ ],
+ "assignment_sha256": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423",
+ "processed_sha256": {
+  "pages.canonical.fit.json": "ea49d69f7a19fb73bb772f6cc24b23e2191fa7ff3650ade662695c0232ff5bd9",
+  "pages.canonical.validation.json": "a67d12a45af79a17077b320419e8e27c9d366071c76a05e7a5c976da64e921a8",
+  "locked.canonical (plaintext, encrypted at .lab/locked/locked.canonical.enc)": "0c877cbb36f0b190469feb0f4979acbbaab3fcf0a028a274317374fee6dfbaf2"
+ },
+ "totals": {
+  "fit": {
+   "bifolios": 25,
+   "pages": 111,
+   "loci": 2761,
+   "tokens": 19432,
+   "token_share": 0.4979
+  },
+  "validation": {
+   "bifolios": 12,
+   "pages": 50,
+   "loci": 1178,
+   "tokens": 8563,
+   "token_share": 0.2194
+  },
+  "locked": {
+   "bifolios": 15,
+   "pages": 66,
+   "loci": 1446,
+   "tokens": 11031,
+   "token_share": 0.2827
+  }
+ },
+ "strata": {
+  "A/H": {
+   "bifolios": 24,
+   "tokens": 8278,
+   "fit": {
+    "bifolios": 12,
+    "tokens": 4139,
+    "share": 0.5
+   },
+   "validation": {
+    "bifolios": 5,
+    "tokens": 1946,
+    "share": 0.2351
+   },
+   "locked": {
+    "bifolios": 7,
+    "tokens": 2193,
+    "share": 0.2649
+   }
+  },
+  "A/P": {
+   "bifolios": 3,
+   "tokens": 2589,
+   "fit": {
+    "bifolios": 1,
+    "tokens": 939,
+    "share": 0.3627
+   },
+   "validation": {
+    "bifolios": 1,
+    "tokens": 1005,
+    "share": 0.3882
+   },
+   "locked": {
+    "bifolios": 1,
+    "tokens": 645,
+    "share": 0.2491
+   }
+  },
+  "B/B": {
+   "bifolios": 5,
+   "tokens": 6957,
+   "fit": {
+    "bifolios": 2,
+    "tokens": 3063,
+    "share": 0.4403
+   },
+   "validation": {
+    "bifolios": 1,
+    "tokens": 1275,
+    "share": 0.1833
+   },
+   "locked": {
+    "bifolios": 2,
+    "tokens": 2619,
+    "share": 0.3765
+   }
+  },
+  "B/H": {
+   "bifolios": 9,
+   "tokens": 6418,
+   "fit": {
+    "bifolios": 5,
+    "tokens": 4314,
+    "share": 0.6722
+   },
+   "validation": {
+    "bifolios": 2,
+    "tokens": 1000,
+    "share": 0.1558
+   },
+   "locked": {
+    "bifolios": 2,
+    "tokens": 1104,
+    "share": 0.172
+   }
+  },
+  "B/S": {
+   "bifolios": 7,
+   "tokens": 11696,
+   "fit": {
+    "bifolios": 4,
+    "tokens": 5863,
+    "share": 0.5013
+   },
+   "validation": {
+    "bifolios": 1,
+    "tokens": 2267,
+    "share": 0.1938
+   },
+   "locked": {
+    "bifolios": 2,
+    "tokens": 3566,
+    "share": 0.3049
+   }
+  },
+  "none/Z": {
+   "bifolios": 4,
+   "tokens": 3088,
+   "fit": {
+    "bifolios": 1,
+    "tokens": 1114,
+    "share": 0.3608
+   },
+   "validation": {
+    "bifolios": 2,
+    "tokens": 1070,
+    "share": 0.3465
+   },
+   "locked": {
+    "bifolios": 1,
+    "tokens": 904,
+    "share": 0.2927
+   }
+  }
+ },
+ "covariates_by_split": {
+  "currier": {
+   "fit": {
+    "A": {
+     "pages": 56,
+     "tokens": 5831
+    },
+    "B": {
+     "pages": 41,
+     "tokens": 12239
+    },
+    "none": {
+     "pages": 14,
+     "tokens": 1362
+    }
+   },
+   "validation": {
+    "A": {
+     "pages": 26,
+     "tokens": 2951
+    },
+    "B": {
+     "pages": 16,
+     "tokens": 4542
+    },
+    "none": {
+     "pages": 8,
+     "tokens": 1070
+    }
+   },
+   "locked": {
+    "A": {
+     "pages": 32,
+     "tokens": 2838
+    },
+    "B": {
+     "pages": 26,
+     "tokens": 7289
+    },
+    "none": {
+     "pages": 8,
+     "tokens": 904
+    }
+   }
+  },
+  "section": {
+   "fit": {
+    "A": {
+     "pages": 8,
+     "tokens": 883
+    },
+    "B": {
+     "pages": 7,
+     "tokens": 2493
+    },
+    "C": {
+     "pages": 7,
+     "tokens": 1597
+    },
+    "H": {
+     "pages": 64,
+     "tokens": 5560
+    },
+    "P": {
+     "pages": 6,
+     "tokens": 939
+    },
+    "S": {
+     "pages": 13,
+     "tokens": 5813
+    },
+    "T": {
+     "pages": 6,
+     "tokens": 2147
+    }
+   },
+   "validation": {
+    "B": {
+     "pages": 4,
+     "tokens": 1275
+    },
+    "C": {
+     "pages": 4,
+     "tokens": 658
+    },
+    "H": {
+     "pages": 27,
+     "tokens": 2731
+    },
+    "P": {
+     "pages": 6,
+     "tokens": 1005
+    },
+    "S": {
+     "pages": 4,
+     "tokens": 2267
+    },
+    "T": {
+     "pages": 1,
+     "tokens": 215
+    },
+    "Z": {
+     "pages": 4,
+     "tokens": 412
+    }
+   },
+   "locked": {
+    "B": {
+     "pages": 8,
+     "tokens": 2619
+    },
+    "H": {
+     "pages": 38,
+     "tokens": 3297
+    },
+    "P": {
+     "pages": 4,
+     "tokens": 645
+    },
+    "S": {
+     "pages": 8,
+     "tokens": 3566
+    },
+    "Z": {
+     "pages": 8,
+     "tokens": 904
+    }
+   }
+  },
+  "hand": {
+   "fit": {
+    "1": {
+     "pages": 55,
+     "tokens": 5276
+    },
+    "2": {
+     "pages": 22,
+     "tokens": 5710
+    },
+    "3": {
+     "pages": 16,
+     "tokens": 5863
+    },
+    "4": {
+     "pages": 11,
+     "tokens": 1654
+    },
+    "5": {
+     "pages": 7,
+     "tokens": 929
+    }
+   },
+   "validation": {
+    "1": {
+     "pages": 26,
+     "tokens": 2951
+    },
+    "2": {
+     "pages": 12,
+     "tokens": 2275
+    },
+    "3": {
+     "pages": 4,
+     "tokens": 2267
+    },
+    "4": {
+     "pages": 8,
+     "tokens": 1070
+    }
+   },
+   "locked": {
+    "1": {
+     "pages": 32,
+     "tokens": 2838
+    },
+    "2": {
+     "pages": 12,
+     "tokens": 3188
+    },
+    "3": {
+     "pages": 13,
+     "tokens": 3640
+    },
+    "4": {
+     "pages": 8,
+     "tokens": 904
+    },
+    "@": {
+     "pages": 1,
+     "tokens": 461
+    }
+   }
+  }
+ },
+ "folio_split": {
+  "f1r": "validation",
+  "f1v": "validation",
+  "f8r": "validation",
+  "f8v": "validation",
+  "f2r": "fit",
+  "f2v": "fit",
+  "f7r": "fit",
+  "f7v": "fit",
+  "f3r": "fit",
+  "f3v": "fit",
+  "f6r": "fit",
+  "f6v": "fit",
+  "f4r": "fit",
+  "f4v": "fit",
+  "f5r": "fit",
+  "f5v": "fit",
+  "f9r": "validation",
+  "f9v": "validation",
+  "f16r": "validation",
+  "f16v": "validation",
+  "f10r": "locked",
+  "f10v": "locked",
+  "f15r": "locked",
+  "f15v": "locked",
+  "f11r": "fit",
+  "f11v": "fit",
+  "f14r": "fit",
+  "f14v": "fit",
+  "f13r": "locked",
+  "f13v": "locked",
+  "f17r": "locked",
+  "f17v": "locked",
+  "f24r": "locked",
+  "f24v": "locked",
+  "f18r": "validation",
+  "f18v": "validation",
+  "f23r": "validation",
+  "f23v": "validation",
+  "f19r": "validation",
+  "f19v": "validation",
+  "f22r": "validation",
+  "f22v": "validation",
+  "f20r": "validation",
+  "f20v": "validation",
+  "f21r": "validation",
+  "f21v": "validation",
+  "f25r": "locked",
+  "f25v": "locked",
+  "f32r": "locked",
+  "f32v": "locked",
+  "f26r": "fit",
+  "f26v": "fit",
+  "f31r": "fit",
+  "f31v": "fit",
+  "f27r": "fit",
+  "f27v": "fit",
+  "f30r": "fit",
+  "f30v": "fit",
+  "f28r": "locked",
+  "f28v": "locked",
+  "f29r": "locked",
+  "f29v": "locked",
+  "f33r": "fit",
+  "f33v": "fit",
+  "f40r": "fit",
+  "f40v": "fit",
+  "f34r": "locked",
+  "f34v": "locked",
+  "f39r": "locked",
+  "f39v": "locked",
+  "f35r": "fit",
+  "f35v": "fit",
+  "f38r": "fit",
+  "f38v": "fit",
+  "f36r": "fit",
+  "f36v": "fit",
+  "f37r": "fit",
+  "f37v": "fit",
+  "f41r": "fit",
+  "f41v": "fit",
+  "f48r": "fit",
+  "f48v": "fit",
+  "f42r": "fit",
+  "f42v": "fit",
+  "f47r": "fit",
+  "f47v": "fit",
+  "f43r": "validation",
+  "f43v": "validation",
+  "f46r": "validation",
+  "f46v": "validation",
+  "f44r": "fit",
+  "f44v": "fit",
+  "f45r": "fit",
+  "f45v": "fit",
+  "f49r": "fit",
+  "f49v": "fit",
+  "f56r": "fit",
+  "f56v": "fit",
+  "f50r": "validation",
+  "f50v": "validation",
+  "f55r": "validation",
+  "f55v": "validation",
+  "f51r": "fit",
+  "f51v": "fit",
+  "f54r": "fit",
+  "f54v": "fit",
+  "f52r": "locked",
+  "f52v": "locked",
+  "f53r": "locked",
+  "f53v": "locked",
+  "f57r": "fit",
+  "f57v": "fit",
+  "f66r": "fit",
+  "f66v": "fit",
+  "f58r": "fit",
+  "f58v": "fit",
+  "f65r": "fit",
+  "f65v": "fit",
+  "f67r1": "fit",
+  "f67r2": "fit",
+  "f67v2": "fit",
+  "f67v1": "fit",
+  "f68r1": "fit",
+  "f68r2": "fit",
+  "f68r3": "fit",
+  "f68v3": "fit",
+  "f68v2": "fit",
+  "f68v1": "fit",
+  "f69r": "validation",
+  "f69v": "validation",
+  "f70r1": "validation",
+  "f70r2": "validation",
+  "f70v2": "validation",
+  "f70v1": "validation",
+  "f71r": "locked",
+  "f71v": "locked",
+  "f72r1": "locked",
+  "f72r2": "locked",
+  "f72r3": "locked",
+  "f72v3": "locked",
+  "f72v2": "locked",
+  "f72v1": "locked",
+  "f73r": "validation",
+  "f73v": "validation",
+  "f75r": "fit",
+  "f75v": "fit",
+  "f84r": "fit",
+  "f84v": "fit",
+  "f76r": "fit",
+  "f76v": "fit",
+  "f83r": "fit",
+  "f83v": "fit",
+  "f77r": "validation",
+  "f77v": "validation",
+  "f82r": "validation",
+  "f82v": "validation",
+  "f78r": "locked",
+  "f78v": "locked",
+  "f81r": "locked",
+  "f81v": "locked",
+  "f79r": "locked",
+  "f79v": "locked",
+  "f80r": "locked",
+  "f80v": "locked",
+  "f85r1": "fit",
+  "f85r2": "fit",
+  "fRos": "fit",
+  "f86v4": "fit",
+  "f86v6": "fit",
+  "f86v5": "fit",
+  "f86v3": "fit",
+  "f87r": "locked",
+  "f87v": "locked",
+  "f90r1": "locked",
+  "f90r2": "locked",
+  "f90v2": "locked",
+  "f90v1": "locked",
+  "f88r": "validation",
+  "f88v": "validation",
+  "f89r1": "validation",
+  "f89r2": "validation",
+  "f89v2": "validation",
+  "f89v1": "validation",
+  "f93r": "fit",
+  "f93v": "fit",
+  "f96r": "fit",
+  "f96v": "fit",
+  "f94r": "locked",
+  "f94v": "locked",
+  "f95r1": "locked",
+  "f95r2": "locked",
+  "f95v2": "locked",
+  "f95v1": "locked",
+  "f99r": "fit",
+  "f99v": "fit",
+  "f102r1": "fit",
+  "f102r2": "fit",
+  "f102v2": "fit",
+  "f102v1": "fit",
+  "f100r": "locked",
+  "f100v": "locked",
+  "f101r": "locked",
+  "f101v": "locked",
+  "f103r": "fit",
+  "f103v": "fit",
+  "f116r": "fit",
+  "f116v": "fit",
+  "f104r": "locked",
+  "f104v": "locked",
+  "f115r": "locked",
+  "f115v": "locked",
+  "f105r": "fit",
+  "f105v": "fit",
+  "f114r": "fit",
+  "f114v": "fit",
+  "f106r": "fit",
+  "f106v": "fit",
+  "f113r": "fit",
+  "f113v": "fit",
+  "f107r": "locked",
+  "f107v": "locked",
+  "f112r": "locked",
+  "f112v": "locked",
+  "f108r": "validation",
+  "f108v": "validation",
+  "f111r": "validation",
+  "f111v": "validation"
+ },
+ "bifolios": [
+  {
+   "bifolio": "A-1",
+   "split": "validation",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f1r",
+    "f1v",
+    "f8r",
+    "f8v"
+   ],
+   "tokens": 576
+  },
+  {
+   "bifolio": "A-2",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f2r",
+    "f2v",
+    "f7r",
+    "f7v"
+   ],
+   "tokens": 310
+  },
+  {
+   "bifolio": "A-3",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f3r",
+    "f3v",
+    "f6r",
+    "f6v"
+   ],
+   "tokens": 401
+  },
+  {
+   "bifolio": "A-4",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f4r",
+    "f4v",
+    "f5r",
+    "f5v"
+   ],
+   "tokens": 250
+  },
+  {
+   "bifolio": "B-1",
+   "split": "validation",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f9r",
+    "f9v",
+    "f16r",
+    "f16v"
+   ],
+   "tokens": 331
+  },
+  {
+   "bifolio": "B-2",
+   "split": "locked",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f10r",
+    "f10v",
+    "f15r",
+    "f15v"
+   ],
+   "tokens": 315
+  },
+  {
+   "bifolio": "B-3",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f11r",
+    "f11v",
+    "f14r",
+    "f14v"
+   ],
+   "tokens": 260
+  },
+  {
+   "bifolio": "B-4",
+   "split": "locked",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f13r",
+    "f13v"
+   ],
+   "tokens": 146
+  },
+  {
+   "bifolio": "C-1",
+   "split": "locked",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f17r",
+    "f17v",
+    "f24r",
+    "f24v"
+   ],
+   "tokens": 410
+  },
+  {
+   "bifolio": "C-2",
+   "split": "validation",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f18r",
+    "f18v",
+    "f23r",
+    "f23v"
+   ],
+   "tokens": 358
+  },
+  {
+   "bifolio": "C-3",
+   "split": "validation",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f19r",
+    "f19v",
+    "f22r",
+    "f22v"
+   ],
+   "tokens": 344
+  },
+  {
+   "bifolio": "C-4",
+   "split": "validation",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f20r",
+    "f20v",
+    "f21r",
+    "f21v"
+   ],
+   "tokens": 337
+  },
+  {
+   "bifolio": "D-1",
+   "split": "locked",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f25r",
+    "f25v",
+    "f32r",
+    "f32v"
+   ],
+   "tokens": 272
+  },
+  {
+   "bifolio": "D-2",
+   "split": "fit",
+   "stratum": "B/H",
+   "majority_stratum": "B/H",
+   "folios": [
+    "f26r",
+    "f26v",
+    "f31r",
+    "f31v"
+   ],
+   "tokens": 396
+  },
+  {
+   "bifolio": "D-3",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f27r",
+    "f27v",
+    "f30r",
+    "f30v"
+   ],
+   "tokens": 317
+  },
+  {
+   "bifolio": "D-4",
+   "split": "locked",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f28r",
+    "f28v",
+    "f29r",
+    "f29v"
+   ],
+   "tokens": 295
+  },
+  {
+   "bifolio": "E-1",
+   "split": "fit",
+   "stratum": "B/H",
+   "majority_stratum": "B/H",
+   "folios": [
+    "f33r",
+    "f33v",
+    "f40r",
+    "f40v"
+   ],
+   "tokens": 396
+  },
+  {
+   "bifolio": "E-2",
+   "split": "locked",
+   "stratum": "B/H",
+   "majority_stratum": "B/H",
+   "folios": [
+    "f34r",
+    "f34v",
+    "f39r",
+    "f39v"
+   ],
+   "tokens": 569
+  },
+  {
+   "bifolio": "E-3",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f35r",
+    "f35v",
+    "f38r",
+    "f38v"
+   ],
+   "tokens": 297
+  },
+  {
+   "bifolio": "E-4",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f36r",
+    "f36v",
+    "f37r",
+    "f37v"
+   ],
+   "tokens": 306
+  },
+  {
+   "bifolio": "F-1",
+   "split": "fit",
+   "stratum": "B/H",
+   "majority_stratum": "B/H",
+   "folios": [
+    "f41r",
+    "f41v",
+    "f48r",
+    "f48v"
+   ],
+   "tokens": 380
+  },
+  {
+   "bifolio": "F-2",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f42r",
+    "f42v",
+    "f47r",
+    "f47v"
+   ],
+   "tokens": 418
+  },
+  {
+   "bifolio": "F-3",
+   "split": "validation",
+   "stratum": "B/H",
+   "majority_stratum": "B/H",
+   "folios": [
+    "f43r",
+    "f43v",
+    "f46r",
+    "f46v"
+   ],
+   "tokens": 578
+  },
+  {
+   "bifolio": "F-4",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f44r",
+    "f44v",
+    "f45r",
+    "f45v"
+   ],
+   "tokens": 348
+  },
+  {
+   "bifolio": "G-1",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f49r",
+    "f49v",
+    "f56r",
+    "f56v"
+   ],
+   "tokens": 477
+  },
+  {
+   "bifolio": "G-2",
+   "split": "validation",
+   "stratum": "B/H",
+   "majority_stratum": "B/H",
+   "folios": [
+    "f50r",
+    "f50v",
+    "f55r",
+    "f55v"
+   ],
+   "tokens": 422
+  },
+  {
+   "bifolio": "G-3",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f51r",
+    "f51v",
+    "f54r",
+    "f54v"
+   ],
+   "tokens": 374
+  },
+  {
+   "bifolio": "G-4",
+   "split": "locked",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f52r",
+    "f52v",
+    "f53r",
+    "f53v"
+   ],
+   "tokens": 281
+  },
+  {
+   "bifolio": "H-1",
+   "split": "fit",
+   "stratum": "B/H",
+   "majority_stratum": "B/T",
+   "folios": [
+    "f57r",
+    "f57v",
+    "f66r",
+    "f66v"
+   ],
+   "tokens": 747
+  },
+  {
+   "bifolio": "H-2",
+   "split": "fit",
+   "stratum": "B/S",
+   "majority_stratum": "A/S",
+   "folios": [
+    "f58r",
+    "f58v",
+    "f65r",
+    "f65v"
+   ],
+   "tokens": 801
+  },
+  {
+   "bifolio": "I-1",
+   "split": "fit",
+   "stratum": "none/Z",
+   "majority_stratum": "none/A",
+   "folios": [
+    "f67r1",
+    "f67r2",
+    "f67v2",
+    "f67v1",
+    "f68r1",
+    "f68r2",
+    "f68r3",
+    "f68v3",
+    "f68v2",
+    "f68v1"
+   ],
+   "tokens": 1114
+  },
+  {
+   "bifolio": "J-1",
+   "split": "validation",
+   "stratum": "none/Z",
+   "majority_stratum": "none/C",
+   "folios": [
+    "f69r",
+    "f69v",
+    "f70r1",
+    "f70r2",
+    "f70v2",
+    "f70v1"
+   ],
+   "tokens": 875
+  },
+  {
+   "bifolio": "K-1",
+   "split": "locked",
+   "stratum": "none/Z",
+   "majority_stratum": "none/Z",
+   "folios": [
+    "f71r",
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3",
+    "f72v3",
+    "f72v2",
+    "f72v1"
+   ],
+   "tokens": 904
+  },
+  {
+   "bifolio": "L-1",
+   "split": "validation",
+   "stratum": "none/Z",
+   "majority_stratum": "none/Z",
+   "folios": [
+    "f73r",
+    "f73v"
+   ],
+   "tokens": 195
+  },
+  {
+   "bifolio": "M-1",
+   "split": "fit",
+   "stratum": "B/B",
+   "majority_stratum": "B/B",
+   "folios": [
+    "f75r",
+    "f75v",
+    "f84r",
+    "f84v"
+   ],
+   "tokens": 1487
+  },
+  {
+   "bifolio": "M-2",
+   "split": "fit",
+   "stratum": "B/B",
+   "majority_stratum": "B/B",
+   "folios": [
+    "f76r",
+    "f76v",
+    "f83r",
+    "f83v"
+   ],
+   "tokens": 1576
+  },
+  {
+   "bifolio": "M-3",
+   "split": "validation",
+   "stratum": "B/B",
+   "majority_stratum": "B/B",
+   "folios": [
+    "f77r",
+    "f77v",
+    "f82r",
+    "f82v"
+   ],
+   "tokens": 1275
+  },
+  {
+   "bifolio": "M-4",
+   "split": "locked",
+   "stratum": "B/B",
+   "majority_stratum": "B/B",
+   "folios": [
+    "f78r",
+    "f78v",
+    "f81r",
+    "f81v"
+   ],
+   "tokens": 1058
+  },
+  {
+   "bifolio": "M-5",
+   "split": "locked",
+   "stratum": "B/B",
+   "majority_stratum": "B/B",
+   "folios": [
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v"
+   ],
+   "tokens": 1561
+  },
+  {
+   "bifolio": "N-1",
+   "split": "fit",
+   "stratum": "B/H",
+   "majority_stratum": "B/T",
+   "folios": [
+    "f85r1",
+    "f85r2",
+    "fRos",
+    "f86v4",
+    "f86v6",
+    "f86v5",
+    "f86v3"
+   ],
+   "tokens": 2395
+  },
+  {
+   "bifolio": "O-1",
+   "split": "locked",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f87r",
+    "f87v",
+    "f90r1",
+    "f90r2",
+    "f90v2",
+    "f90v1"
+   ],
+   "tokens": 474
+  },
+  {
+   "bifolio": "O-2",
+   "split": "validation",
+   "stratum": "A/P",
+   "majority_stratum": "A/P",
+   "folios": [
+    "f88r",
+    "f88v",
+    "f89r1",
+    "f89r2",
+    "f89v2",
+    "f89v1"
+   ],
+   "tokens": 1005
+  },
+  {
+   "bifolio": "Q-1",
+   "split": "fit",
+   "stratum": "A/H",
+   "majority_stratum": "A/H",
+   "folios": [
+    "f93r",
+    "f93v",
+    "f96r",
+    "f96v"
+   ],
+   "tokens": 381
+  },
+  {
+   "bifolio": "Q-2",
+   "split": "locked",
+   "stratum": "B/H",
+   "majority_stratum": "B/H",
+   "folios": [
+    "f94r",
+    "f94v",
+    "f95r1",
+    "f95r2",
+    "f95v2",
+    "f95v1"
+   ],
+   "tokens": 535
+  },
+  {
+   "bifolio": "S-1",
+   "split": "fit",
+   "stratum": "A/P",
+   "majority_stratum": "A/P",
+   "folios": [
+    "f99r",
+    "f99v",
+    "f102r1",
+    "f102r2",
+    "f102v2",
+    "f102v1"
+   ],
+   "tokens": 939
+  },
+  {
+   "bifolio": "S-2",
+   "split": "locked",
+   "stratum": "A/P",
+   "majority_stratum": "A/P",
+   "folios": [
+    "f100r",
+    "f100v",
+    "f101r",
+    "f101v"
+   ],
+   "tokens": 645
+  },
+  {
+   "bifolio": "T-1",
+   "split": "fit",
+   "stratum": "B/S",
+   "majority_stratum": "B/S",
+   "folios": [
+    "f103r",
+    "f103v",
+    "f116r",
+    "f116v"
+   ],
+   "tokens": 1541
+  },
+  {
+   "bifolio": "T-2",
+   "split": "locked",
+   "stratum": "B/S",
+   "majority_stratum": "B/S",
+   "folios": [
+    "f104r",
+    "f104v",
+    "f115r",
+    "f115v"
+   ],
+   "tokens": 1796
+  },
+  {
+   "bifolio": "T-3",
+   "split": "fit",
+   "stratum": "B/S",
+   "majority_stratum": "B/S",
+   "folios": [
+    "f105r",
+    "f105v",
+    "f114r",
+    "f114v"
+   ],
+   "tokens": 1614
+  },
+  {
+   "bifolio": "T-4",
+   "split": "fit",
+   "stratum": "B/S",
+   "majority_stratum": "B/S",
+   "folios": [
+    "f106r",
+    "f106v",
+    "f113r",
+    "f113v"
+   ],
+   "tokens": 1907
+  },
+  {
+   "bifolio": "T-5",
+   "split": "locked",
+   "stratum": "B/S",
+   "majority_stratum": "B/S",
+   "folios": [
+    "f107r",
+    "f107v",
+    "f112r",
+    "f112v"
+   ],
+   "tokens": 1770
+  },
+  {
+   "bifolio": "T-6",
+   "split": "validation",
+   "stratum": "B/S",
+   "majority_stratum": "B/S",
+   "folios": [
+    "f108r",
+    "f108v",
+    "f111r",
+    "f111v"
+   ],
+   "tokens": 2267
+  }
+ ]
+}

@@ -82,6 +82,61 @@ def _git_is_ancestor(a: str, b: str) -> bool | None:
     return None
 
 
+# --- locked audit (W1-g) ------------------------------------------------------------------------
+# Code that may not reach raw data or locked pages, and the strings that betray an attempt.
+LOCKED_SCAN_DIRS = (
+    "src/voynich/leaves", "src/voynich/solvers", "src/voynich/stats", "src/voynich/harness",
+    "src/voynich/units", "experiments",
+)
+# infrastructure tasks that legitimately handled raw data (PI ruling, W1-g)
+LOCKED_SCAN_EXEMPT_PREFIX = "experiments/W1-"
+LOCKED_SCAN_PATTERNS = ("data/raw", "parse_ivtff", "load_locked", ".lab/locked")
+
+
+def locked_audit_clean(errors: list[str], root: Path = REPO_ROOT) -> bool:
+    """True when every line of .lab/locked_audit.jsonl names a prereg id whose prereg file exists
+    and a caller under reviews/, and no *.py file under LOCKED_SCAN_DIRS (except experiments/W1-*/) mentions
+    any of LOCKED_SCAN_PATTERNS (plain text scan of code only; backslash paths normalised). Offenders go to errors."""
+    ok = True
+    audit = root / ".lab" / "locked_audit.jsonl"
+    if audit.is_file():
+        with audit.open("r", encoding="utf-8", newline="") as fh:
+            for n, line in enumerate(fh, 1):
+                if not line.strip():
+                    continue
+                try:
+                    e = json.loads(line)
+                except json.JSONDecodeError:
+                    ok = False
+                    errors.append(f"locked_audit_clean: audit line {n} is not JSON")
+                    continue
+                pid = e.get("prereg_id")
+                if not pid or not (root / "prereg" / f"{pid}.yaml").is_file():
+                    ok = False
+                    errors.append(f"locked_audit_clean: audit line {n}: no prereg file for {pid!r}")
+                caller = str(e.get("caller") or "").replace("\\", "/")
+                if not caller.startswith("reviews/"):
+                    ok = False
+                    errors.append(f"locked_audit_clean: audit line {n}: caller {caller!r} not under reviews/")
+    for d in LOCKED_SCAN_DIRS:
+        base = root / d
+        if not base.is_dir():
+            continue
+        for f in sorted(base.rglob("*.py")):
+            rel = f.relative_to(root).as_posix()
+            if not f.is_file() or "__pycache__" in f.parts or rel.startswith(LOCKED_SCAN_EXEMPT_PREFIX):
+                continue
+            try:
+                text = f.read_text(encoding="utf-8", errors="replace").replace("\\", "/")
+            except OSError:
+                continue
+            hits = [pat for pat in LOCKED_SCAN_PATTERNS if pat in text]
+            if hits:
+                ok = False
+                errors.append(f"locked_audit_clean: {rel} mentions {hits}")
+    return ok
+
+
 def verify(h_id: str, run_tests: bool = True) -> dict:
     errors: list[str] = []
     out: dict = {
@@ -130,10 +185,7 @@ def verify(h_id: str, run_tests: bool = True) -> dict:
         else:
             out["prereg_precedes_result"] = anc and result.prereg_commit != result.git_commit
 
-    errors.append(
-        "locked_audit_clean: not implementable until voynich.locked defines the audit format "
-        f"({LOCKED_AUDIT.relative_to(REPO_ROOT).as_posix()})"
-    )
+    out["locked_audit_clean"] = locked_audit_clean(errors)
     return out
 
 

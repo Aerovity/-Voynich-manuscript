@@ -1,0 +1,5 @@
+[catalan] fetching ca_desclot ...
+  retry 1 in 34s: https://ca.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Cr%C3%B2nica+de+Bernat+Desclot%2FCap%C
+  retry 1 in 55s: https://ca.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Cr%C3%B2nica+de+Bernat+Desclot%2FCap%C
+  retry 1 in 55s: https://ca.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Cr%C3%B2nica+de+Bernat+Desclot%2FCap%C
+  retry 1 in 56s: https://ca.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Cr%C3%B2nica+de+Bernat+Desclot%2FCap%C

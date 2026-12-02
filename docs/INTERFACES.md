@@ -87,3 +87,11 @@ A leaf lives in `src/voynich/leaves/<h_id>.py` and exposes `LEAF = <instance>`. 
 | everything else | PI |
 
 Raw transliterations, corpora and images are **not committed** (see `.gitignore`); `data/MANIFEST.json` records URL, size and SHA-256 so anyone can re-fetch them.
+
+## Added 2026-12-02 (decoding-only focus)
+
+- Frozen conventions: `prereg/TOKENISATION.yaml`. Glyph views: `voynich.glyphs.to_glyphs(token, view)`.
+- Attack design: `docs/ATTACK_PLAN.md`.
+- `src/voynich/units/` (owner: the worker assigned a unit-scheme task): a unit scheme is a frozen, JSON-serialisable config plus `fit(pages) -> scheme_state` (fit split only) and `apply(scheme_state, pages) -> list[list[str]]` (one list of units per locus).
+- `src/voynich/solvers/` (owner: cryptanalyst): `solve(unit_lines, lm, config, rng) -> Key`; `decode(key, unit_lines) -> list[str]`.
+- `keys/<id>.json` (PI-owned): any key that survives review.

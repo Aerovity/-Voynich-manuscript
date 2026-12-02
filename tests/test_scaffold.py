@@ -59,9 +59,17 @@ def test_load_pages_locked_raises(split):
 
 
 @pytest.mark.parametrize("split", ["fit", "validation", "dev"])
-def test_load_pages_not_built_yet(split):
-    with pytest.raises(NotImplementedError, match="built in W1"):
-        load_pages(split)
+def test_load_pages_built(split):
+    # W1-g filled the seam: allowed splits return pages; locked/test/all still raise.
+    if not (paths.DATA_DIR / "split_manifest.json").is_file() or not (
+        paths.PROCESSED_DIR / "pages.canonical.fit.json"
+    ).is_file():
+        pytest.skip("run scripts/build_split.py first")
+    pages = load_pages(split)
+    assert pages and all(p.loci for p in pages)
+    for bad in ("locked", "test", "all"):
+        with pytest.raises(LockedError):
+            load_pages(bad)
 
 
 def test_load_pages_unknown_split():
@@ -151,7 +159,9 @@ def test_verify_emits_one_json_line():
     }
     assert out["h_id"] == "H_NONEXISTENT"
     assert out["tests_pass"] is None and out["result"] is None
-    assert any("locked_audit_clean" in e for e in out["errors"])
+    # W1-g implemented the audit: it is a bool now; when false the reasons are in errors
+    assert isinstance(out["locked_audit_clean"], bool)
+    assert out["locked_audit_clean"] or any("locked_audit_clean" in e for e in out["errors"])
 
 
 def test_run_cli_rejects_locked_split():

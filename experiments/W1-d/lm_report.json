@@ -1,0 +1,1382 @@
+{
+ "task": "W1-d",
+ "generated": "2026-12-02T02:11:59+00:00",
+ "git_commit": "c07bf7cf9cdf4b6918f429e8d819fdbaac0b2a01",
+ "seed": 408,
+ "code_sha256": "f8f3adc144c849ffff150b1704e328566ae8e033b76fa3be66fdaab22219131f",
+ "transliteration_sha256": null,
+ "notes": "No Voynich text used. bits = log2. Held-out bpc counts chars + word boundaries + EOL per line. Word model: interpolated modified KN bigram, open vocabulary with char-4gram spelling back-off (unknown words are scored by spelling, so perplexity is open-vocabulary, not comparable to closed-vocab figures). h1/h2: plug-in on normalised text, lines joined by single spaces, space counted as a symbol. Lexical stats on the first 38,000 tokens in file order.",
+ "languages_seen": [
+  {
+   "lang": "arabic",
+   "files": [
+    "norm.txt"
+   ],
+   "meta": {
+    "SOURCE.json": {
+     "language": "ar",
+     "folder": "arabic",
+     "generated": "2026-12-02T02:11:13+00:00",
+     "script": "scripts/fetch_corpora_other.py",
+     "normaliser": "voynich.lm.normalise_nonlatin.normalise(text, lang)",
+     "alphabet": "DHSTVXZabcdefghjklmnpqrstvwxyz",
+     "alphabet_size": 30,
+     "alphabet_observed": "DHSTVXZabcdefghjklmnpqrstvwxyz",
+     "alphabet_novowel": null,
+     "total_tokens": 703654,
+     "total_characters": 3806326,
+     "lines": 39378,
+     "medical_tokens": 703654,
+     "medical_share": 1.0,
+     "norm_sha256": "a5ec71f09cd8d903648672a8be2cf724975d699454de6faa32765904c51a44bd",
+     "norm_novowel_sha256": null,
+     "norm_novowel_tokens": null,
+     "sources": [
+      "OpenITI 0450AH repository on GitHub"
+     ],
+     "selection": "Whole Qanun (OpenITI 'completed' cleaned version); mARkdown header, page and milestone tags removed; '~~' continuation lines joined. No norm_novowel.txt: consonantal script (harakat stripped).",
+     "files": [
+      {
+       "id": "OpenITI/0428IbnSina.QanunFiTibb.Shamela0010706-ara1",
+       "url": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed",
+       "metadata_url": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.yml",
+       "metadata_sha256": "b740ee7b11c115f14182ee6d1ca25bcc899b584875aff0f5f148d47e909afacd",
+       "licence": "OpenITI: no LICENSE in the GitHub repo; OpenITI corpus releases are distributed for research under CC BY-NC-SA 4.0 (not re-verified in this task); source edition digitised by al-Maktaba al-Shamela",
+       "author": "Ibn Sina (Avicenna), d. 428 AH / 1037 CE",
+       "title": "al-Qanun fi al-tibb",
+       "date": "c. 1025 CE",
+       "century": "11th c.",
+       "genre": "medicine (incl. materia medica, book II)",
+       "medical": true,
+       "astrological": false,
+       "sha256": "a843a44f24b786911edb6b4993fdec4b8fb6d68403ea84f047d69a7e2f1df15b",
+       "tokens": 703654,
+       "characters": 3806326
+      }
+     ]
+    },
+    "source.json": {
+     "language": "ar",
+     "folder": "arabic",
+     "generated": "2026-12-02T02:11:13+00:00",
+     "script": "scripts/fetch_corpora_other.py",
+     "normaliser": "voynich.lm.normalise_nonlatin.normalise(text, lang)",
+     "alphabet": "DHSTVXZabcdefghjklmnpqrstvwxyz",
+     "alphabet_size": 30,
+     "alphabet_observed": "DHSTVXZabcdefghjklmnpqrstvwxyz",
+     "alphabet_novowel": null,
+     "total_tokens": 703654,
+     "total_characters": 3806326,
+     "lines": 39378,
+     "medical_tokens": 703654,
+     "medical_share": 1.0,
+     "norm_sha256": "a5ec71f09cd8d903648672a8be2cf724975d699454de6faa32765904c51a44bd",
+     "norm_novowel_sha256": null,
+     "norm_novowel_tokens": null,
+     "sources": [
+      "OpenITI 0450AH repository on GitHub"
+     ],
+     "selection": "Whole Qanun (OpenITI 'completed' cleaned version); mARkdown header, page and milestone tags removed; '~~' continuation lines joined. No norm_novowel.txt: consonantal script (harakat stripped).",
+     "files": [
+      {
+       "id": "OpenITI/0428IbnSina.QanunFiTibb.Shamela0010706-ara1",
+       "url": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed",
+       "metadata_url": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.yml",
+       "metadata_sha256": "b740ee7b11c115f14182ee6d1ca25bcc899b584875aff0f5f148d47e909afacd",
+       "licence": "OpenITI: no LICENSE in the GitHub repo; OpenITI corpus releases are distributed for research under CC BY-NC-SA 4.0 (not re-verified in this task); source edition digitised by al-Maktaba al-Shamela",
+       "author": "Ibn Sina (Avicenna), d. 428 AH / 1037 CE",
+       "title": "al-Qanun fi al-tibb",
+       "date": "c. 1025 CE",
+       "century": "11th c.",
+       "genre": "medicine (incl. materia medica, book II)",
+       "medical": true,
+       "astrological": false,
+       "sha256": "a843a44f24b786911edb6b4993fdec4b8fb6d68403ea84f047d69a7e2f1df15b",
+       "tokens": 703654,
+       "characters": 3806326
+      }
+     ]
+    }
+   }
+  },
+  {
+   "lang": "catalan",
+   "files": [],
+   "meta": {}
+  },
+  {
+   "lang": "english",
+   "files": [
+    "norm.txt",
+    "norm_medical.txt",
+    "norm_medical_novowel.txt",
+    "norm_novowel.txt"
+   ],
+   "meta": {
+    "SOURCE.json": {
+     "language": "english",
+     "task": "W1-c1",
+     "script": "scripts/fetch_corpora_west.py",
+     "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+     "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+     "outputs": {
+      "norm.txt": {
+       "sha256": "083a0993b97526df738a3704ab80f1a5fc5bfe8187ecf18600f766ab78f2920a",
+       "tokens": 248772,
+       "characters": 1114014,
+       "lines": 15961
+      },
+      "norm_novowel.txt": {
+       "sha256": "4b2d5c74ff9a8d28efef22391c6d555fe9336107fea5c1f72c48d9cac91acb56"
+      },
+      "norm_medical.txt": {
+       "sha256": "083a0993b97526df738a3704ab80f1a5fc5bfe8187ecf18600f766ab78f2920a",
+       "tokens": 248772,
+       "characters": 1114014,
+       "lines": 15961
+      },
+      "norm_medical_novowel.txt": {
+       "sha256": "4b2d5c74ff9a8d28efef22391c6d555fe9336107fea5c1f72c48d9cac91acb56"
+      }
+     },
+     "char_inventory_norm_txt": {
+      "a": 85787,
+      "b": 18621,
+      "c": 30320,
+      "d": 46755,
+      "e": 139475,
+      "f": 28048,
+      "g": 22027,
+      "h": 61822,
+      "i": 77124,
+      "k": 8827,
+      "l": 50672,
+      "m": 27441,
+      "n": 75491,
+      "o": 86155,
+      "p": 23688,
+      "q": 1078,
+      "r": 70113,
+      "s": 79572,
+      "t": 96835,
+      "u": 42133,
+      "w": 20815,
+      "x": 2092,
+      "y": 18717,
+      "z": 406
+     },
+     "sources": [
+      {
+       "id": "en_culpeper",
+       "status": "ok",
+       "file": "raw/en_culpeper.txt",
+       "licence": "Public domain in the USA; Project Gutenberg License (header/footer stripped)",
+       "author": "Nicholas Culpeper",
+       "title": "Culpeper's Complete Herbal",
+       "century": "17th (control only)",
+       "genre": "herbal",
+       "medical": true,
+       "dialect": null,
+       "in_norm_txt": true,
+       "tokens": 248772,
+       "characters": 1114014,
+       "lines": 15961,
+       "sha256": "b1d4d61325acab1a09f443568d63f80fefc7a596fb480defe349cef10803aa4b",
+       "raw_bytes": 1511399,
+       "url": "https://gutenberg.pglaf.org/4/9/5/1/49513/49513-0.txt",
+       "landing": "https://www.gutenberg.org/ebooks/49513",
+       "fetched": "2026-12-02T02:05:59Z"
+      }
+     ]
+    },
+    "source.json": {
+     "language": "english",
+     "task": "W1-c1",
+     "script": "scripts/fetch_corpora_west.py",
+     "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+     "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+     "outputs": {
+      "norm.txt": {
+       "sha256": "083a0993b97526df738a3704ab80f1a5fc5bfe8187ecf18600f766ab78f2920a",
+       "tokens": 248772,
+       "characters": 1114014,
+       "lines": 15961
+      },
+      "norm_novowel.txt": {
+       "sha256": "4b2d5c74ff9a8d28efef22391c6d555fe9336107fea5c1f72c48d9cac91acb56"
+      },
+      "norm_medical.txt": {
+       "sha256": "083a0993b97526df738a3704ab80f1a5fc5bfe8187ecf18600f766ab78f2920a",
+       "tokens": 248772,
+       "characters": 1114014,
+       "lines": 15961
+      },
+      "norm_medical_novowel.txt": {
+       "sha256": "4b2d5c74ff9a8d28efef22391c6d555fe9336107fea5c1f72c48d9cac91acb56"
+      }
+     },
+     "char_inventory_norm_txt": {
+      "a": 85787,
+      "b": 18621,
+      "c": 30320,
+      "d": 46755,
+      "e": 139475,
+      "f": 28048,
+      "g": 22027,
+      "h": 61822,
+      "i": 77124,
+      "k": 8827,
+      "l": 50672,
+      "m": 27441,
+      "n": 75491,
+      "o": 86155,
+      "p": 23688,
+      "q": 1078,
+      "r": 70113,
+      "s": 79572,
+      "t": 96835,
+      "u": 42133,
+      "w": 20815,
+      "x": 2092,
+      "y": 18717,
+      "z": 406
+     },
+     "sources": [
+      {
+       "id": "en_culpeper",
+       "status": "ok",
+       "file": "raw/en_culpeper.txt",
+       "licence": "Public domain in the USA; Project Gutenberg License (header/footer stripped)",
+       "author": "Nicholas Culpeper",
+       "title": "Culpeper's Complete Herbal",
+       "century": "17th (control only)",
+       "genre": "herbal",
+       "medical": true,
+       "dialect": null,
+       "in_norm_txt": true,
+       "tokens": 248772,
+       "characters": 1114014,
+       "lines": 15961,
+       "sha256": "b1d4d61325acab1a09f443568d63f80fefc7a596fb480defe349cef10803aa4b",
+       "raw_bytes": 1511399,
+       "url": "https://gutenberg.pglaf.org/4/9/5/1/49513/49513-0.txt",
+       "landing": "https://www.gutenberg.org/ebooks/49513",
+       "fetched": "2026-12-02T02:05:59Z"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "lang": "german",
+   "files": [],
+   "meta": {}
+  },
+  {
+   "lang": "hebrew",
+   "files": [
+    "norm.txt"
+   ],
+   "meta": {
+    "SOURCE.json": {
+     "language": "he",
+     "folder": "hebrew",
+     "generated": "2026-12-02T02:11:03+00:00",
+     "script": "scripts/fetch_corpora_other.py",
+     "normaliser": "voynich.lm.normalise_nonlatin.normalise(text, lang)",
+     "alphabet": "abcdeghjklmnpqrstvwxyz",
+     "alphabet_size": 22,
+     "alphabet_observed": "abcdeghjklmnpqrstvwxyz",
+     "alphabet_novowel": null,
+     "total_tokens": 644092,
+     "total_characters": 3278524,
+     "lines": 27957,
+     "medical_tokens": 6053,
+     "medical_share": 0.0094,
+     "norm_sha256": "dd7a051c55fef231bed77d00b832c5ede1fc19ca973703798c43c9aa6097eef6",
+     "norm_novowel_sha256": null,
+     "norm_novowel_tokens": null,
+     "sources": [
+      "Sefaria-Export public GCS bucket (index: github.com/Sefaria/Sefaria-Export books.json)"
+     ],
+     "selection": "Medieval Hebrew prose, specific (unpointed where available) versions; HTML, <small>/<sup>/footnotes and short parenthesised/bracketed citations removed; niqqud stripped by the normaliser. No norm_novowel.txt: consonantal script.",
+     "files": [
+      {
+       "id": "Sefaria/Mishneh Torah, Human Dispositions/Wikisource Mishneh Torah",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Mishneh%20Torah/Sefer%20Madda/Mishneh%20Torah%2C%20Human%20Dispositions/Hebrew/Wikisource%20Mishneh%20Torah.json",
+       "licence": "CC-BY-SA",
+       "version_source": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+       "author": "Maimonides",
+       "title": "Mishneh Torah, Human Dispositions",
+       "date": "-",
+       "century": "12th c.",
+       "genre": "law/ethics; ch. 4 regimen of health",
+       "medical": true,
+       "astrological": false,
+       "sha256": "c02bf21d5a576a96d8e97226e75c879f78ce397d9f610c8d0ea3d1cafa81723b",
+       "tokens": 6053,
+       "characters": 30329
+      },
+      {
+       "id": "Sefaria/Mishneh Torah, Sanctification of the New Month/Wikisource Mishneh Torah",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Mishneh%20Torah/Sefer%20Zemanim/Mishneh%20Torah%2C%20Sanctification%20of%20the%20New%20Month/Hebrew/Wikisource%20Mishneh%20Torah.json",
+       "licence": "CC-BY-SA",
+       "version_source": "http://he.wikisource.org/wiki/%D7%A8%D7%9E%D7%91%22%D7%9D_%D7%94%D7%9C%D7%9B%D7%95%D7%AA_%D7%A7%D7%99%D7%93%D7%95%D7%A9_%D7%94%D7%97%D7%95%D7%93%D7%A9_%D7%90",
+       "author": "Maimonides",
+       "title": "Mishneh Torah, Sanctification of the New Month",
+       "date": "-",
+       "century": "12th c.",
+       "genre": "law; calendrical astronomy",
+       "medical": false,
+       "astrological": true,
+       "sha256": "17bb197446b49b2925f0ffe83bc1fa074565b036543cae9278c8914eeb82b74d",
+       "tokens": 15420,
+       "characters": 75935
+      },
+      {
+       "id": "Sefaria/Guide for the Perplexed/Moreh Nevuchim, translated by Ibn Tibon",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Guide%20for%20the%20Perplexed/Hebrew/Moreh%20Nevuchim%2C%20translated%20by%20Ibn%20Tibon.json",
+       "licence": "Public Domain",
+       "version_source": "http://mobile.tora.ws/",
+       "author": "Maimonides (tr. Samuel ibn Tibbon)",
+       "title": "Guide for the Perplexed",
+       "date": "-",
+       "century": "12th c. (Hebrew tr. 1204)",
+       "genre": "philosophy (incl. physics, cosmology)",
+       "medical": false,
+       "astrological": false,
+       "sha256": "d89236b734387a40a5d16743a28632c2bb4da4b15e2b73b38f352622bd03c994",
+       "tokens": 137424,
+       "characters": 699258
+      },
+      {
+       "id": "Sefaria/Duties of the Heart/Chovat Halevavot, Warsaw 1875",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Duties%20of%20the%20Heart/Duties%20of%20the%20Heart/Hebrew/Chovat%20Halevavot%2C%20Warsaw%201875.json",
+       "licence": "Public Domain",
+       "version_source": "http://www.toratemetfreeware.com/online/f_01972.html?dyn",
+       "author": "Bahya ibn Paquda (tr. Judah ibn Tibbon)",
+       "title": "Duties of the Heart",
+       "date": "-",
+       "century": "11th c. (Hebrew tr. 1161)",
+       "genre": "ethics/philosophy",
+       "medical": false,
+       "astrological": false,
+       "sha256": "6bfa725dc0a03871e2db2679155c4bc4f1e05edccce8ee3e2dc56cb0588fc45c",
+       "tokens": 82610,
+       "characters": 427609
+      },
+      {
+       "id": "Sefaria/Sefer HaIkkarim/Sefer Ha-'ikkarim",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Sefer%20HaIkkarim/Hebrew/Sefer%20Ha-%27ikkarim.json",
+       "licence": "CC-BY",
+       "version_source": "https://www.nli.org.il/he/books/NNL_ALEPH001187491",
+       "author": "Joseph Albo",
+       "title": "Sefer HaIkkarim",
+       "date": "-",
+       "century": "15th c.",
+       "genre": "philosophy",
+       "medical": false,
+       "astrological": false,
+       "sha256": "cc8f3f3c39b459de554fa7a0c8528f21e3c51b79ac298b61c920e182844e0fcc",
+       "tokens": 175395,
+       "characters": 884630
+      },
+      {
+       "id": "Sefaria/Orchot Tzadikim/Torat Emet 357",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Musar/Rishonim/Orchot%20Tzadikim/Hebrew/Torat%20Emet%20357.json",
+       "licence": "CC-BY-NC",
+       "version_source": "http://he.wikisource.org/wiki/%D7%90%D7%95%D7%A8%D7%97%D7%95%D7%AA_%D7%A6%D7%93%D7%99%D7%A7%D7%99%D7%9D",
+       "author": "anonymous",
+       "title": "Orchot Tzadikim",
+       "date": "-",
+       "century": "15th c.",
+       "genre": "ethics",
+       "medical": false,
+       "astrological": false,
+       "sha256": "e5a23b31298b4395ff4e6f7ccd4ca92c80e876f04f532e90a447582905b4fa39",
+       "tokens": 59123,
+       "characters": 297299
+      },
+      {
+       "id": "Sefaria/The Wars of the Lord/Milhamot Hashem, Leipzig, 1866",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/The%20Wars%20of%20the%20Lord/Hebrew/Milhamot%20Hashem%2C%20Leipzig%2C%201866.json",
+       "licence": "Public Domain",
+       "version_source": "https://he.wikisource.org/wiki/%D7%9E%D7%9C%D7%97%D7%9E%D7%95%D7%AA_%D7%94%27_(%D7%A8%D7%9C%D7%91%22%D7%92)",
+       "author": "Gersonides",
+       "title": "The Wars of the Lord",
+       "date": "-",
+       "century": "14th c.",
+       "genre": "philosophy (incl. astronomy/astrology)",
+       "medical": false,
+       "astrological": true,
+       "sha256": "3e2b3971799687205145bb1d48eb532f0a11367b3ae4c90f055aaa05ed728ae7",
+       "tokens": 168067,
+       "characters": 863464
+      }
+     ]
+    },
+    "source.json": {
+     "language": "he",
+     "folder": "hebrew",
+     "generated": "2026-12-02T02:11:03+00:00",
+     "script": "scripts/fetch_corpora_other.py",
+     "normaliser": "voynich.lm.normalise_nonlatin.normalise(text, lang)",
+     "alphabet": "abcdeghjklmnpqrstvwxyz",
+     "alphabet_size": 22,
+     "alphabet_observed": "abcdeghjklmnpqrstvwxyz",
+     "alphabet_novowel": null,
+     "total_tokens": 644092,
+     "total_characters": 3278524,
+     "lines": 27957,
+     "medical_tokens": 6053,
+     "medical_share": 0.0094,
+     "norm_sha256": "dd7a051c55fef231bed77d00b832c5ede1fc19ca973703798c43c9aa6097eef6",
+     "norm_novowel_sha256": null,
+     "norm_novowel_tokens": null,
+     "sources": [
+      "Sefaria-Export public GCS bucket (index: github.com/Sefaria/Sefaria-Export books.json)"
+     ],
+     "selection": "Medieval Hebrew prose, specific (unpointed where available) versions; HTML, <small>/<sup>/footnotes and short parenthesised/bracketed citations removed; niqqud stripped by the normaliser. No norm_novowel.txt: consonantal script.",
+     "files": [
+      {
+       "id": "Sefaria/Mishneh Torah, Human Dispositions/Wikisource Mishneh Torah",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Mishneh%20Torah/Sefer%20Madda/Mishneh%20Torah%2C%20Human%20Dispositions/Hebrew/Wikisource%20Mishneh%20Torah.json",
+       "licence": "CC-BY-SA",
+       "version_source": "http://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%AA%D7%95%D7%A8%D7%94_%D7%9C%D7%A8%D7%9E%D7%91%22%D7%9D",
+       "author": "Maimonides",
+       "title": "Mishneh Torah, Human Dispositions",
+       "date": "-",
+       "century": "12th c.",
+       "genre": "law/ethics; ch. 4 regimen of health",
+       "medical": true,
+       "astrological": false,
+       "sha256": "c02bf21d5a576a96d8e97226e75c879f78ce397d9f610c8d0ea3d1cafa81723b",
+       "tokens": 6053,
+       "characters": 30329
+      },
+      {
+       "id": "Sefaria/Mishneh Torah, Sanctification of the New Month/Wikisource Mishneh Torah",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Halakhah/Mishneh%20Torah/Sefer%20Zemanim/Mishneh%20Torah%2C%20Sanctification%20of%20the%20New%20Month/Hebrew/Wikisource%20Mishneh%20Torah.json",
+       "licence": "CC-BY-SA",
+       "version_source": "http://he.wikisource.org/wiki/%D7%A8%D7%9E%D7%91%22%D7%9D_%D7%94%D7%9C%D7%9B%D7%95%D7%AA_%D7%A7%D7%99%D7%93%D7%95%D7%A9_%D7%94%D7%97%D7%95%D7%93%D7%A9_%D7%90",
+       "author": "Maimonides",
+       "title": "Mishneh Torah, Sanctification of the New Month",
+       "date": "-",
+       "century": "12th c.",
+       "genre": "law; calendrical astronomy",
+       "medical": false,
+       "astrological": true,
+       "sha256": "17bb197446b49b2925f0ffe83bc1fa074565b036543cae9278c8914eeb82b74d",
+       "tokens": 15420,
+       "characters": 75935
+      },
+      {
+       "id": "Sefaria/Guide for the Perplexed/Moreh Nevuchim, translated by Ibn Tibon",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Guide%20for%20the%20Perplexed/Hebrew/Moreh%20Nevuchim%2C%20translated%20by%20Ibn%20Tibon.json",
+       "licence": "Public Domain",
+       "version_source": "http://mobile.tora.ws/",
+       "author": "Maimonides (tr. Samuel ibn Tibbon)",
+       "title": "Guide for the Perplexed",
+       "date": "-",
+       "century": "12th c. (Hebrew tr. 1204)",
+       "genre": "philosophy (incl. physics, cosmology)",
+       "medical": false,
+       "astrological": false,
+       "sha256": "d89236b734387a40a5d16743a28632c2bb4da4b15e2b73b38f352622bd03c994",
+       "tokens": 137424,
+       "characters": 699258
+      },
+      {
+       "id": "Sefaria/Duties of the Heart/Chovat Halevavot, Warsaw 1875",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Duties%20of%20the%20Heart/Duties%20of%20the%20Heart/Hebrew/Chovat%20Halevavot%2C%20Warsaw%201875.json",
+       "licence": "Public Domain",
+       "version_source": "http://www.toratemetfreeware.com/online/f_01972.html?dyn",
+       "author": "Bahya ibn Paquda (tr. Judah ibn Tibbon)",
+       "title": "Duties of the Heart",
+       "date": "-",
+       "century": "11th c. (Hebrew tr. 1161)",
+       "genre": "ethics/philosophy",
+       "medical": false,
+       "astrological": false,
+       "sha256": "6bfa725dc0a03871e2db2679155c4bc4f1e05edccce8ee3e2dc56cb0588fc45c",
+       "tokens": 82610,
+       "characters": 427609
+      },
+      {
+       "id": "Sefaria/Sefer HaIkkarim/Sefer Ha-'ikkarim",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/Sefer%20HaIkkarim/Hebrew/Sefer%20Ha-%27ikkarim.json",
+       "licence": "CC-BY",
+       "version_source": "https://www.nli.org.il/he/books/NNL_ALEPH001187491",
+       "author": "Joseph Albo",
+       "title": "Sefer HaIkkarim",
+       "date": "-",
+       "century": "15th c.",
+       "genre": "philosophy",
+       "medical": false,
+       "astrological": false,
+       "sha256": "cc8f3f3c39b459de554fa7a0c8528f21e3c51b79ac298b61c920e182844e0fcc",
+       "tokens": 175395,
+       "characters": 884630
+      },
+      {
+       "id": "Sefaria/Orchot Tzadikim/Torat Emet 357",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Musar/Rishonim/Orchot%20Tzadikim/Hebrew/Torat%20Emet%20357.json",
+       "licence": "CC-BY-NC",
+       "version_source": "http://he.wikisource.org/wiki/%D7%90%D7%95%D7%A8%D7%97%D7%95%D7%AA_%D7%A6%D7%93%D7%99%D7%A7%D7%99%D7%9D",
+       "author": "anonymous",
+       "title": "Orchot Tzadikim",
+       "date": "-",
+       "century": "15th c.",
+       "genre": "ethics",
+       "medical": false,
+       "astrological": false,
+       "sha256": "e5a23b31298b4395ff4e6f7ccd4ca92c80e876f04f532e90a447582905b4fa39",
+       "tokens": 59123,
+       "characters": 297299
+      },
+      {
+       "id": "Sefaria/The Wars of the Lord/Milhamot Hashem, Leipzig, 1866",
+       "url": "https://storage.googleapis.com/sefaria-export/json/Jewish%20Thought/Rishonim/The%20Wars%20of%20the%20Lord/Hebrew/Milhamot%20Hashem%2C%20Leipzig%2C%201866.json",
+       "licence": "Public Domain",
+       "version_source": "https://he.wikisource.org/wiki/%D7%9E%D7%9C%D7%97%D7%9E%D7%95%D7%AA_%D7%94%27_(%D7%A8%D7%9C%D7%91%22%D7%92)",
+       "author": "Gersonides",
+       "title": "The Wars of the Lord",
+       "date": "-",
+       "century": "14th c.",
+       "genre": "philosophy (incl. astronomy/astrology)",
+       "medical": false,
+       "astrological": true,
+       "sha256": "3e2b3971799687205145bb1d48eb532f0a11367b3ae4c90f055aaa05ed728ae7",
+       "tokens": 168067,
+       "characters": 863464
+      }
+     ]
+    }
+   }
+  },
+  {
+   "lang": "italian",
+   "files": [],
+   "meta": {}
+  },
+  {
+   "lang": "latin",
+   "files": [],
+   "meta": {}
+  },
+  {
+   "lang": "occitan",
+   "files": [
+    "norm.txt",
+    "norm_novowel.txt"
+   ],
+   "meta": {
+    "SOURCE.json": {
+     "language": "occitan",
+     "task": "W1-c1",
+     "script": "scripts/fetch_corpora_west.py",
+     "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+     "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+     "outputs": {
+      "norm.txt": {
+       "sha256": "852f92b582e7234a7f618a1bbf14d5ec55783cc46b5a81f1f329b356a175f64d",
+       "tokens": 79068,
+       "characters": 321261,
+       "lines": 10973
+      },
+      "norm_novowel.txt": {
+       "sha256": "ded7f86754bd8d9dae3347e21b6ab13073feff0d3eb32ce8e8a369262d0f309c"
+      }
+     },
+     "char_inventory_norm_txt": {
+      "a": 39016,
+      "b": 4935,
+      "c": 10339,
+      "d": 9866,
+      "e": 44303,
+      "f": 3466,
+      "g": 4355,
+      "h": 3402,
+      "i": 18992,
+      "k": 6,
+      "l": 19683,
+      "m": 10021,
+      "n": 21801,
+      "o": 22714,
+      "p": 7338,
+      "q": 3787,
+      "r": 25235,
+      "s": 30446,
+      "t": 19955,
+      "u": 15027,
+      "w": 72,
+      "x": 96,
+      "y": 57,
+      "z": 6349
+     },
+     "sources": [
+      {
+       "id": "oc_chanson_croisade",
+       "status": "ok",
+       "file": "raw/oc_chanson_croisade.jsonl.gz",
+       "licence": "Wikisource page text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); underlying edition public domain",
+       "author": "Guilhem de Tudela and anonymous continuator",
+       "title": "La Chanson de la croisade albigeoise (ed. P. Meyer 1875)",
+       "century": "13th",
+       "genre": "verse chronicle",
+       "medical": false,
+       "dialect": null,
+       "in_norm_txt": true,
+       "tokens": 79068,
+       "characters": 321261,
+       "lines": 10973,
+       "sha256": "21514f9d485a9a5d2a3f1131effe695dd8bfe236b6427440e2650c16c3a4ad19",
+       "raw_bytes": 281891,
+       "url": "https://fr.wikisource.org/wiki/La_Chanson_de_la_croisade_contre_les_albigeois/Chanson",
+       "pages_fetched": 1,
+       "pages_missing": [],
+       "fetched": "2026-12-02T02:06:22Z"
+      }
+     ]
+    },
+    "source.json": {
+     "language": "occitan",
+     "task": "W1-c1",
+     "script": "scripts/fetch_corpora_west.py",
+     "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+     "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+     "outputs": {
+      "norm.txt": {
+       "sha256": "852f92b582e7234a7f618a1bbf14d5ec55783cc46b5a81f1f329b356a175f64d",
+       "tokens": 79068,
+       "characters": 321261,
+       "lines": 10973
+      },
+      "norm_novowel.txt": {
+       "sha256": "ded7f86754bd8d9dae3347e21b6ab13073feff0d3eb32ce8e8a369262d0f309c"
+      }
+     },
+     "char_inventory_norm_txt": {
+      "a": 39016,
+      "b": 4935,
+      "c": 10339,
+      "d": 9866,
+      "e": 44303,
+      "f": 3466,
+      "g": 4355,
+      "h": 3402,
+      "i": 18992,
+      "k": 6,
+      "l": 19683,
+      "m": 10021,
+      "n": 21801,
+      "o": 22714,
+      "p": 7338,
+      "q": 3787,
+      "r": 25235,
+      "s": 30446,
+      "t": 19955,
+      "u": 15027,
+      "w": 72,
+      "x": 96,
+      "y": 57,
+      "z": 6349
+     },
+     "sources": [
+      {
+       "id": "oc_chanson_croisade",
+       "status": "ok",
+       "file": "raw/oc_chanson_croisade.jsonl.gz",
+       "licence": "Wikisource page text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); underlying edition public domain",
+       "author": "Guilhem de Tudela and anonymous continuator",
+       "title": "La Chanson de la croisade albigeoise (ed. P. Meyer 1875)",
+       "century": "13th",
+       "genre": "verse chronicle",
+       "medical": false,
+       "dialect": null,
+       "in_norm_txt": true,
+       "tokens": 79068,
+       "characters": 321261,
+       "lines": 10973,
+       "sha256": "21514f9d485a9a5d2a3f1131effe695dd8bfe236b6427440e2650c16c3a4ad19",
+       "raw_bytes": 281891,
+       "url": "https://fr.wikisource.org/wiki/La_Chanson_de_la_croisade_contre_les_albigeois/Chanson",
+       "pages_fetched": 1,
+       "pages_missing": [],
+       "fetched": "2026-12-02T02:06:22Z"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "lang": "old_french",
+   "files": [
+    "norm.txt",
+    "norm_novowel.txt"
+   ],
+   "meta": {
+    "SOURCE.json": {
+     "language": "old_french",
+     "task": "W1-c1",
+     "script": "scripts/fetch_corpora_west.py",
+     "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+     "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+     "outputs": {
+      "norm.txt": {
+       "sha256": "6b623e552438e2f2402747991fbc02305ec1dc923e949e37a23104860f06f98a",
+       "tokens": 205906,
+       "characters": 836509,
+       "lines": 23361
+      },
+      "norm_novowel.txt": {
+       "sha256": "746a13e08c41a4aae0a9c6f9a36b67326a5744bef5566d5867d3e08d65fab07f"
+      }
+     },
+     "char_inventory_norm_txt": {
+      "a": 60512,
+      "b": 6345,
+      "c": 23439,
+      "d": 22775,
+      "e": 146478,
+      "f": 9963,
+      "g": 7941,
+      "h": 7443,
+      "i": 77224,
+      "k": 1035,
+      "l": 49177,
+      "m": 21846,
+      "n": 62001,
+      "o": 45659,
+      "p": 17375,
+      "q": 11881,
+      "r": 57725,
+      "s": 71860,
+      "t": 66387,
+      "u": 60323,
+      "w": 244,
+      "x": 1453,
+      "y": 606,
+      "z": 6817
+     },
+     "sources": [
+      {
+       "id": "fro_ud_profiterole",
+       "status": "ok",
+       "file": "raw/fro_ud_profiterole.conllu.gz",
+       "licence": "CC BY-NC-SA 3.0",
+       "author": "various",
+       "title": "UD Old_French-PROFITEROLE (from SRCMF / BFM texts)",
+       "century": "9th-13th (mostly 12th-13th)",
+       "genre": "mixed: epic, romance, hagiography, chronicle",
+       "medical": false,
+       "dialect": null,
+       "in_norm_txt": true,
+       "tokens": 196557,
+       "characters": 800147,
+       "lines": 21958,
+       "sha256": "2a161c3f39b125e2547de77c80255a3482ed462552c02a71230283d7e27c6c86",
+       "raw_bytes": 2938719,
+       "url": "https://github.com/UniversalDependencies/UD_Old_French-PROFITEROLE",
+       "files": [
+        "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-train.conllu",
+        "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-dev.conllu",
+        "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-test.conllu"
+       ],
+       "licence_detail": "CC BY-NC-SA 3.0",
+       "fetched": "2026-12-02T02:06:05Z"
+      },
+      {
+       "id": "fro_aucassin",
+       "status": "ok",
+       "file": "raw/fro_aucassin.jsonl.gz",
+       "licence": "Wikisource page text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); underlying edition public domain",
+       "author": "anonymous",
+       "title": "Aucassin et Nicolette (ed. M. Roques)",
+       "century": "13th",
+       "genre": "chantefable",
+       "medical": false,
+       "dialect": null,
+       "in_norm_txt": true,
+       "tokens": 9349,
+       "characters": 36362,
+       "lines": 1403,
+       "sha256": "9e08f2fceff2a3841d70e47add9775fa3277f90523eaa50492e2b85f6d2ae638",
+       "raw_bytes": 26220,
+       "url": "https://fr.wikisource.org/wiki/Aucassin_et_Nicolette_%28Mario_Roques%29/Aucassin_et_Nicolette",
+       "pages_fetched": 1,
+       "pages_missing": [],
+       "fetched": "2026-12-02T02:06:09Z"
+      }
+     ]
+    },
+    "source.json": {
+     "language": "old_french",
+     "task": "W1-c1",
+     "script": "scripts/fetch_corpora_west.py",
+     "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+     "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+     "outputs": {
+      "norm.txt": {
+       "sha256": "6b623e552438e2f2402747991fbc02305ec1dc923e949e37a23104860f06f98a",
+       "tokens": 205906,
+       "characters": 836509,
+       "lines": 23361
+      },
+      "norm_novowel.txt": {
+       "sha256": "746a13e08c41a4aae0a9c6f9a36b67326a5744bef5566d5867d3e08d65fab07f"
+      }
+     },
+     "char_inventory_norm_txt": {
+      "a": 60512,
+      "b": 6345,
+      "c": 23439,
+      "d": 22775,
+      "e": 146478,
+      "f": 9963,
+      "g": 7941,
+      "h": 7443,
+      "i": 77224,
+      "k": 1035,
+      "l": 49177,
+      "m": 21846,
+      "n": 62001,
+      "o": 45659,
+      "p": 17375,
+      "q": 11881,
+      "r": 57725,
+      "s": 71860,
+      "t": 66387,
+      "u": 60323,
+      "w": 244,
+      "x": 1453,
+      "y": 606,
+      "z": 6817
+     },
+     "sources": [
+      {
+       "id": "fro_ud_profiterole",
+       "status": "ok",
+       "file": "raw/fro_ud_profiterole.conllu.gz",
+       "licence": "CC BY-NC-SA 3.0",
+       "author": "various",
+       "title": "UD Old_French-PROFITEROLE (from SRCMF / BFM texts)",
+       "century": "9th-13th (mostly 12th-13th)",
+       "genre": "mixed: epic, romance, hagiography, chronicle",
+       "medical": false,
+       "dialect": null,
+       "in_norm_txt": true,
+       "tokens": 196557,
+       "characters": 800147,
+       "lines": 21958,
+       "sha256": "2a161c3f39b125e2547de77c80255a3482ed462552c02a71230283d7e27c6c86",
+       "raw_bytes": 2938719,
+       "url": "https://github.com/UniversalDependencies/UD_Old_French-PROFITEROLE",
+       "files": [
+        "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-train.conllu",
+        "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-dev.conllu",
+        "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-test.conllu"
+       ],
+       "licence_detail": "CC BY-NC-SA 3.0",
+       "fetched": "2026-12-02T02:06:05Z"
+      },
+      {
+       "id": "fro_aucassin",
+       "status": "ok",
+       "file": "raw/fro_aucassin.jsonl.gz",
+       "licence": "Wikisource page text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); underlying edition public domain",
+       "author": "anonymous",
+       "title": "Aucassin et Nicolette (ed. M. Roques)",
+       "century": "13th",
+       "genre": "chantefable",
+       "medical": false,
+       "dialect": null,
+       "in_norm_txt": true,
+       "tokens": 9349,
+       "characters": 36362,
+       "lines": 1403,
+       "sha256": "9e08f2fceff2a3841d70e47add9775fa3277f90523eaa50492e2b85f6d2ae638",
+       "raw_bytes": 26220,
+       "url": "https://fr.wikisource.org/wiki/Aucassin_et_Nicolette_%28Mario_Roques%29/Aucassin_et_Nicolette",
+       "pages_fetched": 1,
+       "pages_missing": [],
+       "fetched": "2026-12-02T02:06:09Z"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "entries": {
+  "arabic.norm": {
+   "lang": "arabic",
+   "variant": "norm",
+   "input": "data\\corpora\\arabic\\norm.txt",
+   "input_sha256": "a5ec71f09cd8d903648672a8be2cf724975d699454de6faa32765904c51a44bd",
+   "input_bytes": 3845704,
+   "n_lines": 39378,
+   "seed": 408,
+   "n_train_lines": 35440,
+   "n_test_lines": 3938,
+   "train_chars": 3428078,
+   "train_tokens": 633849,
+   "test_chars": 378248,
+   "test_tokens": 69805,
+   "test_lines_also_in_train_share": 0.17953275774504826,
+   "alphabet_size": 30,
+   "alphabet": "DHSTVXZabcdefghjklmnpqrstvwxyz",
+   "heldout_bpc_c3": 2.9992108089008505,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.9906064638781737,
+    3.0080072156299003
+   ],
+   "seconds_c3": 4.93,
+   "heldout_bpc_c5": 2.2062172693438136,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    2.1946098031402306,
+    2.2174128084560323
+   ],
+   "seconds_c5": 10.17,
+   "heldout_word_bigram_bits_per_token": 10.47275823598235,
+   "heldout_word_bigram_perplexity": 1421.0663847876765,
+   "heldout_word_predictions_incl_eol": 73743,
+   "heldout_oov_rate": 0.04698803810615285,
+   "train_vocab": 55229,
+   "seconds_w2": 10.7,
+   "h1_bits": 4.1852662683862265,
+   "h2_bits": 3.617354748907079,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 9351,
+    "type_token_ratio": 0.24607894736842106,
+    "hapax_share_of_types": 0.6045342744091541
+   },
+   "status": "ok",
+   "seconds_total": 28.06
+  },
+  "english.norm": {
+   "lang": "english",
+   "variant": "norm",
+   "input": "data\\corpora\\english\\norm.txt",
+   "input_sha256": "083a0993b97526df738a3704ab80f1a5fc5bfe8187ecf18600f766ab78f2920a",
+   "input_bytes": 1362786,
+   "n_lines": 15961,
+   "seed": 408,
+   "n_train_lines": 14365,
+   "n_test_lines": 1596,
+   "train_chars": 1210282,
+   "train_tokens": 223508,
+   "test_chars": 136543,
+   "test_tokens": 25264,
+   "test_lines_also_in_train_share": 0.18984962406015038,
+   "alphabet_size": 24,
+   "alphabet": "abcdefghiklmnopqrstuwxyz",
+   "heldout_bpc_c3": 2.6727628911373413,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.6586165515734588,
+    2.6881972385767683
+   ],
+   "seconds_c3": 2.04,
+   "heldout_bpc_c5": 1.6839014987201666,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    1.668057702517016,
+    1.6995421115106235
+   ],
+   "seconds_c5": 1.64,
+   "heldout_word_bigram_bits_per_token": 7.127166848905087,
+   "heldout_word_bigram_perplexity": 139.79479630735204,
+   "heldout_word_predictions_incl_eol": 26860,
+   "heldout_oov_rate": 0.01690151994933502,
+   "train_vocab": 8921,
+   "seconds_w2": 1.16,
+   "h1_bits": 4.068278356985308,
+   "h2_bits": 3.3074737400616048,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 3630,
+    "type_token_ratio": 0.09552631578947368,
+    "hapax_share_of_types": 0.4567493112947658
+   },
+   "status": "ok",
+   "seconds_total": 5.56
+  },
+  "english.norm_medical": {
+   "lang": "english",
+   "variant": "norm_medical",
+   "input": "data\\corpora\\english\\norm_medical.txt",
+   "input_sha256": "083a0993b97526df738a3704ab80f1a5fc5bfe8187ecf18600f766ab78f2920a",
+   "input_bytes": 1362786,
+   "n_lines": 15961,
+   "seed": 408,
+   "n_train_lines": 14365,
+   "n_test_lines": 1596,
+   "train_chars": 1210282,
+   "train_tokens": 223508,
+   "test_chars": 136543,
+   "test_tokens": 25264,
+   "test_lines_also_in_train_share": 0.18984962406015038,
+   "alphabet_size": 24,
+   "alphabet": "abcdefghiklmnopqrstuwxyz",
+   "heldout_bpc_c3": 2.6727628911373413,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.6586165515734588,
+    2.6881972385767683
+   ],
+   "seconds_c3": 0.91,
+   "heldout_bpc_c5": 1.6839014987201666,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    1.668057702517016,
+    1.6995421115106235
+   ],
+   "seconds_c5": 1.65,
+   "heldout_word_bigram_bits_per_token": 7.127166848905087,
+   "heldout_word_bigram_perplexity": 139.79479630735204,
+   "heldout_word_predictions_incl_eol": 26860,
+   "heldout_oov_rate": 0.01690151994933502,
+   "train_vocab": 8921,
+   "seconds_w2": 2.07,
+   "h1_bits": 4.068278356985308,
+   "h2_bits": 3.3074737400616048,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 3630,
+    "type_token_ratio": 0.09552631578947368,
+    "hapax_share_of_types": 0.4567493112947658
+   },
+   "status": "ok",
+   "seconds_total": 5.35
+  },
+  "english.norm_medical_novowel": {
+   "lang": "english",
+   "variant": "norm_medical_novowel",
+   "input": "data\\corpora\\english\\norm_medical_novowel.txt",
+   "input_sha256": "4b2d5c74ff9a8d28efef22391c6d555fe9336107fea5c1f72c48d9cac91acb56",
+   "input_bytes": 907158,
+   "n_lines": 15942,
+   "seed": 408,
+   "n_train_lines": 14348,
+   "n_test_lines": 1594,
+   "train_chars": 802813,
+   "train_tokens": 218510,
+   "test_chars": 88403,
+   "test_tokens": 24025,
+   "test_lines_also_in_train_share": 0.2314930991217064,
+   "alphabet_size": 18,
+   "alphabet": "bcdfghklmnpqrstwxz",
+   "heldout_bpc_c3": 2.7393084634348104,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.715147608114524,
+    2.7646145775635986
+   ],
+   "seconds_c3": 1.14,
+   "heldout_bpc_c5": 2.2245164825139705,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    2.1852424159653183,
+    2.2794931386918855
+   ],
+   "seconds_c5": 2.09,
+   "heldout_word_bigram_bits_per_token": 7.002661571228129,
+   "heldout_word_bigram_perplexity": 128.23636011455017,
+   "heldout_word_predictions_incl_eol": 25619,
+   "heldout_oov_rate": 0.012528616024973986,
+   "train_vocab": 6188,
+   "seconds_w2": 1.52,
+   "h1_bits": 3.543361480221869,
+   "h2_bits": 3.0195476913808466,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 2819,
+    "type_token_ratio": 0.07418421052631578,
+    "hapax_share_of_types": 0.427811280595956
+   },
+   "status": "ok",
+   "seconds_total": 5.26
+  },
+  "english.norm_novowel": {
+   "lang": "english",
+   "variant": "norm_novowel",
+   "input": "data\\corpora\\english\\norm_novowel.txt",
+   "input_sha256": "4b2d5c74ff9a8d28efef22391c6d555fe9336107fea5c1f72c48d9cac91acb56",
+   "input_bytes": 907158,
+   "n_lines": 15942,
+   "seed": 408,
+   "n_train_lines": 14348,
+   "n_test_lines": 1594,
+   "train_chars": 802813,
+   "train_tokens": 218510,
+   "test_chars": 88403,
+   "test_tokens": 24025,
+   "test_lines_also_in_train_share": 0.2314930991217064,
+   "alphabet_size": 18,
+   "alphabet": "bcdfghklmnpqrstwxz",
+   "heldout_bpc_c3": 2.7393084634348104,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.715147608114524,
+    2.7646145775635986
+   ],
+   "seconds_c3": 1.12,
+   "heldout_bpc_c5": 2.2245164825139705,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    2.1852424159653183,
+    2.2794931386918855
+   ],
+   "seconds_c5": 3.0,
+   "heldout_word_bigram_bits_per_token": 7.002661571228129,
+   "heldout_word_bigram_perplexity": 128.23636011455017,
+   "heldout_word_predictions_incl_eol": 25619,
+   "heldout_oov_rate": 0.012528616024973986,
+   "train_vocab": 6188,
+   "seconds_w2": 1.56,
+   "h1_bits": 3.543361480221869,
+   "h2_bits": 3.0195476913808466,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 2819,
+    "type_token_ratio": 0.07418421052631578,
+    "hapax_share_of_types": 0.427811280595956
+   },
+   "status": "ok",
+   "seconds_total": 6.18
+  },
+  "hebrew.norm": {
+   "lang": "hebrew",
+   "variant": "norm",
+   "input": "data\\corpora\\hebrew\\norm.txt",
+   "input_sha256": "dd7a051c55fef231bed77d00b832c5ede1fc19ca973703798c43c9aa6097eef6",
+   "input_bytes": 3306481,
+   "n_lines": 27957,
+   "seed": 408,
+   "n_train_lines": 25161,
+   "n_test_lines": 2796,
+   "train_chars": 2955609,
+   "train_tokens": 580792,
+   "test_chars": 322915,
+   "test_tokens": 63300,
+   "test_lines_also_in_train_share": 0.030042918454935622,
+   "alphabet_size": 22,
+   "alphabet": "abcdeghjklmnpqrstvwxyz",
+   "heldout_bpc_c3": 3.047159026550132,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    3.0357192270093676,
+    3.0577098165010366
+   ],
+   "seconds_c3": 2.75,
+   "heldout_bpc_c5": 2.330257451982304,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    2.314969750519437,
+    2.3450591478152645
+   ],
+   "seconds_c5": 7.44,
+   "heldout_word_bigram_bits_per_token": 10.306204611017218,
+   "heldout_word_bigram_perplexity": 1266.125423384081,
+   "heldout_word_predictions_incl_eol": 66096,
+   "heldout_oov_rate": 0.046540284360189574,
+   "train_vocab": 51072,
+   "seconds_w2": 5.84,
+   "h1_bits": 3.988631733724628,
+   "h2_bits": 3.631612309024747,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 8858,
+    "type_token_ratio": 0.23310526315789473,
+    "hapax_share_of_types": 0.5899751636938361
+   },
+   "status": "ok",
+   "seconds_total": 17.27
+  },
+  "occitan.norm": {
+   "lang": "occitan",
+   "variant": "norm",
+   "input": "data\\corpora\\occitan\\norm.txt",
+   "input_sha256": "852f92b582e7234a7f618a1bbf14d5ec55783cc46b5a81f1f329b356a175f64d",
+   "input_bytes": 400329,
+   "n_lines": 10973,
+   "seed": 408,
+   "n_train_lines": 9876,
+   "n_test_lines": 1097,
+   "train_chars": 350691,
+   "train_tokens": 71197,
+   "test_chars": 38665,
+   "test_tokens": 7871,
+   "test_lines_also_in_train_share": 0.09389243391066546,
+   "alphabet_size": 24,
+   "alphabet": "abcdefghiklmnopqrstuwxyz",
+   "heldout_bpc_c3": 2.733048043400384,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.7170430394619856,
+    2.7489865004202123
+   ],
+   "seconds_c3": 0.48,
+   "heldout_bpc_c5": 2.1632353710862544,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    2.140997471725887,
+    2.1870963831746537
+   ],
+   "seconds_c5": 1.13,
+   "heldout_word_bigram_bits_per_token": 8.96810576321557,
+   "heldout_word_bigram_perplexity": 500.8052108262596,
+   "heldout_word_predictions_incl_eol": 8968,
+   "heldout_oov_rate": 0.0811840935078135,
+   "train_vocab": 10304,
+   "seconds_w2": 1.08,
+   "h1_bits": 3.8936337943461776,
+   "h2_bits": 3.153463418835041,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 7004,
+    "type_token_ratio": 0.1843157894736842,
+    "hapax_share_of_types": 0.6015134209023415
+   },
+   "status": "ok",
+   "seconds_total": 2.93
+  },
+  "occitan.norm_novowel": {
+   "lang": "occitan",
+   "variant": "norm_novowel",
+   "input": "data\\corpora\\occitan\\norm_novowel.txt",
+   "input_sha256": "ded7f86754bd8d9dae3347e21b6ab13073feff0d3eb32ce8e8a369262d0f309c",
+   "input_bytes": 251498,
+   "n_lines": 10755,
+   "seed": 408,
+   "n_train_lines": 9679,
+   "n_test_lines": 1076,
+   "train_chars": 216513,
+   "train_tokens": 63203,
+   "test_chars": 24230,
+   "test_tokens": 7143,
+   "test_lines_also_in_train_share": 0.05111524163568773,
+   "alphabet_size": 18,
+   "alphabet": "bcdfghklmnpqrstwxz",
+   "heldout_bpc_c3": 2.7777158092042455,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.760782626256648,
+    2.79404208671921
+   ],
+   "seconds_c3": 0.49,
+   "heldout_bpc_c5": 2.6055428273625254,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    2.5789676272426796,
+    2.631899048145748
+   ],
+   "seconds_c5": 1.01,
+   "heldout_word_bigram_bits_per_token": 7.743249202945718,
+   "heldout_word_bigram_perplexity": 214.26452576760101,
+   "heldout_word_predictions_incl_eol": 8219,
+   "heldout_oov_rate": 0.03527929441411172,
+   "train_vocab": 5329,
+   "seconds_w2": 0.93,
+   "h1_bits": 3.4208465408159303,
+   "h2_bits": 2.8829020637415566,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 3891,
+    "type_token_ratio": 0.10239473684210526,
+    "hapax_share_of_types": 0.4967874582369571
+   },
+   "status": "ok",
+   "seconds_total": 2.74
+  },
+  "old_french.norm": {
+   "lang": "old_french",
+   "variant": "norm",
+   "input": "data\\corpora\\old_french\\norm.txt",
+   "input_sha256": "6b623e552438e2f2402747991fbc02305ec1dc923e949e37a23104860f06f98a",
+   "input_bytes": 1042415,
+   "n_lines": 23361,
+   "seed": 408,
+   "n_train_lines": 21025,
+   "n_test_lines": 2336,
+   "train_chars": 916842,
+   "train_tokens": 185301,
+   "test_chars": 102212,
+   "test_tokens": 20605,
+   "test_lines_also_in_train_share": 0.0920376712328767,
+   "alphabet_size": 24,
+   "alphabet": "abcdefghiklmnopqrstuwxyz",
+   "heldout_bpc_c3": 2.7613006992812252,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.7501331875458,
+    2.7733373134125348
+   ],
+   "seconds_c3": 1.5,
+   "heldout_bpc_c5": 2.20874022260496,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    2.1923684960836005,
+    2.2253146852401744
+   ],
+   "seconds_c5": 2.51,
+   "heldout_word_bigram_bits_per_token": 8.95316280441157,
+   "heldout_word_bigram_perplexity": 495.6448068509334,
+   "heldout_word_predictions_incl_eol": 22941,
+   "heldout_oov_rate": 0.0519776753215239,
+   "train_vocab": 18129,
+   "seconds_w2": 2.64,
+   "h1_bits": 3.837943990064576,
+   "h2_bits": 3.1172680391252925,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 6865,
+    "type_token_ratio": 0.1806578947368421,
+    "hapax_share_of_types": 0.5854333576110706
+   },
+   "status": "ok",
+   "seconds_total": 7.33
+  },
+  "old_french.norm_novowel": {
+   "lang": "old_french",
+   "variant": "norm_novowel",
+   "input": "data\\corpora\\old_french\\norm_novowel.txt",
+   "input_sha256": "746a13e08c41a4aae0a9c6f9a36b67326a5744bef5566d5867d3e08d65fab07f",
+   "input_bytes": 639504,
+   "n_lines": 22908,
+   "seed": 408,
+   "n_train_lines": 20617,
+   "n_test_lines": 2291,
+   "train_chars": 554034,
+   "train_tokens": 174178,
+   "test_chars": 62562,
+   "test_tokens": 19619,
+   "test_lines_also_in_train_share": 0.08686163247490179,
+   "alphabet_size": 18,
+   "alphabet": "bcdfghklmnpqrstwxz",
+   "heldout_bpc_c3": 2.776566193722765,
+   "heldout_bpc_c3_ci95_line_bootstrap": [
+    2.7650872431510196,
+    2.7880331990554854
+   ],
+   "seconds_c3": 0.98,
+   "heldout_bpc_c5": 2.585548016504599,
+   "heldout_bpc_c5_ci95_line_bootstrap": [
+    2.568848069943303,
+    2.60403383772049
+   ],
+   "seconds_c5": 2.16,
+   "heldout_word_bigram_bits_per_token": 7.371340333821569,
+   "heldout_word_bigram_perplexity": 165.57491803463049,
+   "heldout_word_predictions_incl_eol": 21910,
+   "heldout_oov_rate": 0.017992762118354655,
+   "train_vocab": 7308,
+   "seconds_w2": 1.4,
+   "h1_bits": 3.322632015462506,
+   "h2_bits": 2.7871550537156957,
+   "lexical_first_38k": {
+    "n_tokens_used": 38000,
+    "complete_38k": true,
+    "types": 3511,
+    "type_token_ratio": 0.09239473684210527,
+    "hapax_share_of_types": 0.5027057818285389
+   },
+   "status": "ok",
+   "seconds_total": 5.04
+  }
+ }
+}

@@ -1,0 +1,5 @@
+[italian] fetching it_tesoro_latini ...
+  retry 1 in 36s: https://it.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Il+Tesoro+%28Latini%29%2FAppendice+al+
+  retry 1 in 55s: https://it.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Il+Tesoro+%28Latini%29%2FAppendice+al+
+  retry 1 in 56s: https://it.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Il+Tesoro+%28Latini%29%2FLibro+I%2FCap
+  retry 1 in 55s: https://it.wikisource.org/w/api.php?format=json&formatversion=2&action=parse&page=Il+Tesoro+%28Latini%29%2FLibro+I%2FCap

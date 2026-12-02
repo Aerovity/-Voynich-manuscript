@@ -1,0 +1,134 @@
+{
+ "seed": 408,
+ "k": 0.1,
+ "bootstrap": 200,
+ "model": "char trigram add-k, 90/10 line split",
+ "results": {
+  "english/norm.txt": {
+   "char3_ppl": 6.367,
+   "ci95": [
+    6.303,
+    6.438
+   ],
+   "train_lines": 14365,
+   "test_lines": 1596
+  },
+  "english/norm_medical.txt": {
+   "char3_ppl": 6.367,
+   "ci95": [
+    6.303,
+    6.438
+   ],
+   "train_lines": 14365,
+   "test_lines": 1596
+  },
+  "english/norm_medical_novowel.txt": {
+   "char3_ppl": 6.704,
+   "ci95": [
+    6.644,
+    6.794
+   ],
+   "train_lines": 14348,
+   "test_lines": 1594
+  },
+  "english/norm_novowel.txt": {
+   "char3_ppl": 6.704,
+   "ci95": [
+    6.644,
+    6.794
+   ],
+   "train_lines": 14348,
+   "test_lines": 1594
+  },
+  "italian/norm.txt": {
+   "char3_ppl": 6.111,
+   "ci95": [
+    6.082,
+    6.142
+   ],
+   "train_lines": 13447,
+   "test_lines": 1494
+  },
+  "italian/norm_novowel.txt": {
+   "char3_ppl": 6.499,
+   "ci95": [
+    6.465,
+    6.529
+   ],
+   "train_lines": 13298,
+   "test_lines": 1477
+  },
+  "latin/norm.txt": {
+   "char3_ppl": 6.94,
+   "ci95": [
+    6.906,
+    6.975
+   ],
+   "train_lines": 74907,
+   "test_lines": 8323
+  },
+  "latin/norm_medical.txt": {
+   "char3_ppl": 7.685,
+   "ci95": [
+    7.649,
+    7.723
+   ],
+   "train_lines": 43712,
+   "test_lines": 4856
+  },
+  "latin/norm_medical_novowel.txt": {
+   "char3_ppl": 8.202,
+   "ci95": [
+    8.161,
+    8.24
+   ],
+   "train_lines": 43360,
+   "test_lines": 4817
+  },
+  "latin/norm_novowel.txt": {
+   "char3_ppl": 7.428,
+   "ci95": [
+    7.39,
+    7.467
+   ],
+   "train_lines": 74556,
+   "test_lines": 8283
+  },
+  "occitan/norm.txt": {
+   "char3_ppl": 6.652,
+   "ci95": [
+    6.595,
+    6.713
+   ],
+   "train_lines": 9660,
+   "test_lines": 1073
+  },
+  "occitan/norm_novowel.txt": {
+   "char3_ppl": 6.923,
+   "ci95": [
+    6.842,
+    7.006
+   ],
+   "train_lines": 9464,
+   "test_lines": 1051
+  },
+  "old_french/norm.txt": {
+   "char3_ppl": 6.806,
+   "ci95": [
+    6.759,
+    6.861
+   ],
+   "train_lines": 21025,
+   "test_lines": 2336
+  },
+  "old_french/norm_novowel.txt": {
+   "char3_ppl": 6.825,
+   "ci95": [
+    6.778,
+    6.876
+   ],
+   "train_lines": 20618,
+   "test_lines": 2290
+  }
+ }
+}
