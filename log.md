@@ -185,3 +185,5 @@ Files: src/voynich/units/{scheme,describe,__init__}.py, tests/test_units_scheme.
 
 **2026-12-02 02:26Z · VERIFY · W2-u accepted** PI checks: uv run pytest -q tests/test_units_scheme.py -> 54 passed. PI re-ran composite bpe:32 on fit with all locus kinds: 2,761 lines, 62,802 units, 183 types; the worker's paragraph-only row has 56,348 units and 167 types, consistent with a subset.
 PI note for A3: glyph-level streams carry about 100 unit types because rare glyph codes are kept as separate units. A homophonic key over 100 to 170 units against 22 to 25 letters has a large flexibility cost; A3 should include a "pool rare units" option (units under a frequency floor map to one symbol or are skipped), decided in the A3 pre-registration.
+
+**2026-12-02 02:27Z · DISPATCH · A1 A-to-B glyph key (cryptanalyst, opus, medium)** Agent a203d456ac2acb0b3 -> src/voynich/leaves/A1.py, tests/test_leaf_A1.py, experiments/A1/. Prereg prereg/A1.yaml at ab31214. Order imposed: plant and corpus controls first (fit only), then one validation scoring pass. Six workers running: W2-s, W2-a, A2-line, A2-null, A2-order, A1.
