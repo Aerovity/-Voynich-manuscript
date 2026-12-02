@@ -352,3 +352,9 @@ Files: src/voynich/units/split2.py, src/voynich/solvers/twopart.py, tests/test_t
 **2026-12-02 04:06Z · VERIFY · A4-dev accepted; note for A3** PI checks: uv run pytest -q tests/test_twopart.py -> 3 passed; results.md read in full: the summary table matches the per-run rows (true readings gap -0.450 to -0.588; nearest non-reading +0.093).
 This is the first attack in the lab with demonstrated power against the published cipher that imitates the manuscript: it recovers the plaintext of Naibbe plants without the key.
 Note for A3 (already running, design frozen): A3 gives the solver one line per manuscript line. A4-dev shows that short lines can make the search fail on a true cipher. A3's own plants will show whether that costs it its power; the A3 power statement must be read with this in mind, and nothing in A3 is changed.
+
+**2026-12-02 04:09Z · DECISION · prereg/A4.yaml written: two-part token cipher on the manuscript** Pre-registration for attack A4 written before any manuscript page went through the two-part pipeline. 78 cells (13 nospace order-3 language models x scope all / Currier A / Currier B x line edges keep / drop), fit inner folds 0 and 1, 32 restarts per cell and fold (4 runs of 8; key chosen by training objective only).
+Rule (from A4-dev): upper end of the 95 percent interval of J minus J_ngram below -0.15 bits per unit and nativeness at most 1.15, on both folds.
+Controls: 8 full-size Naibbe plant runs (at least 7 must pass with 0.90 of letters right), 8 plant runs cut to the Currier A and B scope sizes, 8 wrong-language runs and 65 null runs (none may pass).
+Verdicts: killed (limited to this cipher family, these models, scopes with power) / no_power / candidate. At most 5 cells to validation, at most 3 calls each. Locked pages: 0 uses.
+Compute: Modal, PI approval up to 10 USD (estimate 20 to 55 CPU-hours, 2 to 4 USD).

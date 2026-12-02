@@ -1,0 +1,70 @@
+# Pre-registration A4: two-part token cipher (each token = one or two plaintext letters)
+# Written by the PI on 2026-12-02. Known before writing: A1 (killed), A2, the A4-dev development run on
+# PLANTS AND NULLS ONLY (experiments/A4-dev/results.md, commit 2292aab). The A3 grid is running and its
+# manuscript results have not been read. The two-part pipeline has never been run on a manuscript page.
+id: A4
+kind: decoder
+hypothesis: >
+  The text is a verbose homophonic cipher of the Naibbe type (Greshko 2025): the plaintext is written
+  without word spaces and cut into pieces of one or two letters; each token is either one glyph string
+  standing for one letter (role W) or a prefix string plus a suffix string standing for two letters
+  (roles P and S); several strings stand for the same letter. Token boundaries carry no plaintext space.
+data:
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only
+  screening: fit split only; inner split by bifolio (voynich.harness.cell.inner_split, seed 408, k=5), folds 0 and 1
+  confirmation: segmentation and key refitted on the whole fit split of the scope, scored on the validation split
+seed: 408
+pipeline:   # exactly voynich.solvers.twopart.run_pipeline as committed at 2292aab; no setting below may be changed after a manuscript run
+  segmentation: voynich.units.split2.fit_split2 on the training tokens (mode eva, lam 1.0, default starts); units are role-tagged strings W:, P:, S:
+  rare_units: units with fewer than 5 occurrences in the training stream are pooled per role (twopart.pool_rare)
+  lines: all loci of a page joined into one line (join = page)
+  language_model: dense order-3 model, variant nospace (voynich.solvers.lm_dense)
+  solver: voynich.solvers.homophonic, spaces none, joint objective (channel_weight 1), default annealing length, no null class
+  restarts: >
+    32 per cell and fold, run as 4 runs of 8 restarts with seeds 408, 409, 410, 411. The run whose best
+    restart has the best TRAINING objective gives the key. Held-out numbers are reported for that key
+    only; held-out numbers of the other three runs are stored but never used for selection.
+cells:   # 13 x 3 x 2 = 78
+  language_models: [latin, italian, occitan, old_french, german, hebrew, arabic, greek, latin vowel-less, italian vowel-less, occitan vowel-less, old_french vowel-less, german vowel-less]
+  scope: [all fit pages, Currier A fit pages, Currier B fit pages]   # pages without a Currier label only in "all"
+  line_edges: [keep, drop]    # drop = first and last token of every locus removed before the page is joined (A2 screen S5)
+statistic: >
+  On the held-out fold, in bits per cipher unit: D = J - J_ngram (code length of the units under key +
+  language model, minus the code length under the order-3 unit n-gram), with its 95 percent interval as
+  computed by voynich.harness.cell (gap_to_ngram_ci95), and nativeness = language-model bits per letter
+  of the decoded held-out text divided by the same model's bits per letter on native held-out text.
+screening_rule: >
+  A cell passes a fold when the upper end of the 95 percent interval of D is below -0.15 AND nativeness
+  is at most 1.15. A cell passes screening when it passes on fold 0 AND fold 1. Thresholds come from
+  A4-dev: true readings of Naibbe plants gave D -0.45 to -0.59 and nativeness 1.03 to 1.09; wrong
+  language, meaningless texts, plants of other families and failed searches gave D +0.09 to +1.63 and
+  nativeness 1.19 to 1.55.
+controls:   # same code, same settings, same rule
+  plants: the 4 Naibbe plants (Latin, Italian; 2 cipher seeds) with the model of their true language, folds 0 and 1 = 8 runs; also the share of held-out letters decoded correctly (true key known)
+  plants_scope_size: the Latin and Italian seed-408 plants cut to the page count of the Currier A scope and of the Currier B scope (first pages in order), folds 0 and 1 = 8 runs
+  wrong_language: each of the 4 full plants with german and with the other Romance model, fold 0 = 8 runs (must not pass)
+  nulls: 5 meaningless texts with the fit skeleton from data/processed/nulls (2 within-line token shuffles, 2 glyph Markov, 1 token-bag; lowest seeds) through all 13 models, fold 0 = 65 runs (must not pass)
+power: >
+  The attack has power for the full scope when at least 7 of the 8 full-size plant runs pass with at
+  least 0.90 of held-out letters right, no wrong-language run passes and no null run passes. It has
+  power for a Currier scope when at least 3 of the 4 plant runs of that size pass. A scope without
+  power is reported as "not tested". The plants are easier than the manuscript: their fingerprint
+  distance is 12.8 to 15.2 (hapax share 0.43 to 0.48 against 0.72); this limit is stated with the result.
+confirmation_rule: >
+  At most 5 passing cells (most negative mean D first) go to validation. For each: segmentation and
+  key refitted on all fit pages of the scope (32 restarts as above, best training objective), then D and
+  nativeness on the validation pages of the scope with a 95 percent bootstrap interval over validation
+  bifolios (key not refitted; leave-one-bifolio-out for any type-based quantity). "Shows life" = the same
+  two inequalities hold on validation. Anything that shows life goes to red-team and replicator before
+  any claim; the locked pages are opened only by the red-team evaluator.
+verdicts:
+  killed: no cell passes screening in a scope that has power (verdict limited to this cipher family, these 13 language models, and that scope)
+  no_power: the plant or null controls fail
+  candidate: shows life on validation
+flexibility: log2(78) = 6.3 bits for the cell choice plus the key bits (voynich.solvers.homophonic.key_bits) plus the segmentation model bits; reported against the total held-out gain in bits
+multiple_comparisons: 78 cells, both folds required; the control set (65 null runs, 8 wrong-language runs) estimates the false-pass rate of the rule directly
+never: no decoded manuscript text is printed, glossed or judged by eye at any stage (CLAUDE.md rule 1)
+compute: Modal through voynich.modal_jobs.runner; 2 x 78 manuscript runs + 89 control runs, each 32 restarts; smoke test first; PI approval up to 10 USD
+validation_calls: at most 1 per confirmed cell planned, hard maximum 3 per cell, 5 cells
+locked_uses: 0
