@@ -1,0 +1,61 @@
+# Pre-registration A7: token-order test (is the token sequence a word sequence of running text?)
+# Written by the PI on 2026-12-02. Known before writing: A3, A4b, A5 (all killed), and from A5 that token
+# order is worth 0.04 to 0.11 bits per two-part unit to the class model in the manuscript (0.12 to 0.18 to
+# the unit bigram). Those numbers are for two-part units with pages joined; the statistic below (whole
+# tokens, real texts of the candidate languages as references) has never been computed on any text.
+id: A7
+kind: statistic
+hypothesis: >
+  Each token stands for one word of a running text in a natural language. The encoding inside the token
+  is free (any word-internal cipher, code book or nomenclator), as long as word identity is kept: one
+  word may have several token types, but a token type stands for one word. Then the token sequence IS a
+  word sequence of that language, and token order must help prediction about as much as word order
+  helps in a real text of the same size.
+data:
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only; each locus is one line (order is used within lines only)
+  split: fit only; inner split by bifolio (voynich.harness.cell.inner_split, seed 408, k=5), folds 0 and 1
+seed: 408
+texts:
+  manuscript: fit pages
+  references: >
+    For each language in [latin, italian, occitan, old_french, german, hebrew, arabic, greek] and for
+    english and catalan (reported, not candidates): 5 samples. A sample is a stretch of running text from
+    data/corpora/<language> (words as normalised there, in their original order; the 5 stretches do not
+    overlap and start at fixed offsets 0, 1/5, 2/5, 3/5, 4/5 of the corpus) poured into the skeleton of
+    the fit pages: same pages, same loci, same number of tokens in every locus. Each word type is one
+    token type. So every reference has the manuscript's size, line lengths and split.
+  reference_homophones: one extra sample per language (offset 0) in which every word type with at least 10 occurrences is split at random into two token types (reported: shows what word-level homophones do)
+  nulls: the 10 meaningless texts of data/processed/nulls used in A5 (within-line shuffles, glyph Markov, token bag)
+  plants: the Latin and Italian nomenclator plants of the cipher library (one token per word); the Latin and Italian Naibbe plants seed 408 (reported)
+cells:
+  drop: first and last token of every locus removed, in every text    # DECISIVE: line-edge tokens of the manuscript are different material (A2), and a within-line shuffle would count that as order
+  keep: all tokens                                                     # reported
+statistic: >
+  Token types with fewer than 5 occurrences in the training pages are pooled into one type RARE (unseen
+  held-out types count as RARE). Models, scored in bits per token on the held-out pages: the token bigram
+  (Witten-Bell, harness unit n-gram of order 2) and the class model of voynich.solvers.classes
+  (induce_classes with order-1 induction and 4 restarts as in A5, scored with heldout_bits_per_unit,
+  K in [10, 20, 40]; all tokens have the same role). B(X) = the lowest of these four numbers.
+  T(X) = mean over 2 within-line token shuffles of X (seeds 408, 409; the shuffle is applied to training
+  and held-out pages) of B(shuffle) minus B(X). T is the number of bits per token that token ORDER
+  contributes. T is averaged over folds 0 and 1.
+  Secondary, reported: the same with pooling threshold 2; types, hapax share and RARE share of each text.
+rule: >
+  For a language L with reference samples s1..s5, r_L = T(manuscript) / min_i T(s_i), in the cell "drop".
+  excluded for L: r_L < 0.5. compatible with L: r_L >= 1. Otherwise indeterminate for L.
+power: >
+  L is testable when min_i T(s_i) >= 0.10 bits per token and at least 5 times the largest absolute T
+  among the 10 nulls. The nomenclator plant of Latin (Italian) must reach at least 0.5 times the lowest
+  Latin (Italian) reference T; if it does not, the test is no_power (word codes hide the order signal
+  from this statistic) and the manuscript value is not interpreted.
+verdicts:
+  killed_for_L: L is testable and excluded. Limited to running text in normal word order, encodings that keep word identity, and the 5 samples of L; says nothing about lists, tables or reordered text.
+  compatible: for at least one candidate language r_L >= 1; then the lexicon-and-channel decoder (A8) is developed for those languages
+  indeterminate: neither
+  no_power: as stated
+flexibility: one statistic, one decisive cell, four models whose minimum is taken in the same way for every text; no choice is made on manuscript numbers
+never: no decoded manuscript text is produced at any stage (CLAUDE.md rule 1)
+compute: about 65 texts x 2 folds x 2 cells x 3 (text + 2 shuffles) class inductions at 3 values of K; Modal through voynich.modal_jobs.runner if local runs would exceed 5 minutes; PI approval up to 8 USD
+validation_calls: 0
+locked_uses: 0
