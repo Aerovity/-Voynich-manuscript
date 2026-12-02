@@ -15,3 +15,4 @@ A4c-dev-r2(plants+nulls o4),A4c,none,100,2.6,2.44,2026-12-02T08:34Z,2026-12-02T0
 A4c(fresh controls+manuscript),A4c,none,100,2.0,1.67,2026-12-02T09:25Z,2026-12-02T09:55Z,PI,experiments/A4c/verdict.json
 A6c-dev(plants+nulls),A6c,none,100,0.3,0.14,2026-12-02T10:00Z,2026-12-02T10:20Z,PI,experiments/A6c-dev/analysis.json
 A4d-dev(size cuts+two keys),A4d,none,100,1.3,1.04,2026-12-02T10:02Z,2026-12-02T10:30Z,PI,experiments/A4d-dev/analysis.json
+A4d(controls per scope+manuscript),A4d,none,100,3.1,2.71,2026-12-02T10:40Z,2026-12-02T11:25Z,PI,experiments/A4d/verdict.json

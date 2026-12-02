@@ -1,0 +1,307 @@
+{
+ "prereg": "prereg/A4d.yaml",
+ "validation_call": 1,
+ "leaf": "A4d",
+ "seed": 408,
+ "split_seed": 408,
+ "git_commit": "9e508502b030fc160d3c5b7b3e11e131f9ca95e5",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "code_sha256": {
+  "src/voynich/solvers/hard2.py": "48a411fd7e96a1a9d2fbec396bd1e9d895343f7968757045d2a64ddc026789dc",
+  "src/voynich/solvers/robust.py": "1eb7388d3923b5197731bce83e86718ab769ed9e78be96f7c982c0fe57fdd0f4",
+  "src/voynich/solvers/classes.py": "44447f552f1041237eff125d93b25a3c21fb1d8fcda82f460850114672927a4c",
+  "experiments/A4c/run.py": "ea4260932ef530984f5bd65a9ce136427db70fc78966a3217aae315fd4ac427e",
+  "experiments/A4c/build_controls.py": "10bb83cc6e4ae9c84ddcdd4d5a1773bd2fee5a14127e1fb5854e9a609bc0265a",
+  "experiments/A4c-dev/foldpair.py": "a86f9fd94731776df2293a4aa0d8da42c836bf9fd8a0a17cacae15d760aaa280",
+  "src/voynich/solvers/twopart.py": "076732729cc63b59901156e8aa2ea8230e68ce2bf4637b656dc26483e7903c31",
+  "src/voynich/units/split2.py": "757e82e117af25bb62cfc8078b29a1604aa0cbab5d51d89e5ddd0bb3bc336eea",
+  "experiments/A4d/run.py": "7117f61ee1c6f85866b67d2cfd88986caf55f0e72e3128e41908efbce20a0012",
+  "experiments/A4d/build_controls.py": "e9ebf9084ce9f00019a9d9c8e6673ba6782bed7454f8058109122b907fcebec8"
+ },
+ "threshold": 0.575,
+ "scopes": {
+  "B": {
+   "testable": true,
+   "verdict": "killed_for_scope",
+   "cells": {
+    "latin/keep": {
+     "K": -0.08051266359099896,
+     "pass": false,
+     "n_shared": 303
+    },
+    "latin/drop": {
+     "K": 0.10890408267515424,
+     "pass": false,
+     "n_shared": 235
+    },
+    "italian/keep": {
+     "K": 0.17300549430988857,
+     "pass": false,
+     "n_shared": 303
+    },
+    "italian/drop": {
+     "K": 0.10456647284129471,
+     "pass": false,
+     "n_shared": 235
+    },
+    "occitan/keep": {
+     "K": 0.14988511307292296,
+     "pass": false,
+     "n_shared": 303
+    },
+    "occitan/drop": {
+     "K": -0.052501775708310314,
+     "pass": false,
+     "n_shared": 235
+    },
+    "old_french/keep": {
+     "K": 0.11575524400557455,
+     "pass": false,
+     "n_shared": 303
+    },
+    "old_french/drop": {
+     "K": -0.046000993541977155,
+     "pass": false,
+     "n_shared": 235
+    },
+    "german/keep": {
+     "K": 0.1483580831030121,
+     "pass": false,
+     "n_shared": 303
+    },
+    "german/drop": {
+     "K": -0.056036570011815535,
+     "pass": false,
+     "n_shared": 235
+    },
+    "hebrew/keep": {
+     "K": 0.10533229485137695,
+     "pass": false,
+     "n_shared": 303
+    },
+    "hebrew/drop": {
+     "K": 0.053795079269827135,
+     "pass": false,
+     "n_shared": 235
+    },
+    "arabic/keep": {
+     "K": 0.14379569778531312,
+     "pass": false,
+     "n_shared": 303
+    },
+    "arabic/drop": {
+     "K": 0.22087731000117705,
+     "pass": false,
+     "n_shared": 235
+    },
+    "greek/keep": {
+     "K": 0.19113910711985857,
+     "pass": false,
+     "n_shared": 303
+    },
+    "greek/drop": {
+     "K": 0.24396294430016663,
+     "pass": false,
+     "n_shared": 235
+    },
+    "latin_nv/keep": {
+     "K": 0.09558718181384021,
+     "pass": false,
+     "n_shared": 303
+    },
+    "latin_nv/drop": {
+     "K": 0.10821227394011264,
+     "pass": false,
+     "n_shared": 235
+    },
+    "italian_nv/keep": {
+     "K": 0.26284405857940185,
+     "pass": false,
+     "n_shared": 303
+    },
+    "italian_nv/drop": {
+     "K": 0.024256993006993004,
+     "pass": false,
+     "n_shared": 235
+    },
+    "occitan_nv/keep": {
+     "K": 0.2163357250125146,
+     "pass": false,
+     "n_shared": 303
+    },
+    "occitan_nv/drop": {
+     "K": 0.09342188991409482,
+     "pass": false,
+     "n_shared": 235
+    },
+    "old_french_nv/keep": {
+     "K": 0.12633489961554892,
+     "pass": false,
+     "n_shared": 303
+    },
+    "old_french_nv/drop": {
+     "K": 0.16739242310280672,
+     "pass": false,
+     "n_shared": 235
+    },
+    "german_nv/keep": {
+     "K": -0.03921056691549079,
+     "pass": false,
+     "n_shared": 303
+    },
+    "german_nv/drop": {
+     "K": -0.017694779746041694,
+     "pass": false,
+     "n_shared": 235
+    }
+   }
+  },
+  "A": {
+   "testable": false,
+   "verdict": "not_testable",
+   "cells": {
+    "latin/keep": {
+     "K": 0.10412603808313431,
+     "pass": false,
+     "n_shared": 221
+    },
+    "latin/drop": {
+     "K": -0.059004354880027324,
+     "pass": false,
+     "n_shared": 159
+    },
+    "italian/keep": {
+     "K": 0.11061454998221273,
+     "pass": false,
+     "n_shared": 221
+    },
+    "italian/drop": {
+     "K": 0.10693307035973072,
+     "pass": false,
+     "n_shared": 159
+    },
+    "occitan/keep": {
+     "K": -0.08333333333333333,
+     "pass": false,
+     "n_shared": 221
+    },
+    "occitan/drop": {
+     "K": -0.051856594110115235,
+     "pass": false,
+     "n_shared": 159
+    },
+    "old_french/keep": {
+     "K": 0.2565509915014164,
+     "pass": false,
+     "n_shared": 221
+    },
+    "old_french/drop": {
+     "K": 0.13848713682324332,
+     "pass": false,
+     "n_shared": 159
+    },
+    "german/keep": {
+     "K": 0.15901974428111681,
+     "pass": false,
+     "n_shared": 221
+    },
+    "german/drop": {
+     "K": 0.19405254709808226,
+     "pass": false,
+     "n_shared": 159
+    },
+    "hebrew/keep": {
+     "K": -0.02688031961090846,
+     "pass": false,
+     "n_shared": 221
+    },
+    "hebrew/drop": {
+     "K": -0.059776418477114526,
+     "pass": false,
+     "n_shared": 159
+    },
+    "arabic/keep": {
+     "K": 0.0900343491280606,
+     "pass": false,
+     "n_shared": 221
+    },
+    "arabic/drop": {
+     "K": 0.14386673397274105,
+     "pass": false,
+     "n_shared": 159
+    },
+    "greek/keep": {
+     "K": 0.25429447852760734,
+     "pass": false,
+     "n_shared": 221
+    },
+    "greek/drop": {
+     "K": 0.23146435776731672,
+     "pass": false,
+     "n_shared": 159
+    },
+    "latin_nv/keep": {
+     "K": 0.13977353149327673,
+     "pass": false,
+     "n_shared": 221
+    },
+    "latin_nv/drop": {
+     "K": 0.13668234288157333,
+     "pass": false,
+     "n_shared": 159
+    },
+    "italian_nv/keep": {
+     "K": 0.05197080291970801,
+     "pass": false,
+     "n_shared": 221
+    },
+    "italian_nv/drop": {
+     "K": 0.14914074396345445,
+     "pass": false,
+     "n_shared": 159
+    },
+    "occitan_nv/keep": {
+     "K": 0.27841203359679345,
+     "pass": false,
+     "n_shared": 221
+    },
+    "occitan_nv/drop": {
+     "K": 0.208955223880597,
+     "pass": false,
+     "n_shared": 159
+    },
+    "old_french_nv/keep": {
+     "K": 0.22478520524831827,
+     "pass": false,
+     "n_shared": 221
+    },
+    "old_french_nv/drop": {
+     "K": 0.2320496787269826,
+     "pass": false,
+     "n_shared": 159
+    },
+    "german_nv/keep": {
+     "K": 0.15063833546848082,
+     "pass": false,
+     "n_shared": 221
+    },
+    "german_nv/drop": {
+     "K": -0.004037974139782649,
+     "pass": false,
+     "n_shared": 159
+    }
+   }
+  }
+ },
+ "within_reach": [
+  "latin",
+  "italian",
+  "german",
+  "greek",
+  "old_french",
+  "italian_nv"
+ ]
+}

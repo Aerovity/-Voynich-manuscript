@@ -1,0 +1,276 @@
+{
+ "prereg": "prereg/A4d.yaml",
+ "validation_call": 1,
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "scopes": {
+  "B": {
+   "pages": 57,
+   "tokens": 15919,
+   "loci": 1686,
+   "bifolios": 14,
+   "hapax_share": 0.6871888917998428,
+   "types": 3817,
+   "plants": {
+    "latin_412": {
+     "name": "plant_naibbe_hard_latin_m1_s412_B",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 15919,
+     "types": 4765,
+     "hapax_share": 0.6946484784889821,
+     "start_line": 12484,
+     "end_line": 13300,
+     "n_lines_corpus": 83231,
+     "pages_sha256": "a2b33677dd844348e46a8f66bd4c9342f2e643055d7ab38c3231178d9821ba8e"
+    },
+    "latin_413": {
+     "name": "plant_naibbe_hard_latin_m1_s413_B",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 15919,
+     "types": 4810,
+     "hapax_share": 0.6985446985446986,
+     "start_line": 24969,
+     "end_line": 25764,
+     "n_lines_corpus": 83231,
+     "pages_sha256": "6aefaa6bd35142bf2d3af9c973d8a2f6d15d18cb0f545b540cf033e8ee823dd8"
+    },
+    "italian_412": {
+     "name": "plant_naibbe_hard_italian_m1_s412_B",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 15919,
+     "types": 4585,
+     "hapax_share": 0.6898582333696838,
+     "start_line": 2241,
+     "end_line": 2443,
+     "n_lines_corpus": 14942,
+     "pages_sha256": "361cc5b3c72a9bf0ee49c5938aec801823f77b33e19ec0c5a67b392da93e90ca"
+    },
+    "italian_413": {
+     "name": "plant_naibbe_hard_italian_m1_s413_B",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 15919,
+     "types": 4536,
+     "hapax_share": 0.683641975308642,
+     "start_line": 4482,
+     "end_line": 4638,
+     "n_lines_corpus": 14942,
+     "pages_sha256": "f75bf46f9c02b1662c140001cda4abf68dafc82f78965fd16ce23d69956c4a4b"
+    },
+    "german_412": {
+     "name": "plant_naibbe_hard_german_m1_s412_B",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 15919,
+     "types": 4745,
+     "hapax_share": 0.6937829293993678,
+     "start_line": 9361,
+     "end_line": 9520,
+     "n_lines_corpus": 62408,
+     "pages_sha256": "27d6b257079d8373790a7dd77231c5d776eb62d0fef1794da1e22674bfcff010"
+    },
+    "german_413": {
+     "name": "plant_naibbe_hard_german_m1_s413_B",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 15919,
+     "types": 4938,
+     "hapax_share": 0.7073714054272985,
+     "start_line": 18722,
+     "end_line": 18944,
+     "n_lines_corpus": 62408,
+     "pages_sha256": "0c9db5d1f332f8f77effd4102c9fbb326d53562982d67379fd60e576d494986f"
+    }
+   },
+   "nulls": {
+    "a4d_B_tokmarkov_r0": {
+     "rng": [
+      408,
+      420,
+      0
+     ],
+     "unigram_fallbacks": 512,
+     "sha256": "efffa71dea388861e2e1066c645a4be42f2e179998c2b9d5fca11135fe47f51c"
+    },
+    "a4d_B_tokmarkov_r1": {
+     "rng": [
+      408,
+      420,
+      1
+     ],
+     "unigram_fallbacks": 477,
+     "sha256": "c64bd6d12d41770296358c64dd72d02d1714a21f0a140adeb57205e5d3c16cc8"
+    },
+    "a4d_B_tokmarkov_r2": {
+     "rng": [
+      408,
+      420,
+      2
+     ],
+     "unigram_fallbacks": 496,
+     "sha256": "579c624a74b68e1b0272f3c76ae06ef6e7dd54dbea93283fd65bfe234439730d"
+    },
+    "a4d_B_glyphmarkov_r0": {
+     "rng": [
+      408,
+      422,
+      0
+     ],
+     "sha256": "36ddbaeae635f5c6f7d294398254a9413aba1ae51ac3fb0b2b76ff555935c194"
+    },
+    "a4d_B_glyphmarkov_r1": {
+     "rng": [
+      408,
+      422,
+      1
+     ],
+     "sha256": "f8accc026e26dbd56b6878d8c88b01b98e453c6730d3d75f3639ac510e1b6724"
+    }
+   }
+  },
+  "A": {
+   "pages": 82,
+   "tokens": 8552,
+   "loci": 1188,
+   "bifolios": 20,
+   "hapax_share": 0.710448859455482,
+   "types": 2718,
+   "plants": {
+    "latin_412": {
+     "name": "plant_naibbe_hard_latin_m1_s412_A",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 8552,
+     "types": 2933,
+     "hapax_share": 0.728946471189908,
+     "start_line": 33292,
+     "end_line": 33702,
+     "n_lines_corpus": 83231,
+     "pages_sha256": "826f4a2e8c592cf55876325accb5116e5429a9e1995798bec041a0461cd800b0"
+    },
+    "latin_413": {
+     "name": "plant_naibbe_hard_latin_m1_s413_A",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 8552,
+     "types": 2965,
+     "hapax_share": 0.7156829679595278,
+     "start_line": 66584,
+     "end_line": 66768,
+     "n_lines_corpus": 83231,
+     "pages_sha256": "2be8d022963d5ddaf0450e2716f03a9f78f3309349864d47fff84a9359de9981"
+    },
+    "italian_412": {
+     "name": "plant_naibbe_hard_italian_m1_s412_A",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 8552,
+     "types": 3010,
+     "hapax_share": 0.7159468438538206,
+     "start_line": 5976,
+     "end_line": 6076,
+     "n_lines_corpus": 14942,
+     "pages_sha256": "e24aa81bb9f07cb5d5a4c09ab2fa89213cc0e71d483f655ee4c71c288577604d"
+    },
+    "italian_413": {
+     "name": "plant_naibbe_hard_italian_m1_s413_A",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 8552,
+     "types": 2904,
+     "hapax_share": 0.7162534435261708,
+     "start_line": 11953,
+     "end_line": 12359,
+     "n_lines_corpus": 14942,
+     "pages_sha256": "19f4c99554c2e9e45ac924bd82db23b61cedb8ee5fcb530b618df35ba2707c1f"
+    },
+    "german_412": {
+     "name": "plant_naibbe_hard_german_m1_s412_A",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 8552,
+     "types": 3120,
+     "hapax_share": 0.7282051282051282,
+     "start_line": 24963,
+     "end_line": 25024,
+     "n_lines_corpus": 62408,
+     "pages_sha256": "80e009d3faf8c903eb97371ad3da33fdee8b74c68b90d50b4e748c1e02afe34d"
+    },
+    "german_413": {
+     "name": "plant_naibbe_hard_german_m1_s413_A",
+     "roundtrip": 1.0,
+     "reparse_identical": true,
+     "fallbacks": 0,
+     "tokens": 8552,
+     "types": 2940,
+     "hapax_share": 0.7244897959183674,
+     "start_line": 49926,
+     "end_line": 50157,
+     "n_lines_corpus": 62408,
+     "pages_sha256": "21ce690caf88b9b79230c48fc17a6c0a965ac052d2f531eecd65668332e7171c"
+    }
+   },
+   "nulls": {
+    "a4d_A_tokmarkov_r0": {
+     "rng": [
+      408,
+      421,
+      0
+     ],
+     "unigram_fallbacks": 356,
+     "sha256": "f4eb9983902533fe1ce4bcc34d1a45005887bbb7bf6b18c699d5fc040586fe60"
+    },
+    "a4d_A_tokmarkov_r1": {
+     "rng": [
+      408,
+      421,
+      1
+     ],
+     "unigram_fallbacks": 324,
+     "sha256": "ab4b847debae234fe7d44edfc10d949e1e21091aa82c2056fa8b767bad69561e"
+    },
+    "a4d_A_tokmarkov_r2": {
+     "rng": [
+      408,
+      421,
+      2
+     ],
+     "unigram_fallbacks": 349,
+     "sha256": "4cbe901b54914a03b431266fb924850125c37c2722d8a4cd60b998e736cb2f48"
+    },
+    "a4d_A_glyphmarkov_r0": {
+     "rng": [
+      408,
+      423,
+      0
+     ],
+     "sha256": "7cd17548634fb568bec4ee601318498ea686380db7d8a89a5ae4304488462d0b"
+    },
+    "a4d_A_glyphmarkov_r1": {
+     "rng": [
+      408,
+      423,
+      1
+     ],
+     "sha256": "1cd9fd9ce60ce7184b4c7892ec88f485a8c2d2c5fab5d757850f05beec31b9d8"
+    }
+   }
+  }
+ }
+}

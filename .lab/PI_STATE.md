@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 10:35Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 11:35Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -33,11 +33,11 @@ W2-h2 collision fix committed (all plants round-trip). W2-h3 Naibbe plants commi
 
 A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8abe: 1,080 cells, 1,104 input files, 23 texts. CLAUDE.md rule 14 added (never kill by name).
 
-## Running now (agent ids for SendMessage)
+## Running now
 
-| Task | Agent id | Expecting |
-|---|---|---|
-| A4d-run: prereg/A4d.yaml (f3aa350). Each Currier dialect as its own system on load_pages("dev") pages (B 57 pages / 15,919 tokens; A 82 / 8,552). Fresh controls per scope on the scope skeleton, power.json, then 52 manuscript cells; K > 0.575 passes. Validation call 1 of 3 for leaf A4d. Modal up to 6 USD | ae2cb47a85c621ca9 | `experiments/A4d/{power.json,verdict.json,summary.md,table.jsonl}` |
+Nothing. All attack waves are finished (decision in log.md 2026-12-02, after A4d).
+
+A4d is DONE: Currier B killed as its own system (plants 6/6 at 0.747-0.858, nulls <= 0.325, manuscript <= 0.263); Currier A not testable (plants 3/6; manuscript <= 0.278). Validation call 1 of 3 for leaf A4d. Locked pages 0 of 8.
 
 A4d-dev is DONE (4f0804b): a plant written with TWO keys is NOT read as one text (K 0.18 / 0.26) -> A4c is blind if Currier A and B have different keys; power by size: 6/6 plants at 90 plant pages (15k tokens), 5/6 at 82, 4/6 at 70, 3/6 at 57.
 
@@ -65,9 +65,5 @@ Workers often hit the 40-turn cap without reporting: check what is on disk, then
 
 ## Next steps, in order
 
-1. A4d-run returns: check power.json per scope was written before the manuscript batch; recompute K for the manuscript cells from stored keys with foldpair.key_kappa (as done for A4c); log, RESULTS.md, REGISTRY.md (H1-VH), QUEUE.md, ledger, commit, push. Log the validation call (1 of 3, leaf A4d).
-   - A cell passes: red-team (high effort) first, then one locked use by the red-team evaluator as the prereg says, then replicator. No decoded text before review.
-   - Nothing passes: killed_for_scope where testable; otherwise not_testable.
-2. Then the final report: README.md, REPORT.md (what was tested with power; excluded; open; what would be needed next), RESULTS.md, REGISTRY.md, QUEUE.md, docs/ATTACK_PLAN.md; final push. Tell the user plainly: no key found (unless A4d passes).
-   Open list for the report: one-token-one-Latin-word (A6c no power, A7 not testable); Naibbe type for hebrew, arabic, occitan, other vowel-less models; a dialect that is not testable in A4d; ciphers harder than the matched plants; lists or reordered text; fixed-unit families only within the A3 grid.
-3. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
+1. FINAL REPORT (the only task left): write REPORT.md (plain summary first; table of every attack with: family, power shown on plants, manuscript result, verdict, limits; what is excluded; what is open and why it is not testable; what would be needed next; budget used; how to reproduce) and refresh README.md, docs/ATTACK_PLAN.md (status column), QUEUE.md (W4 / W5 rows). Source of truth: RESULTS.md and REGISTRY.md. No word "deciphered / translated / solved". Commit, push.
+2. Usage reading, ledger row, log entry. Then tell the user plainly: no key found; what was learned; what it would take next. Stop and wait for the user.

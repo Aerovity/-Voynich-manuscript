@@ -1,0 +1,14 @@
+B {'pages': 57, 'tokens': 15919, 'loci': 1686, 'bifolios': 14, 'types': 3817, 'hapax_share': 0.6871888917998428}
+   latin_412 {'roundtrip': 1.0, 'types': 4765, 'hapax_share': 0.6946484784889821, 'start_line': 12484, 'end_line': 13300}
+   latin_413 {'roundtrip': 1.0, 'types': 4810, 'hapax_share': 0.6985446985446986, 'start_line': 24969, 'end_line': 25764}
+   italian_412 {'roundtrip': 1.0, 'types': 4585, 'hapax_share': 0.6898582333696838, 'start_line': 2241, 'end_line': 2443}
+   italian_413 {'roundtrip': 1.0, 'types': 4536, 'hapax_share': 0.683641975308642, 'start_line': 4482, 'end_line': 4638}
+   german_412 {'roundtrip': 1.0, 'types': 4745, 'hapax_share': 0.6937829293993678, 'start_line': 9361, 'end_line': 9520}
+   german_413 {'roundtrip': 1.0, 'types': 4938, 'hapax_share': 0.7073714054272985, 'start_line': 18722, 'end_line': 18944}
+A {'pages': 82, 'tokens': 8552, 'loci': 1188, 'bifolios': 20, 'types': 2718, 'hapax_share': 0.710448859455482}
+   latin_412 {'roundtrip': 1.0, 'types': 2933, 'hapax_share': 0.728946471189908, 'start_line': 33292, 'end_line': 33702}
+   latin_413 {'roundtrip': 1.0, 'types': 2965, 'hapax_share': 0.7156829679595278, 'start_line': 66584, 'end_line': 66768}
+   italian_412 {'roundtrip': 1.0, 'types': 3010, 'hapax_share': 0.7159468438538206, 'start_line': 5976, 'end_line': 6076}
+   italian_413 {'roundtrip': 1.0, 'types': 2904, 'hapax_share': 0.7162534435261708, 'start_line': 11953, 'end_line': 12359}
+   german_412 {'roundtrip': 1.0, 'types': 3120, 'hapax_share': 0.7282051282051282, 'start_line': 24963, 'end_line': 25024}
+   german_413 {'roundtrip': 1.0, 'types': 2940, 'hapax_share': 0.7244897959183674, 'start_line': 49926, 'end_line': 50157}

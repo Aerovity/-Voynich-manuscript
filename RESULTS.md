@@ -172,3 +172,21 @@ Plants and nulls only. Files: `experiments/A4d-dev/`. Same pinned pipeline and s
 - **Manuscript sizes** (page metadata only): Currier B has 57 pages and 15,919 tokens in fit + validation; Currier A has 82 pages and 8,552 tokens. So B alone is about as large, in tokens, as the size where all plants pass; A alone is at the size where about half pass.
 
 Consequence: the per-dialect test is pre-registered as `prereg/A4d.yaml` (fit + validation pages of one dialect, controls on the dialect's own skeleton first). Modal 1.04 USD.
+
+## A4d — Naibbe-type cipher, each Currier dialect as its own system: killed for Currier B; Currier A not testable (2026-12-02)
+
+Pre-registration `prereg/A4d.yaml` (commit f3aa350). Files: `experiments/A4d/`. Same pinned pipeline, statistic K and threshold 0.575 as A4c. Pages: fit + validation pages of one dialect (validation pages used as training text; validation call 1 of 3 for this leaf). Controls were built on each dialect's own page and line skeleton and judged before the manuscript batch.
+
+| | Currier B (57 pages, 15,919 tokens) | Currier A (82 pages, 8,552 tokens) |
+|---|---|---|
+| 6 fresh plants, true language | 0.747 to 0.858, 6 of 6 pass | 3 of 6 pass (0.764, 0.789, 0.824); the others -0.067 to 0.162 |
+| fresh plants, wrong language | at most 0.253 | at most 0.364 |
+| 130 fresh meaningless pairs | at most 0.325 | at most 0.359 |
+| scope testable (pre-registered condition) | yes | no |
+| **manuscript, 26 cells** | **-0.081 to 0.263** | -0.083 to 0.278 (reported, not interpreted) |
+
+- Currier B: **killed** as its own Naibbe-type system for Latin, Italian, German (these controls) and Greek, Old French, vowel-less Italian (power shown at full size in A4c development). Highest cells: vowel-less Italian 0.263, Greek 0.244, Arabic 0.221.
+- Currier A: **not testable**: too little text, half of the plants are not read. Its cells (at most 0.278) lie inside the range of the meaningless texts, but that is not a verdict.
+- The PI recomputed K for all 330 text-model-cell pairs from the stored keys: same numbers.
+
+With A4c this closes the Naibbe type, at the manuscript's hapax share and type count, for the whole text as one system and for Currier B alone. Open: Currier A alone; a system that changes key more often than once per dialect (by section or quire); the languages out of reach. Modal 2.71 USD.

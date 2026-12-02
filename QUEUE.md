@@ -42,7 +42,8 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A4c-dev | A4c | cryptanalyst | Solver and decision rule for Naibbe-type plants matched to the manuscript, plants and nulls only | done: fold-pair key agreement K separates true partial keys (0.758 to 0.886) from nulls and wrong language (at most 0.392) |
 | A4c-run | A4c | cryptanalyst | Manuscript test (`prereg/A4c.yaml`): fresh controls, then 26 cells | done: killed (fresh plants 0.721 to 0.831, fresh nulls at most 0.286, manuscript at most 0.225) |
 | A6c-dev | A6 | cryptanalyst | Word-internal cipher with manuscript-like tokens, decision by key agreement, plants and nulls only | done: no power (nulls reach K 0.86 to 0.95); manuscript not run |
-| A4d-dev | A4c | cryptanalyst | Power of the A4c pipeline at dialect size and for texts written with two keys, plants and nulls only | running |
+| A4d-dev | A4d | cryptanalyst | Power of the A4c pipeline at dialect size and for texts written with two keys, plants and nulls only | done: two-key text not read as one system; full power from about 15,000 tokens |
+| A4d-run | A4d | cryptanalyst | Each Currier dialect as its own system (`prereg/A4d.yaml`), fit + validation pages | done: Currier B killed (plants 6 of 6, manuscript at most 0.263); Currier A not testable |
 | A8 | A8 | cryptanalyst | Lexicon-and-channel decoder for Latin (unit-free, position-dependent, with deletions) | deferred: no testable language is compatible in A7; only if budget remains after A4c |
 | A9 | A9 | cryptanalyst | Cribs (labels) as a consistency check on survivors; refinement of any cell with a held-out gain | todo, survivors only |
 | W4 | W4 | red-team, replicator | Review and replication of anything that shows life; locked test | todo |
