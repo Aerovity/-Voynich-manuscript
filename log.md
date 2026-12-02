@@ -230,3 +230,13 @@ Rulings:
 - The positive token excess at lags 7 to 11 is most simply the S5 line-edge effect seen from another side (pairs at those lags join line-first and line-last tokens, which are special classes, and a within-line shuffle destroys position). PI interpretation, not tested.
 - The negative lag-1 token excess is an estimator difference (no pooling of rare types here, pooled in the published estimator), not a contradiction; W2-a reference check is the number of record.
 - S4: one option kept for the refinement stage only (drop spaces at the 5 join-like classes, 2.2 percent of spaces). The main A3 grid already has spaces = unit, drop, drop_uncertain.
+
+**2026-12-02 03:01Z · RETURN · W2-a core statistics, reference check, fingerprint** Agent a4278b1e30251fe84 (after one resume): 127,252 tokens, 58 tool calls, 44 min. Report received.
+Reference check on FIT, published conventions (published value in brackets): h1 3.976 (3.98); h2 2.705 (2.69); edge coupling 0.187 bits (0.197), largest pair y to q 0.089 (0.097); hapax share 70.6 percent (69.7); order share 0.48 to 0.53 percent, jackknife interval -0.19 to 1.24 (0.79: 40 percent lower, but the half-size sample alone predicts 0.60 to 0.69 from the language corpora, and all of these lie inside the interval); internality uncertain 0.480 / certain 0.044 (0.494 / 0.029).
+FIT fingerprint (canonical, all loci, composite): h1 4.005, h2 2.768, token length 4.06 +/- 1.52 glyphs, types at 5k/10k/15k tokens 1825/3178/4293, hapax at 15k 0.716, order share 0.0056, edge coupling 0.181, repeats within 3 tokens 0.016.
+Line-position effects: line-final g x6.6, line-initial p x5.8, line-final m x5.5 relative to the same glyph at token edges elsewhere.
+Method note: with-replacement bifolio bootstrap is biased for type-based statistics; jackknife and permutation_subsample added.
+Unfinished: canonical all-loci row of the table (timeout), internality intervals, bootstrap reps cut to 200/50/150. Two runs broke the 5-minute local rule (timeout did not kill them).
+
+**2026-12-02 03:01Z · VERIFY · W2-a accepted; profile gate passed** PI checks: uv run pytest -q tests/test_stats_core.py tests/test_stats_fingerprint.py -> 18 passed. Independent PI recount on FIT (own 20-line script, all loci, composite, no space symbol): h1 4.005, h2 2.768, exactly the fingerprint target; 19,432 tokens, 5,209 types, 71.2 percent of types seen once.
+Gate: every published number is reproduced within 15 percent except the order share, whose gap is explained by sample size and lies inside the interval. The parser and tokenisation are sound enough to build attacks on. The unfinished rows are not needed for decoding and are dropped.

@@ -1,0 +1,153 @@
+{
+ "provenance": {
+  "split": "fit",
+  "seed": 408,
+  "git_commit": "6577b25b4d6a72852e132facd087b5669c31f3a6",
+  "data_hashes": {
+   "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+  },
+  "n_pages": 111,
+  "n_tokens": 19432,
+  "n_bifolios": 25,
+  "n_quires": 13
+ },
+ "published": {
+  "h1": 3.98,
+  "h2": 2.69,
+  "order_share": 0.0079,
+  "edge_coupling_bits": 0.197,
+  "hapax_share": 0.697,
+  "internality_uncertain": 0.494,
+  "internality_certain": 0.029
+ },
+ "published_sizes": {
+  "corpus_b_tokens": 34175,
+  "corpus_c_tokens": 32747,
+  "corpus_a_lines": 3880
+ },
+ "rows": {
+  "published": {
+   "h1": {
+    "point": 3.976214213999452,
+    "lo": 3.9422894521158964,
+    "hi": 3.9925168647713023,
+    "sd": 0.012926277436951671
+   },
+   "h2": {
+    "point": 2.70467406177159,
+    "lo": 2.5831660369593616,
+    "hi": 2.76776424031554,
+    "sd": 0.046821150094345156
+   },
+   "hapax_share": {
+    "point": 0.7063172043010753,
+    "lo": 0.22715360289759293,
+    "hi": 0.553488421605755,
+    "sd": 0.09307728894144225
+   },
+   "order_share": {
+    "point": 0.0047741003705643005,
+    "lo": 0.025287288383999646,
+    "hi": 0.08027632095952106,
+    "sd": 0.015431506274570064,
+    "detail": {
+     "observed_mi_bits": 4.023879243490114,
+     "shuffle_mean_mi_bits": 3.9835535942632667,
+     "shuffle_sd_mi_bits": 0.010109099950713255,
+     "excess_bits": 0.04032564922684756,
+     "capped_token_entropy_bits": 8.446753544496815,
+     "share": 0.0047741003705643005,
+     "n_tokens": 16381,
+     "n_pairs": 14343,
+     "cap": 2000,
+     "shuffles": 100
+    }
+   },
+   "edge_coupling_bits": {
+    "point": 0.18723059396225733,
+    "lo": 0.1732183320147281,
+    "hi": 0.2218628050952654,
+    "sd": 0.013965449694750392,
+    "detail": {
+     "observed_mi_bits": 0.21763650439728544,
+     "shuffle_mean_mi_bits": 0.03040591043502812,
+     "shuffle_sd_mi_bits": 0.0016952720247803883,
+     "excess_bits": 0.18723059396225733,
+     "first_glyph_entropy_bits": 3.4587615846477546,
+     "share": 0.05413226363832336,
+     "top_pair": "y->q",
+     "top_pair_bits": 0.08876920555389736,
+     "top_pair_share_of_observed": 0.40787829137272513,
+     "n_pairs": 14343,
+     "shuffles": 100
+    }
+   }
+  },
+  "canonical_paragraph": {
+   "h1": {
+    "point": 3.9962967658486948,
+    "lo": 3.963906878311383,
+    "hi": 4.012320279891493,
+    "sd": 0.012228489952742689
+   },
+   "h2": {
+    "point": 2.7256699137674056,
+    "lo": 2.6002185673722145,
+    "hi": 2.791020795685084,
+    "sd": 0.04764771201390407
+   },
+   "hapax_share": {
+    "point": 0.700804522722331,
+    "lo": 0.22723733129996213,
+    "hi": 0.5618098353735755,
+    "sd": 0.09430652366871856
+   },
+   "order_share": {
+    "point": 0.004457600591584727,
+    "lo": 0.027018524950921174,
+    "hi": 0.08051212066688701,
+    "sd": 0.015242175115504164,
+    "detail": {
+     "observed_mi_bits": 3.950224612530274,
+     "shuffle_mean_mi_bits": 3.912547124658505,
+     "shuffle_sd_mi_bits": 0.011509373804142766,
+     "excess_bits": 0.037677487871769166,
+     "capped_token_entropy_bits": 8.452414499158705,
+     "share": 0.004457600591584727,
+     "n_tokens": 17510,
+     "n_pairs": 15396,
+     "cap": 2000,
+     "shuffles": 100
+    }
+   },
+   "edge_coupling_bits": {
+    "point": 0.18215612943752238,
+    "lo": 0.16965818754397322,
+    "hi": 0.220118041920787,
+    "sd": 0.013895969079493406,
+    "detail": {
+     "observed_mi_bits": 0.22861190768629402,
+     "shuffle_mean_mi_bits": 0.04645577824877165,
+     "shuffle_sd_mi_bits": 0.0018319165944876525,
+     "excess_bits": 0.18215612943752238,
+     "first_glyph_entropy_bits": 3.5158337586456114,
+     "share": 0.05181022253671447,
+     "top_pair": "y->q",
+     "top_pair_bits": 0.08638754705865472,
+     "top_pair_share_of_observed": 0.3778785975453102,
+     "n_pairs": 15396,
+     "shuffles": 100
+    }
+   }
+  }
+ },
+ "sizes": {
+  "pub_B_tokens": 17060,
+  "pub_C_tokens": 16381,
+  "pub_C_lines": 2038,
+  "pub_A_lines": 1966,
+  "canon_all_tokens": 19432,
+  "canon_P_tokens": 17532
+ }
+}

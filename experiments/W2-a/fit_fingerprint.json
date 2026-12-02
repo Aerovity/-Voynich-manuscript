@@ -1,0 +1,159 @@
+{
+ "provenance": {
+  "split": "fit",
+  "seed": 408,
+  "git_commit": "6577b25b4d6a72852e132facd087b5669c31f3a6",
+  "data_hashes": {
+   "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+  },
+  "n_pages": 111,
+  "n_tokens": 19432,
+  "n_bifolios": 25,
+  "n_quires": 13
+ },
+ "lines": "canonical tokens, all locus kinds, FIT, reading order",
+ "view": "composite",
+ "target": {
+  "h1": 4.004923333942882,
+  "h2": 2.768075351396111,
+  "len_mean": 4.061547962124331,
+  "len_sd": 1.5150947072265675,
+  "types_5k": 1825.0,
+  "types_10k": 3178.0,
+  "types_15k": 4293.0,
+  "hapax_15k": 0.7158164453761938,
+  "order_share": 0.005605389603202594,
+  "edge_coupling": 0.1805039971112358,
+  "repeat3": 0.01631329765335529
+ },
+ "scale": {
+  "h1": 0.013460834724018897,
+  "h2": 0.05468002711048793,
+  "len_mean": 0.05532577148765136,
+  "len_sd": 0.03177948532525495,
+  "types_5k": 144.18849246287803,
+  "types_10k": 142.36833208252432,
+  "types_15k": 115.29425855658306,
+  "hapax_15k": 0.0048472201597543375,
+  "order_share": 0.002863214047043928,
+  "edge_coupling": 0.015211977966658468,
+  "repeat3": 0.0019533167548979376
+ },
+ "scale_source": {
+  "h1": "bifolio bootstrap SD (100 reps, 10 shuffles)",
+  "h2": "bifolio bootstrap SD (100 reps, 10 shuffles)",
+  "len_mean": "bifolio bootstrap SD (100 reps, 10 shuffles)",
+  "len_sd": "bifolio bootstrap SD (100 reps, 10 shuffles)",
+  "types_5k": "bifolio permutation subsample (500 orders)",
+  "types_10k": "bifolio permutation subsample (500 orders)",
+  "types_15k": "bifolio permutation subsample (500 orders)",
+  "hapax_15k": "bifolio permutation subsample (500 orders)",
+  "order_share": "bifolio delete-one jackknife SE (50 shuffles)",
+  "edge_coupling": "bifolio bootstrap SD (100 reps, 10 shuffles)",
+  "repeat3": "bifolio bootstrap SD (100 reps, 10 shuffles)"
+ },
+ "bootstrap_with_replacement": {
+  "h1": {
+   "point": 4.004923333942882,
+   "lo": 3.9726082186109863,
+   "hi": 4.024524701535847,
+   "sd": 0.013460834724018897
+  },
+  "h2": {
+   "point": 2.768137397755383,
+   "lo": 2.6374349398637205,
+   "hi": 2.8320810053464585,
+   "sd": 0.05468002711048793
+  },
+  "len_mean": {
+   "point": 4.061547962124331,
+   "lo": 3.933510866078577,
+   "hi": 4.141150553121846,
+   "sd": 0.05532577148765136
+  },
+  "len_sd": {
+   "point": 1.5150947072265675,
+   "lo": 1.453033440094711,
+   "hi": 1.5679331796121654,
+   "sd": 0.03177948532525495
+  },
+  "types_5k": {
+   "point": 1825.0,
+   "lo": 1214.55,
+   "hi": 2099.6749999999997,
+   "sd": 230.3306801583806
+  },
+  "types_10k": {
+   "point": 3135.0,
+   "lo": 1971.725,
+   "hi": 3206.775,
+   "sd": 318.9748851770894
+  },
+  "types_15k": {
+   "point": 4293.0,
+   "lo": 2623.75,
+   "hi": 3979.375,
+   "sd": 341.71888630681786
+  },
+  "hapax_15k": {
+   "point": 0.7158164453761938,
+   "lo": 0.23930143214494187,
+   "hi": 0.6322005778274989,
+   "sd": 0.09960396522121855
+  },
+  "order_share": {
+   "point": 0.005443720401793472,
+   "lo": 0.030616213063174892,
+   "hi": 0.08478931386482885,
+   "sd": 0.014686400269702204
+  },
+  "edge_coupling": {
+   "point": 0.178652322438412,
+   "lo": 0.16670854088998757,
+   "hi": 0.2248817532883857,
+   "sd": 0.015211977966658468
+  },
+  "repeat3": {
+   "point": 0.01631329765335529,
+   "lo": 0.01294717667834062,
+   "hi": 0.02045626668286069,
+   "sd": 0.0019533167548979376
+  }
+ },
+ "permutation_subsample": {
+  "types_5k": {
+   "point": 1825.0,
+   "lo": 1626.475,
+   "hi": 2169.575,
+   "sd": 144.18849246287803
+  },
+  "types_10k": {
+   "point": 3135.0,
+   "lo": 2932.425,
+   "hi": 3477.525,
+   "sd": 142.36833208252432
+  },
+  "types_15k": {
+   "point": 4293.0,
+   "lo": 4104.0,
+   "hi": 4544.2,
+   "sd": 115.29425855658306
+  },
+  "hapax_15k": {
+   "point": 0.7158164453761938,
+   "lo": 0.7026588167545614,
+   "hi": 0.7205368168383517,
+   "sd": 0.0048472201597543375
+  }
+ },
+ "jackknife": {
+  "order_share": {
+   "point": 0.005342028347903525,
+   "lo": -0.0002697680643317449,
+   "hi": 0.010953824760138795,
+   "sd": 0.002863214047043928
+  }
+ },
+ "note": "With-replacement bifolio bootstrap biases type counts/hapax down and order share up (duplicated bifolios create repeats); those components use the permutation subsample or the jackknife instead. Plants should use the same page/line skeleton and reading order."
+}

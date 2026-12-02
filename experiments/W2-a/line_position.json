@@ -1,0 +1,1261 @@
+{
+ "provenance": {
+  "split": "fit",
+  "seed": 408,
+  "git_commit": "6577b25b4d6a72852e132facd087b5669c31f3a6",
+  "data_hashes": {
+   "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+  },
+  "n_pages": 111,
+  "n_tokens": 19432,
+  "n_bifolios": 25,
+  "n_quires": 13
+ },
+ "all_loci": {
+  "n_glyphs": 78924,
+  "n_tokens": 19432,
+  "n_lines": 2761,
+  "n_paragraphs": 581,
+  "glyphs": {
+   "o": {
+    "count": 12703,
+    "overall_rate": 0.16095230854999745,
+    "line_initial": {
+     "count": 614,
+     "rate": 0.22238319449474828,
+     "enrich_overall": 1.3816713565538468,
+     "enrich_token_initial": 0.9706536916940586
+    },
+    "line_final": {
+     "count": 49,
+     "rate": 0.01774719304599783,
+     "enrich_overall": 0.11026367503442752,
+     "enrich_token_final": 0.48572317643638
+    },
+    "paragraph_initial": {
+     "count": 277,
+     "rate": 0.47676419965576594,
+     "enrich_overall": 2.962145768214727,
+     "enrich_line_initial": 2.143885920601905
+    }
+   },
+   "y": {
+    "count": 8943,
+    "overall_rate": 0.11331154021590391,
+    "line_initial": {
+     "count": 357,
+     "rate": 0.1293009779065556,
+     "enrich_overall": 1.1411104081736547,
+     "enrich_token_initial": 2.4020808821034305
+    },
+    "line_final": {
+     "count": 1129,
+     "rate": 0.4089098152843173,
+     "enrich_overall": 3.608721711002959,
+     "enrich_token_final": 1.0161042878011322
+    },
+    "paragraph_initial": {
+     "count": 30,
+     "rate": 0.05163511187607573,
+     "enrich_overall": 0.4556915542555519,
+     "enrich_line_initial": 0.39934045907519633
+    }
+   },
+   "a": {
+    "count": 7353,
+    "overall_rate": 0.0931655770107952,
+    "line_initial": {
+     "count": 21,
+     "rate": 0.007605939876856212,
+     "enrich_overall": 0.0816389499307765,
+     "enrich_token_initial": 0.13448464393727927
+    },
+    "line_final": {
+     "count": 12,
+     "rate": 0.004346251358203549,
+     "enrich_overall": 0.04665082853187228,
+     "enrich_token_final": 1.876807919835808
+    },
+    "paragraph_initial": {
+     "count": 10,
+     "rate": 0.01721170395869191,
+     "enrich_overall": 0.18474316921471512,
+     "enrich_line_initial": 2.262929268092779
+    }
+   },
+   "d": {
+    "count": 6769,
+    "overall_rate": 0.08576605341847854,
+    "line_initial": {
+     "count": 401,
+     "rate": 0.1452372328866353,
+     "enrich_overall": 1.6934116366294583,
+     "enrich_token_initial": 1.501196760347392
+    },
+    "line_final": {
+     "count": 74,
+     "rate": 0.026801883375588555,
+     "enrich_overall": 0.3124999030189025,
+     "enrich_token_final": 1.5096063703027152
+    },
+    "paragraph_initial": {
+     "count": 53,
+     "rate": 0.09122203098106713,
+     "enrich_overall": 1.0636146510784077,
+     "enrich_line_initial": 0.6280898442362253
+    }
+   },
+   "C": {
+    "count": 5446,
+    "overall_rate": 0.06900309158177487,
+    "line_initial": {
+     "count": 102,
+     "rate": 0.03694313654473017,
+     "enrich_overall": 0.5353837878546244,
+     "enrich_token_initial": 0.2473738901920044
+    },
+    "line_final": {
+     "count": 3,
+     "rate": 0.0010865628395508873,
+     "enrich_overall": 0.015746581995724245,
+     "enrich_token_final": 1.5081492212966316
+    },
+    "paragraph_initial": {
+     "count": 17,
+     "rate": 0.029259896729776247,
+     "enrich_overall": 0.4240374751195117,
+     "enrich_line_initial": 0.7920252438324726
+    }
+   },
+   "e": {
+    "count": 5292,
+    "overall_rate": 0.06705184734681466,
+    "line_initial": {
+     "count": 5,
+     "rate": 0.0018109380659181455,
+     "enrich_overall": 0.027008026438874472,
+     "enrich_token_initial": 1.0663681362703457
+    },
+    "line_final": {
+     "count": 6,
+     "rate": 0.0021731256791017745,
+     "enrich_overall": 0.03240963172664937,
+     "enrich_token_final": 1.2065193770373053
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": 0.0
+    }
+   },
+   "l": {
+    "count": 5033,
+    "overall_rate": 0.06377020931529066,
+    "line_initial": {
+     "count": 45,
+     "rate": 0.01629844259326331,
+     "enrich_overall": 0.2555808232129373,
+     "enrich_token_initial": 0.4734100694653104
+    },
+    "line_final": {
+     "count": 274,
+     "rate": 0.09923940601231437,
+     "enrich_overall": 1.5562032346743293,
+     "enrich_token_final": 0.6874938102072347
+    },
+    "paragraph_initial": {
+     "count": 5,
+     "rate": 0.008605851979345954,
+     "enrich_overall": 0.13495097588275384,
+     "enrich_line_initial": 0.5280168292216485
+    }
+   },
+   "k": {
+    "count": 4844,
+    "overall_rate": 0.06137550048147585,
+    "line_initial": {
+     "count": 66,
+     "rate": 0.02390438247011952,
+     "enrich_overall": 0.38947759745493665,
+     "enrich_token_initial": 0.7257968127490041
+    },
+    "line_final": {
+     "count": 4,
+     "rate": 0.0014487504527345165,
+     "enrich_overall": 0.023604702876056767,
+     "enrich_token_final": 0.5745330366844311
+    },
+    "paragraph_initial": {
+     "count": 28,
+     "rate": 0.04819277108433735,
+     "enrich_overall": 0.7852118631420811,
+     "enrich_line_initial": 2.0160642570281126
+    }
+   },
+   "r": {
+    "count": 3887,
+    "overall_rate": 0.04924991130708023,
+    "line_initial": {
+     "count": 24,
+     "rate": 0.008692502716407098,
+     "enrich_overall": 0.17649783493432308,
+     "enrich_token_initial": 0.6729590150805687
+    },
+    "line_final": {
+     "count": 269,
+     "rate": 0.09742846794639623,
+     "enrich_overall": 1.978246566555538,
+     "enrich_token_final": 0.6273127863268295
+    },
+    "paragraph_initial": {
+     "count": 8,
+     "rate": 0.013769363166953529,
+     "enrich_overall": 0.27958148149952156,
+     "enrich_line_initial": 1.5840504876649457
+    }
+   },
+   "t": {
+    "count": 2987,
+    "overall_rate": 0.03784653590796209,
+    "line_initial": {
+     "count": 203,
+     "rate": 0.07352408547627672,
+     "enrich_overall": 1.9426899638867305,
+     "enrich_token_initial": 2.763481680802726
+    },
+    "line_final": {
+     "count": 4,
+     "rate": 0.0014487504527345165,
+     "enrich_overall": 0.038279605199738526,
+     "enrich_token_final": 0.5865024749486901
+    },
+    "paragraph_initial": {
+     "count": 38,
+     "rate": 0.06540447504302926,
+     "enrich_overall": 1.728149577601621,
+     "enrich_line_initial": 0.8895652984916442
+    }
+   },
+   "q": {
+    "count": 2561,
+    "overall_rate": 0.032448938219046174,
+    "line_initial": {
+     "count": 281,
+     "rate": 0.10177471930459979,
+     "enrich_overall": 3.1364576128060264,
+     "enrich_token_initial": 0.7792302385843117
+    },
+    "line_final": {
+     "count": 1,
+     "rate": 0.0003621876131836291,
+     "enrich_overall": 0.011161770864078385,
+     "enrich_token_final": 7.038029699384281
+    },
+    "paragraph_initial": {
+     "count": 7,
+     "rate": 0.012048192771084338,
+     "enrich_overall": 0.37129698018940266,
+     "enrich_line_initial": 0.11838099729880375
+    }
+   },
+   "S": {
+    "count": 2370,
+    "overall_rate": 0.030028888551011098,
+    "line_initial": {
+     "count": 117,
+     "rate": 0.042375950742484604,
+     "enrich_overall": 1.4111728001687152,
+     "enrich_token_initial": 0.4884041962206173
+    },
+    "line_final": {
+     "count": 5,
+     "rate": 0.0018109380659181455,
+     "enrich_overall": 0.06030652992173997,
+     "enrich_token_final": 1.466256187371725
+    },
+    "paragraph_initial": {
+     "count": 8,
+     "rate": 0.013769363166953529,
+     "enrich_overall": 0.45853722303318156,
+     "enrich_line_initial": 0.32493343336716835
+    }
+   },
+   "E": {
+    "count": 2301,
+    "overall_rate": 0.02915462977041204,
+    "line_initial": {
+     "count": 1,
+     "rate": 0.0003621876131836291,
+     "enrich_overall": 0.012422987910866904,
+     "enrich_token_initial": 0.17595074248460704
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": 0.0
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": 0.0
+    }
+   },
+   "N": {
+    "count": 2195,
+    "overall_rate": 0.027811565556738128,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": NaN
+    },
+    "line_final": {
+     "count": 244,
+     "rate": 0.08837377761680551,
+     "enrich_overall": 3.177590899603079,
+     "enrich_token_final": 0.7917377808435982
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "s": {
+    "count": 1502,
+    "overall_rate": 0.01903096649941716,
+    "line_initial": {
+     "count": 255,
+     "rate": 0.09235784136182543,
+     "enrich_overall": 4.853029475126971,
+     "enrich_token_initial": 2.4961023273198775
+    },
+    "line_final": {
+     "count": 109,
+     "rate": 0.039478449837015574,
+     "enrich_overall": 2.0744322070150583,
+     "enrich_token_final": 0.9962925158868657
+    },
+    "paragraph_initial": {
+     "count": 25,
+     "rate": 0.043029259896729774,
+     "enrich_overall": 2.261012854919774,
+     "enrich_line_initial": 0.4658972022543957
+    }
+   },
+   "i": {
+    "count": 832,
+    "overall_rate": 0.010541787035629214,
+    "line_initial": {
+     "count": 1,
+     "rate": 0.0003621876131836291,
+     "enrich_overall": 0.03435732594099128,
+     "enrich_token_initial": 2.3460098997947605
+    },
+    "line_final": {
+     "count": 1,
+     "rate": 0.0003621876131836291,
+     "enrich_overall": 0.03435732594099128,
+     "enrich_token_final": 3.5190148496921405
+    },
+    "paragraph_initial": {
+     "count": 1,
+     "rate": 0.0017211703958691911,
+     "enrich_overall": 0.16327121673507217,
+     "enrich_line_initial": 4.752151462994837
+    }
+   },
+   "p": {
+    "count": 802,
+    "overall_rate": 0.010161674522325276,
+    "line_initial": {
+     "count": 200,
+     "rate": 0.07243752263672583,
+     "enrich_overall": 7.128502539377742,
+     "enrich_token_initial": 4.921699090478518
+    },
+    "line_final": {
+     "count": 3,
+     "rate": 0.0010865628395508873,
+     "enrich_overall": 0.1069275380906661,
+     "enrich_token_final": 1.0054328141977542
+    },
+    "paragraph_initial": {
+     "count": 53,
+     "rate": 0.09122203098106713,
+     "enrich_overall": 8.97706679943858,
+     "enrich_line_initial": 1.2593201376936316
+    }
+   },
+   "I": {
+    "count": 731,
+    "overall_rate": 0.009262074907505954,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 90,
+     "rate": 0.03259688518652662,
+     "enrich_overall": 3.51939338777213,
+     "enrich_token_final": 0.8809772919952508
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "m": {
+    "count": 532,
+    "overall_rate": 0.006740661902589833,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 341,
+     "rate": 0.12350597609561753,
+     "enrich_overall": 18.32252943114759,
+     "enrich_token_final": 4.687437749003984
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "K": {
+    "count": 446,
+    "overall_rate": 0.0056510060311185445,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": 0.0
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "T": {
+    "count": 409,
+    "overall_rate": 0.005182200598043688,
+    "line_initial": {
+     "count": 5,
+     "rate": 0.0018109380659181455,
+     "enrich_overall": 0.34945348634357876,
+     "enrich_token_initial": 0.1614226995271624
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": 0.0
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": 0.0
+    }
+   },
+   "f": {
+    "count": 215,
+    "overall_rate": 0.002724139678678222,
+    "line_initial": {
+     "count": 22,
+     "rate": 0.00796812749003984,
+     "enrich_overall": 2.9250069489483925,
+     "enrich_token_initial": 2.497365377200874
+    },
+    "line_final": {
+     "count": 7,
+     "rate": 0.0025353132922854038,
+     "enrich_overall": 0.9306840292108521,
+     "enrich_token_final": 2.737011549760554
+    },
+    "paragraph_initial": {
+     "count": 6,
+     "rate": 0.010327022375215147,
+     "enrich_overall": 3.7909298322859546,
+     "enrich_line_initial": 1.296041308089501
+    }
+   },
+   "P": {
+    "count": 106,
+    "overall_rate": 0.0013430642136739142,
+    "line_initial": {
+     "count": 4,
+     "rate": 0.0014487504527345165,
+     "enrich_overall": 1.0786903842605564,
+     "enrich_token_initial": 0.43987685621151756
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": NaN
+    },
+    "paragraph_initial": {
+     "count": 2,
+     "rate": 0.0034423407917383822,
+     "enrich_overall": 2.5630500438411326,
+     "enrich_line_initial": 2.3760757314974184
+    }
+   },
+   "?": {
+    "count": 97,
+    "overall_rate": 0.0012290304596827327,
+    "line_initial": {
+     "count": 3,
+     "rate": 0.0010865628395508873,
+     "enrich_overall": 0.8840812943166415,
+     "enrich_token_initial": 1.4076059398768561
+    },
+    "line_final": {
+     "count": 12,
+     "rate": 0.004346251358203549,
+     "enrich_overall": 3.536325177266566,
+     "enrich_token_final": 2.724398593310044
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": 0.0
+    }
+   },
+   "g": {
+    "count": 89,
+    "overall_rate": 0.0011276671228016826,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 63,
+     "rate": 0.022817819630568635,
+     "enrich_overall": 20.234534792393248,
+     "enrich_token_final": 5.407266720258654
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "n": {
+    "count": 72,
+    "overall_rate": 0.0009122700319294511,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 25,
+     "rate": 0.009054690329590729,
+     "enrich_overall": 9.925449716286371,
+     "enrich_token_final": 2.5135820354943865
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   }
+  }
+ },
+ "paragraph_loci": {
+  "n_glyphs": 71213,
+  "n_tokens": 17532,
+  "n_lines": 2136,
+  "n_paragraphs": 153,
+  "glyphs": {
+   "o": {
+    "count": 11278,
+    "overall_rate": 0.15836996054091249,
+    "line_initial": {
+     "count": 305,
+     "rate": 0.14279026217228463,
+     "enrich_overall": 0.9016246621807861,
+     "enrich_token_initial": 0.6838019329157319
+    },
+    "line_final": {
+     "count": 28,
+     "rate": 0.013108614232209739,
+     "enrich_overall": 0.08277210013462954,
+     "enrich_token_final": 0.3718773862768627
+    },
+    "paragraph_initial": {
+     "count": 19,
+     "rate": 0.12418300653594772,
+     "enrich_overall": 0.7841323323678351,
+     "enrich_line_initial": 0.8696882031501126
+    }
+   },
+   "y": {
+    "count": 8172,
+    "overall_rate": 0.11475432856360496,
+    "line_initial": {
+     "count": 305,
+     "rate": 0.14279026217228463,
+     "enrich_overall": 1.2443126456283535,
+     "enrich_token_initial": 2.6745714491501005
+    },
+    "line_final": {
+     "count": 868,
+     "rate": 0.40636704119850187,
+     "enrich_overall": 3.541191398050528,
+     "enrich_token_final": 0.9943373295592651
+    },
+    "paragraph_initial": {
+     "count": 5,
+     "rate": 0.032679738562091505,
+     "enrich_overall": 0.2847800076140752,
+     "enrich_line_initial": 0.2288653166184507
+    }
+   },
+   "a": {
+    "count": 6566,
+    "overall_rate": 0.09220226644011627,
+    "line_initial": {
+     "count": 7,
+     "rate": 0.0032771535580524347,
+     "enrich_overall": 0.03554309112543223,
+     "enrich_token_initial": 0.058567845239322416
+    },
+    "line_final": {
+     "count": 6,
+     "rate": 0.0028089887640449437,
+     "enrich_overall": 0.03046550667894191,
+     "enrich_token_final": 1.5886190648785792
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": 0.0
+    }
+   },
+   "d": {
+    "count": 6039,
+    "overall_rate": 0.08480193223147459,
+    "line_initial": {
+     "count": 326,
+     "rate": 0.15262172284644196,
+     "enrich_overall": 1.7997434590269368,
+     "enrich_token_initial": 1.600337347454438
+    },
+    "line_final": {
+     "count": 53,
+     "rate": 0.024812734082397005,
+     "enrich_overall": 0.2925963292283057,
+     "enrich_token_final": 1.4846991601794686
+    },
+    "paragraph_initial": {
+     "count": 3,
+     "rate": 0.0196078431372549,
+     "enrich_overall": 0.2312192967930673,
+     "enrich_line_initial": 0.12847347527968242
+    }
+   },
+   "C": {
+    "count": 5025,
+    "overall_rate": 0.07056295901029307,
+    "line_initial": {
+     "count": 81,
+     "rate": 0.037921348314606744,
+     "enrich_overall": 0.5374115378165353,
+     "enrich_token_initial": 0.24397690959694876
+    },
+    "line_final": {
+     "count": 1,
+     "rate": 0.00046816479400749064,
+     "enrich_overall": 0.006634710343414016,
+     "enrich_token_final": 0.9119850187265918
+    },
+    "paragraph_initial": {
+     "count": 1,
+     "rate": 0.006535947712418301,
+     "enrich_overall": 0.09262576008844665,
+     "enrich_line_initial": 0.17235536189784556
+    }
+   },
+   "e": {
+    "count": 4816,
+    "overall_rate": 0.06762810161066098,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 1,
+     "rate": 0.00046816479400749064,
+     "enrich_overall": 0.006922636934313835,
+     "enrich_token_final": 0.3568637029799707
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "l": {
+    "count": 4589,
+    "overall_rate": 0.06444048137278306,
+    "line_initial": {
+     "count": 32,
+     "rate": 0.0149812734082397,
+     "enrich_overall": 0.23248233236456173,
+     "enrich_token_initial": 0.41558810979945954
+    },
+    "line_final": {
+     "count": 200,
+     "rate": 0.09363295880149813,
+     "enrich_overall": 1.4530145772785108,
+     "enrich_token_final": 0.638495929096797
+    },
+    "paragraph_initial": {
+     "count": 1,
+     "rate": 0.006535947712418301,
+     "enrich_overall": 0.10142611559042154,
+     "enrich_line_initial": 0.4362745098039216
+    }
+   },
+   "k": {
+    "count": 4388,
+    "overall_rate": 0.06161796301237134,
+    "line_initial": {
+     "count": 55,
+     "rate": 0.025749063670411985,
+     "enrich_overall": 0.41788242278054893,
+     "enrich_token_initial": 0.756168482863757
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": 0.0
+    },
+    "paragraph_initial": {
+     "count": 21,
+     "rate": 0.13725490196078433,
+     "enrich_overall": 2.2275144333029475,
+     "enrich_line_initial": 5.33048128342246
+    }
+   },
+   "r": {
+    "count": 3380,
+    "overall_rate": 0.047463244070605086,
+    "line_initial": {
+     "count": 10,
+     "rate": 0.0046816479400749065,
+     "enrich_overall": 0.09863733572679122,
+     "enrich_token_initial": 0.3799937578027466
+    },
+    "line_final": {
+     "count": 189,
+     "rate": 0.08848314606741572,
+     "enrich_overall": 1.8642456452363538,
+     "enrich_token_final": 0.5775452408242489
+    },
+    "paragraph_initial": {
+     "count": 1,
+     "rate": 0.006535947712418301,
+     "enrich_overall": 0.13770545693622618,
+     "enrich_line_initial": 1.396078431372549
+    }
+   },
+   "t": {
+    "count": 2645,
+    "overall_rate": 0.03714209484223386,
+    "line_initial": {
+     "count": 192,
+     "rate": 0.0898876404494382,
+     "enrich_overall": 2.420101527155328,
+     "enrich_token_initial": 3.235955056179775
+    },
+    "line_final": {
+     "count": 1,
+     "rate": 0.00046816479400749064,
+     "enrich_overall": 0.012604695453934,
+     "enrich_token_final": 0.22799625468164794
+    },
+    "paragraph_initial": {
+     "count": 31,
+     "rate": 0.20261437908496732,
+     "enrich_overall": 5.455114471749633,
+     "enrich_line_initial": 2.2540849673202614
+    }
+   },
+   "q": {
+    "count": 2505,
+    "overall_rate": 0.03517616165587744,
+    "line_initial": {
+     "count": 268,
+     "rate": 0.1254681647940075,
+     "enrich_overall": 3.566852063662936,
+     "enrich_token_initial": 0.8855506703577051
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": NaN
+    },
+    "paragraph_initial": {
+     "count": 3,
+     "rate": 0.0196078431372549,
+     "enrich_overall": 0.557418496340652,
+     "enrich_line_initial": 0.15627743634767338
+    }
+   },
+   "S": {
+    "count": 2257,
+    "overall_rate": 0.03169365144004606,
+    "line_initial": {
+     "count": 106,
+     "rate": 0.04962546816479401,
+     "enrich_overall": 1.5657857618163384,
+     "enrich_token_initial": 0.5387205621456153
+    },
+    "line_final": {
+     "count": 1,
+     "rate": 0.00046816479400749064,
+     "enrich_overall": 0.014771563790720173,
+     "enrich_token_final": 0.4559925093632959
+    },
+    "paragraph_initial": {
+     "count": 1,
+     "rate": 0.006535947712418301,
+     "enrich_overall": 0.20622261605868164,
+     "enrich_line_initial": 0.1317055123936367
+    }
+   },
+   "N": {
+    "count": 2065,
+    "overall_rate": 0.02899751449875725,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": NaN
+    },
+    "line_final": {
+     "count": 225,
+     "rate": 0.10533707865168539,
+     "enrich_overall": 3.632624398073836,
+     "enrich_token_final": 0.9026244686810109
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "E": {
+    "count": 2065,
+    "overall_rate": 0.02899751449875725,
+    "line_initial": {
+     "count": 1,
+     "rate": 0.00046816479400749064,
+     "enrich_overall": 0.016144997324772606,
+     "enrich_token_initial": 0.3039950062421972
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": 0.0
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": 0.0
+    }
+   },
+   "s": {
+    "count": 1220,
+    "overall_rate": 0.01713170348110598,
+    "line_initial": {
+     "count": 214,
+     "rate": 0.10018726591760299,
+     "enrich_overall": 5.848062104746115,
+     "enrich_token_initial": 2.805883619915999
+    },
+    "line_final": {
+     "count": 78,
+     "rate": 0.03651685393258427,
+     "enrich_overall": 2.1315366550009207,
+     "enrich_token_final": 1.0443939366167494
+    },
+    "paragraph_initial": {
+     "count": 4,
+     "rate": 0.026143790849673203,
+     "enrich_overall": 1.526047358834244,
+     "enrich_line_initial": 0.2609492395088877
+    }
+   },
+   "i": {
+    "count": 724,
+    "overall_rate": 0.01016668304944322,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 1,
+     "rate": 0.00046816479400749064,
+     "enrich_overall": 0.046048921927700874,
+     "enrich_token_final": 8.207865168539326
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "p": {
+    "count": 716,
+    "overall_rate": 0.010054344010222852,
+    "line_initial": {
+     "count": 193,
+     "rate": 0.09035580524344569,
+     "enrich_overall": 8.98674295921997,
+     "enrich_token_initial": 5.823963152676801
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": 0.0
+    },
+    "paragraph_initial": {
+     "count": 49,
+     "rate": 0.3202614379084967,
+     "enrich_overall": 31.853041589075108,
+     "enrich_line_initial": 3.54444783094585
+    }
+   },
+   "I": {
+    "count": 704,
+    "overall_rate": 0.009885835451392303,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": NaN
+    },
+    "line_final": {
+     "count": 79,
+     "rate": 0.03698501872659176,
+     "enrich_overall": 3.7412132650238337,
+     "enrich_token_final": 0.9343247093870414
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "m": {
+    "count": 479,
+    "overall_rate": 0.006726299973319478,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 313,
+     "rate": 0.14653558052434457,
+     "enrich_overall": 21.78546617093977,
+     "enrich_token_final": 5.51300814968414
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "K": {
+    "count": 427,
+    "overall_rate": 0.0059960962183870925,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": 0.0
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "T": {
+    "count": 395,
+    "overall_rate": 0.005546740061505624,
+    "line_initial": {
+     "count": 5,
+     "rate": 0.0023408239700374533,
+     "enrich_overall": 0.4220179680462713,
+     "enrich_token_initial": 0.1899968789013733
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": 0.0
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": 0.0
+    }
+   },
+   "f": {
+    "count": 175,
+    "overall_rate": 0.0024574164829455295,
+    "line_initial": {
+     "count": 16,
+     "rate": 0.00749063670411985,
+     "enrich_overall": 3.0481754949170683,
+     "enrich_token_initial": 2.5750165234633178
+    },
+    "line_final": {
+     "count": 1,
+     "rate": 0.00046816479400749064,
+     "enrich_overall": 0.19051096843231677,
+     "enrich_token_final": 1.1725521669341894
+    },
+    "paragraph_initial": {
+     "count": 5,
+     "rate": 0.032679738562091505,
+     "enrich_overall": 13.2984126984127,
+     "enrich_line_initial": 4.362745098039216
+    }
+   },
+   "P": {
+    "count": 97,
+    "overall_rate": 0.0013621108505469507,
+    "line_initial": {
+     "count": 2,
+     "rate": 0.0009363295880149813,
+     "enrich_overall": 0.6874107108382563,
+     "enrich_token_initial": 0.2735955056179775
+    },
+    "line_final": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_final": NaN
+    },
+    "paragraph_initial": {
+     "count": 1,
+     "rate": 0.006535947712418301,
+     "enrich_overall": 4.7983963344788085,
+     "enrich_line_initial": 6.980392156862745
+    }
+   },
+   "g": {
+    "count": 66,
+    "overall_rate": 0.0009267970735680283,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 51,
+     "rate": 0.023876404494382022,
+     "enrich_overall": 25.76227868573374,
+     "enrich_token_final": 6.64446227929374
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "n": {
+    "count": 63,
+    "overall_rate": 0.0008846699338603906,
+    "line_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_token_initial": 0.0
+    },
+    "line_final": {
+     "count": 22,
+     "rate": 0.010299625468164793,
+     "enrich_overall": 11.64233695975269,
+     "enrich_token_final": 2.9124682856107285
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": NaN
+    }
+   },
+   "?": {
+    "count": 60,
+    "overall_rate": 0.000842542794152753,
+    "line_initial": {
+     "count": 3,
+     "rate": 0.0014044943820224719,
+     "enrich_overall": 1.6669709737827714,
+     "enrich_token_initial": 1.8941227312013829
+    },
+    "line_final": {
+     "count": 5,
+     "rate": 0.0023408239700374533,
+     "enrich_overall": 2.7782849563046192,
+     "enrich_token_final": 1.9542536115569826
+    },
+    "paragraph_initial": {
+     "count": 0,
+     "rate": 0.0,
+     "enrich_overall": 0.0,
+     "enrich_line_initial": 0.0
+    }
+   }
+  }
+ },
+ "strongest": [
+  {
+   "glyph": "g",
+   "position": "line_final",
+   "baseline": "enrich_token_final",
+   "enrichment": 6.64446227929374,
+   "count": 51,
+   "enrich_overall": 25.76227868573374,
+   "ci": {
+    "point": 6.64446227929374,
+    "lo": 5.555625997332136,
+    "hi": 7.479545451311573,
+    "sd": 0.5016683872433065
+   }
+  },
+  {
+   "glyph": "p",
+   "position": "line_initial",
+   "baseline": "enrich_token_initial",
+   "enrichment": 5.823963152676801,
+   "count": 193,
+   "enrich_overall": 8.98674295921997,
+   "ci": {
+    "point": 5.823963152676801,
+    "lo": 5.199108768622642,
+    "hi": 6.2969058252815175,
+    "sd": 0.3059393933326027
+   }
+  },
+  {
+   "glyph": "m",
+   "position": "line_final",
+   "baseline": "enrich_token_final",
+   "enrichment": 5.51300814968414,
+   "count": 313,
+   "enrich_overall": 21.78546617093977,
+   "ci": {
+    "point": 5.51300814968414,
+    "lo": 4.274116047976036,
+    "hi": 6.615776932064405,
+    "sd": 0.5770880685226024
+   }
+  },
+  {
+   "glyph": "k",
+   "position": "paragraph_initial",
+   "baseline": "enrich_line_initial",
+   "enrichment": 5.33048128342246,
+   "count": 21,
+   "enrich_overall": 2.2275144333029475,
+   "ci": {
+    "point": 5.33048128342246,
+    "lo": 3.1624902159309958,
+    "hi": 8.649010154013904,
+    "sd": 1.449795885299349
+   }
+  },
+  {
+   "glyph": "C",
+   "position": "line_initial",
+   "baseline": "enrich_token_initial",
+   "enrichment": 0.24397690959694876,
+   "count": 81,
+   "enrich_overall": 0.5374115378165353,
+   "ci": {
+    "point": 0.24397690959694876,
+    "lo": 0.1404545733986707,
+    "hi": 0.3213672789519985,
+    "sd": 0.04515443519018611
+   }
+  },
+  {
+   "glyph": "p",
+   "position": "paragraph_initial",
+   "baseline": "enrich_line_initial",
+   "enrichment": 3.54444783094585,
+   "count": 49,
+   "enrich_overall": 31.853041589075108,
+   "ci": {
+    "point": 3.54444783094585,
+    "lo": 2.6896838358886974,
+    "hi": 5.250771337579618,
+    "sd": 0.75526734991677
+   }
+  }
+ ]
+}

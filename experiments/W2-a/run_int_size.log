@@ -1,0 +1,5 @@
+{'pub_B_tokens': 17060, 'pub_C_tokens': 16381, 'pub_C_lines': 2038, 'pub_A_lines': 1966, 'canon_all_tokens': 19432, 'canon_P_tokens': 17532}
+
+real	6m10.461s
+user	0m0.171s
+sys	0m0.359s

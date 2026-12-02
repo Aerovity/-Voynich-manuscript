@@ -1,0 +1,38 @@
+{
+ "provenance": {
+  "split": "fit",
+  "seed": 408,
+  "git_commit": "6577b25b4d6a72852e132facd087b5669c31f3a6",
+  "data_hashes": {
+   "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+   "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+  },
+  "n_pages": 111,
+  "n_tokens": 19432,
+  "n_bifolios": 25,
+  "n_quires": 13
+ },
+ "published": {
+  "h1": 3.98,
+  "h2": 2.69,
+  "order_share": 0.0079,
+  "edge_coupling_bits": 0.197,
+  "hapax_share": 0.697,
+  "internality_uncertain": 0.494,
+  "internality_certain": 0.029
+ },
+ "published_sizes": {
+  "corpus_b_tokens": 34175,
+  "corpus_c_tokens": 32747,
+  "corpus_a_lines": 3880
+ },
+ "rows": {},
+ "sizes": {
+  "pub_B_tokens": 17060,
+  "pub_C_tokens": 16381,
+  "pub_C_lines": 2038,
+  "pub_A_lines": 1966,
+  "canon_all_tokens": 19432,
+  "canon_P_tokens": 17532
+ }
+}
