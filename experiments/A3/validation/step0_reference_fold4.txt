@@ -1,0 +1,2 @@
+fixed L* {'L_star': 'old_french-novowel', 'G': -0.2659927466303369, 'null_max': -0.3645387150288091, 'null_excess': 0.09854596839847218, 'language_specificity': 0.702454103264559}
+free  L* {'L_star': 'old_french-novowel', 'G': -0.2659927466303369, 'null_excess': 0.09854596839847218, 'language_specificity': 0.702454103264559}

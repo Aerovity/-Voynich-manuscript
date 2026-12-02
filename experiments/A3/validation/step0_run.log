@@ -1,0 +1,96 @@
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-7TBEcDLMYmFhTM0U1fZC3T
+✓ Created objects.
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\occitan.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\greek.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\greek.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\english.spaced.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\english.spaced-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\english.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\english.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\arabic.spaced.o3.npz
+├── ✓ Uploaded PythonPackage:voynich
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\arabic.nospace.o3.npz
+└── ✓ Created Function invoke.
+[modal-client] 2026-12-02T05:15:52+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.04, time_since_heartbeat_success=65.04, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:16:05+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.33, time_since_heartbeat_success=63.33, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:16:06+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.15, time_since_heartbeat_success=64.15, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:16:06+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.30, time_since_heartbeat_success=64.30, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:16:10+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.57, time_since_heartbeat_success=67.57, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:16:24+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.69, time_since_heartbeat_success=65.69, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:16:37+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.19, time_since_heartbeat_success=65.19, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:16:52+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.09, time_since_heartbeat_success=63.09, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:16:57+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.91, time_since_heartbeat_success=129.96, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:17:12+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.53, time_since_heartbeat_success=129.68, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:17:12+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.55, time_since_heartbeat_success=130.54, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:17:13+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.50, time_since_heartbeat_success=66.50, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:17:27+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.42, time_since_heartbeat_success=65.42, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:17:28+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.25, time_since_heartbeat_success=66.25, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:17:32+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=66.73, time_since_heartbeat_success=133.25, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:17:42+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.99, time_since_heartbeat_success=130.18, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:17:54+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=62.46, time_since_heartbeat_success=125.54, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:18:16+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.10, time_since_heartbeat_success=193.78, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:18:18+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.50, time_since_heartbeat_success=131.86, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:18:27+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.20, time_since_heartbeat_success=63.20, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:18:32+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.25, time_since_heartbeat_success=130.67, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:18:37+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.42, time_since_heartbeat_success=198.67, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:18:46+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=63.34, time_since_heartbeat_success=63.34, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:18:47+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=64.30, time_since_heartbeat_success=64.30, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:19:24+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.82, time_since_heartbeat_success=197.68, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:19:37+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=65.55, time_since_heartbeat_success=65.55, error=ConnectionError('Deadline exceeded'))
+[modal-client] 2026-12-02T05:19:39+0000 Modal Client → Modal Worker Heartbeat attempt failed (attempt_dur=67.31, time_since_heartbeat_success=197.97, error=ConnectionError('Deadline exceeded'))
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-7TBEcDLMYmFhTM0U1fZC3T
+{"job_id": "A3-val-step0-001", "returned": 12, "none": 0}

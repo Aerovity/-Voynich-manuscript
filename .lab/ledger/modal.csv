@@ -6,3 +6,4 @@ A3-screen(5 jobs),A3,none,100,0.361895,2.013243,2026-12-02T04:03Z,2026-12-02T04:
 A4-search(2 jobs),A4,none,30,0.06,0.056197,2026-12-02T04:42Z,2026-12-02T04:50Z,auto(<$3),experiments/A4-search/accept_table.json
 A3-stability(folds 1-4),A3,none,100,1.2,1.375407,2026-12-02T04:45Z,2026-12-02T05:07Z,PI,experiments/A3/results/run_manifest_stability.json
 A4b(controls+manuscript),A4b,none,50,0.35,0.414111,2026-12-02T04:53Z,2026-12-02T05:09Z,PI,experiments/A4b/results/run_manifest.json
+A3-val(step0+validation),A3,none,100,0.28,0.300101,2026-12-02T05:14Z,2026-12-02T05:35Z,PI,experiments/A3/validation/result.json
