@@ -5,3 +5,4 @@ timestamp,wave,event,weekly_pct,fable_pct,delta_weekly,delta_fable,note
 2026-12-02T02:51Z,W2/A1/A2,mid-wave,15,4,2,3,"W1-e, W2-u committed; six workers in flight; Fable bar moves about as fast as all-models, keep PI turns short"
 2026-12-02T04:14Z,A3/A4/A5,mid-wave,17,6,4,5,"A3-run, A4-run, A5-dev in flight; cap 42 all-models, 30 Fable"
 2026-12-02T05:13Z,A3/A4b,wave-boundary,18,7,5,6,"A4b killed, A3 stability done; A3-val and A5-dev in flight; PI context 70 percent"
+2026-12-02T06:52Z,A5/A6,wave-boundary,19,8,6,7,"A3, A4b, A5 killed; A6-dev partial, P-hard in flight; PI context 91 percent (compaction imminent)"

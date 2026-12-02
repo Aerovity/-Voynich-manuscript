@@ -38,7 +38,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 | Task | Agent id | Expecting |
 |---|---|---|
 | A6-dev: word-internal cipher, PLANTS ONLY. Reported partial at 06:40Z; its local batch (74 jobs) may still be running; resume once more to finalise tables, rule, failing tests. Findings: order-3 model not identifiable for position tables, order-4 reads variants a/b/c in most cases; plants far from the manuscript (distance 22-63, two glyphs per letter). | aabddb92deb26d776 | `experiments/A6-dev/results.md`, `tables.md` |
-| P-hard: power of A4b and A5 on Naibbe-type plants as hard as the manuscript (hapax 0.716), PLANTS ONLY | (cryptanalyst dispatched 06:50Z; id in the task list) | `experiments/P-hard/results.md` |
+| P-hard: power of A4b and A5 on Naibbe-type plants as hard as the manuscript (hapax 0.716), PLANTS ONLY | ae5d25bc7c231529d | `experiments/P-hard/results.md` |
 
 ## Verdicts so far (origin/main ecc8df4)
 
@@ -50,7 +50,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 - Method lessons now standard: token-order-preserving null in every decoder prereg; split-half key agreement on any candidate; power stated by decode accuracy; controls run before the manuscript.
 - Tools built: `voynich.solvers.classes` (language-free class induction), `voynich.solvers.robust` (class-start search), `voynich.solvers.twopart`, `voynich.units.split2`.
 
-Budget: usage 05:13Z all-models 18, Fable 7 (cap 42 / 30). Modal about 5.2 USD of 100 (ledger `.lab/ledger/modal.csv`).
+Budget: usage 06:52Z all-models 19, Fable 8 (cap 42 / 30). Modal about 5.2 USD of 100 (ledger `.lab/ledger/modal.csv`).
 
 Workers often hit the 40-turn cap without reporting: check what is on disk, then resume the same agent with SendMessage and a narrowed, write-first instruction.
 
