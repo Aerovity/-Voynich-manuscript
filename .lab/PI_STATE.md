@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 04:16Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 04:41Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -37,20 +37,23 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| A3-run Modal screening grid (PI approval up to 25 USD, logged 03:59Z; solves take about 0.6 s, so cost should be near 5 USD) | a4386823ee716d2b5 | `experiments/A3/results/screen_fold0.jsonl`, `run_manifest.json` |
-| A4-run two-part token cipher on the manuscript, prereg/A4.yaml at 79d42be (PI approval up to 10 USD, logged 04:09Z) | ad45f6ddf62cde690 | `experiments/A4/results/table.jsonl`, `verdict.json`, `summary.md` |
-| A5-dev language-free homophone merging, plants and nulls only (NO manuscript) | ae7bfd45f94c75ae6 | `experiments/A5-dev/results.md`, `src/voynich/solvers/classes.py` |
+| A3-stability: top-20 schemes, folds 1-4, manuscript + 10 nulls, Modal (approval up to 5 USD, logged 04:40Z) | a4386823ee716d2b5 (resumed A3-run worker) | `experiments/A3/results/screen_fold{1..4}.jsonl`, `experiments/A3/analysis_stability/report.md` |
+| A3-acc: plant decode accuracy for passing schemes (plants only) | a27dbeff5e7a828d8 | `experiments/A3-acc/accuracy.json`, `summary.md` |
+| A4-search: robust search for the two-part solver (plants only) | a84425186f85040b3 | `experiments/A4-search/results.md`, `src/voynich/solvers/robust.py` |
+| A5-dev: language-free homophone merging (plants only) | ae7bfd45f94c75ae6 | `experiments/A5-dev/results.md`, `src/voynich/solvers/classes.py` |
 
-Done since the last update: A4-dev committed 2292aab (two-part solver reads Naibbe plants blind at 0.95 to 0.97; true readings D = J - J_ngram -0.45..-0.59, everything else +0.09..+1.63; join=page is essential; 32 restarts). A3-analysis committed 11837db.
-Usage 04:14Z: all-models 17, Fable 6. Modal ledger still 0.000543 USD (A3 and A4 costs not folded in yet).
+State at 04:41Z (origin/main fcb27e8):
+- A3 fold 0 done (24,840 solves, 2.01 USD). Rule: 6 of 72 manuscript schemes pass (all "drop-lm-spaced" with a vowel-less model); nulls 0 or 1. PI note logged BEFORE stability: these are not readings (G below 0 in 5 of 6, 1.06 to 1.58 bits per unit worse than the unit n-gram) and the Naibbe plants pass the same schemes with the same numbers although those keys cannot decode Naibbe. Follow the prereg anyway: stability, plant accuracy, at most 5 to validation; then report "passes the screen but is not a reading" unless validation plus red-team say otherwise.
+- A4 (prereg/A4.yaml): no_power, manuscript NOT run (6 of 8 plants; 0 of 8 at Currier A/B size; 0 of 73 negative controls pass). Search fragility is the bottleneck. Next: A4-search result, then prereg/A4b.yaml, then the manuscript.
+- Modal spend: about 2.17 USD. Usage 04:14Z: all-models 17, Fable 6.
 
 Workers often hit the 40-turn cap without reporting: check what is on disk, then resume the same agent with SendMessage and a narrowed, write-first instruction.
 
 ## Next steps, in order
 
-1. A3: when A3-run returns, check run_manifest.json counts and Modal cost (fold into .lab/ledger/modal.csv, log MODAL). Run `experiments/A3/analyze.py` on the real table, log the verdict; note which plant families are within reach (A3 uses one solver line per manuscript line, which A4-dev showed can make the search fail). Stability folds 1-4 for the top-20 only if anything passes; at most 5 schemes to validation.
-2. A4: when A4-run returns, check the control pass counts (power), the rule script, the cost; verify that the chosen runs were picked by training objective; log the verdict. A passing cell goes to validation (at most 5 cells, 3 calls each), then red-team (high effort) + replicator.
-3. A5: when A5-dev returns, read purity / letter accuracy and the separating statistic; write prereg/A5.yaml, commit, dispatch the manuscript run (class induction, dialect-tied, then mono substitution of the class sequence against the 13 models).
-4. A6 joint segmentation + key only if A3 plants show families out of reach; A7 nomenclator / fractionation; A8 cribs on survivors.
+1. A3: when stability and accuracy return: fold stability cost into the Modal ledger; for stable schemes (4 of 5 folds) run the validation step of the prereg (at most 5 schemes; key refitted on all fit, 8 restarts x 3 seeds, scored on validation, nulls regenerated with the validation skeleton, bootstrap interval of null_excess). Report A3 with the power table by token accuracy. Anything that "shows life" by the letter of the rule goes to red-team with the PI note above.
+2. A4b: when A4-search returns with a search that reads 8 of 8 full-size and at least 3 of 4 scope-size plants: write prereg/A4b.yaml (same cells and rule as A4, new search, same controls), commit, dispatch on Modal.
+3. A5: when A5-dev returns: prereg/A5.yaml (class induction on the manuscript, dialect-tied; then mono substitution of the class sequence against the 13 models), commit, dispatch.
+4. A6 joint segmentation + key; A7 nomenclator / fractionation; A8 cribs on survivors.
 5. If a key survives review: keys/<id>.json, translate.py, decoded text of every page.
 6. Keep QUEUE.md, REGISTRY.md, RESULTS.md, docs/ATTACK_PLAN.md current; update this file at each wave boundary.

@@ -25,7 +25,9 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | W2-h3 | W2 | cryptanalyst | Naibbe-cipher plants + cipher description | done |
 | A3-prep | A3 | cryptanalyst | Scheme options, vowel-less models, grid inputs, cell list (`prereg/A3.yaml`) | done: 1,080 cells, 23 texts |
 | A3-analysis | A3 | statistician | Blind rule script for the grid (`experiments/A3/analyze.py`) | done |
-| A3-run | A3 | modal-runner | Unit scheme x language grid on Modal (PI approval up to 25 USD) | running |
+| A3-run | A3 | modal-runner | Unit scheme x language grid on Modal | done: 24,840 solves, 2.01 USD; fold 0: 6 of 72 manuscript schemes pass the screen (PI: not readings) |
+| A3-stability | A3 | modal-runner | Top-20 schemes on folds 1-4 (pre-registered stability rule) | running |
+| A3-acc | A3 | cryptanalyst | Plant decode accuracy of passing schemes (power statement) | running |
 | A4-dev | A4 | cryptanalyst | Two-part token solver, developed on plants and nulls only | done: reads Naibbe plants blind, 0.95 to 0.97 of letters |
 | A4-run | A4 | modal-runner | Two-part token cipher (`prereg/A4.yaml`): controls first | done: no_power (6 of 8 plants; search misses shorter texts); manuscript NOT run |
 | A4-search | A4 | cryptanalyst | Robust search for the two-part solver, plants and nulls only | running |
