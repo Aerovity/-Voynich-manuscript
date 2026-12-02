@@ -1,0 +1,76 @@
+{
+ "language": "english",
+ "task": "W1-c1",
+ "script": "scripts/fetch_corpora_west.py",
+ "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+ "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+ "outputs": {
+  "norm.txt": {
+   "sha256": "083a0993b97526df738a3704ab80f1a5fc5bfe8187ecf18600f766ab78f2920a",
+   "tokens": 248772,
+   "characters": 1114014,
+   "lines": 15961
+  },
+  "norm_novowel.txt": {
+   "sha256": "4b2d5c74ff9a8d28efef22391c6d555fe9336107fea5c1f72c48d9cac91acb56"
+  },
+  "norm_medical.txt": {
+   "sha256": "083a0993b97526df738a3704ab80f1a5fc5bfe8187ecf18600f766ab78f2920a",
+   "tokens": 248772,
+   "characters": 1114014,
+   "lines": 15961
+  },
+  "norm_medical_novowel.txt": {
+   "sha256": "4b2d5c74ff9a8d28efef22391c6d555fe9336107fea5c1f72c48d9cac91acb56"
+  }
+ },
+ "char_inventory_norm_txt": {
+  "a": 85787,
+  "b": 18621,
+  "c": 30320,
+  "d": 46755,
+  "e": 139475,
+  "f": 28048,
+  "g": 22027,
+  "h": 61822,
+  "i": 77124,
+  "k": 8827,
+  "l": 50672,
+  "m": 27441,
+  "n": 75491,
+  "o": 86155,
+  "p": 23688,
+  "q": 1078,
+  "r": 70113,
+  "s": 79572,
+  "t": 96835,
+  "u": 42133,
+  "w": 20815,
+  "x": 2092,
+  "y": 18717,
+  "z": 406
+ },
+ "sources": [
+  {
+   "id": "en_culpeper",
+   "status": "ok",
+   "file": "raw/en_culpeper.txt",
+   "licence": "Public domain in the USA; Project Gutenberg License (header/footer stripped)",
+   "author": "Nicholas Culpeper",
+   "title": "Culpeper's Complete Herbal",
+   "century": "17th (control only)",
+   "genre": "herbal",
+   "medical": true,
+   "dialect": null,
+   "in_norm_txt": true,
+   "tokens": 248772,
+   "characters": 1114014,
+   "lines": 15961,
+   "sha256": "b1d4d61325acab1a09f443568d63f80fefc7a596fb480defe349cef10803aa4b",
+   "raw_bytes": 1511399,
+   "url": "https://gutenberg.pglaf.org/4/9/5/1/49513/49513-0.txt",
+   "landing": "https://www.gutenberg.org/ebooks/49513",
+   "fetched": "2026-12-02T02:05:59Z"
+  }
+ ]
+}

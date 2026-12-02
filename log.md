@@ -142,3 +142,9 @@ Budget re-split of the 29 points: infrastructure done or running about 4; wiring
 **2026-12-02 02:18Z · RETURN · W1-g follow-up.** Worker reported: suite 392 passed, 0 failed; `locked_audit_clean` now scans Python files only under leaves, solvers, stats, harness, units and experiments, skipping `experiments/W1-*/`; obsolete scaffold test replaced by `test_load_pages_built`. Beyond its authorisation it also changed the last assertion of `test_verify_emits_one_json_line` to accept a boolean (the old text expected the "not implementable" message); accepted by the PI, since the check is now implemented. Verify line for W1-g: `locked_audit_clean: true`. Cost over both runs: 94,322 tokens, 36 tool uses.
 
 **2026-12-02 02:18Z · VERIFY · W1-c1, W1-c2, W1-d, W1-g accepted.** PI checks: `load_pages` gives fit 111 pages and 19,432 tokens, validation 50 pages and 8,563 tokens, no folio in both; `load_pages("locked")` raises; the locked blob and the processed page files are git-ignored; the key file exists outside the repo. Language-model retraining on all nine corpora is running in the background (47 model files so far). Staged 39 files; no corpus text, key or page data among them.
+
+**2026-12-02 02:18Z · COMMIT · 4d04727: W1 complete (corpora scripts, n-gram models, split, attack plan).**
+
+**2026-12-02 02:18Z · PUSH · origin/main at 4d04727.**
+
+**2026-12-02 02:18Z · ERROR · commit 4d04727 message overstated what was committed.** The message says the corpora SOURCE.json files are committed; they were still git-ignored. Fixed in `.gitignore` (corpus text stays ignored, each `data/corpora/<lang>/SOURCE.json` is now tracked); they go into the next commit.

@@ -1,0 +1,67 @@
+{
+ "language": "catalan",
+ "task": "W1-c1",
+ "script": "scripts/fetch_corpora_west.py",
+ "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+ "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+ "outputs": {},
+ "char_inventory_norm_txt": {},
+ "sources": [
+  {
+   "id": "ca_desclot",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Bernat Desclot",
+   "title": "Crònica",
+   "century": "13th"
+  },
+  {
+   "id": "ca_muntaner",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Ramon Muntaner",
+   "title": "Crònica (ed. Lanz 1844)",
+   "century": "14th"
+  },
+  {
+   "id": "ca_llull_amic",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Ramon Llull",
+   "title": "Llibre d'Amic e Amat",
+   "century": "13th"
+  },
+  {
+   "id": "ca_llull_besties",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Ramon Llull",
+   "title": "Llibre de les bèsties",
+   "century": "13th"
+  },
+  {
+   "id": "ca_llull_alquimia",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "attrib. Ramon Llull",
+   "title": "L'Art de la Alquimia",
+   "century": "14th-15th (pseudo-Llull)"
+  },
+  {
+   "id": "ca_metge_griselda",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Bernat Metge",
+   "title": "Història de Valter e de la pacient Griselda",
+   "century": "14th"
+  },
+  {
+   "id": "ca_tirant",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Joanot Martorell, Martí Joan de Galba",
+   "title": "Tirant lo Blanch (ed. 1905)",
+   "century": "15th"
+  }
+ ]
+}

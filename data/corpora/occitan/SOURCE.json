@@ -1,0 +1,68 @@
+{
+ "language": "occitan",
+ "task": "W1-c1",
+ "script": "scripts/fetch_corpora_west.py",
+ "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+ "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+ "outputs": {
+  "norm.txt": {
+   "sha256": "1b0de4ebb026dd74475e6f30c609bbbd687fbfdf26ffdd0562cec0eccaf99aae",
+   "tokens": 78826,
+   "characters": 321004,
+   "lines": 10733
+  },
+  "norm_novowel.txt": {
+   "sha256": "1be5476b495c8b4fb30fd7f019d93b6858e28bca55d0c5fbb8e9f0113ead2a12"
+  }
+ },
+ "char_inventory_norm_txt": {
+  "a": 39015,
+  "b": 4934,
+  "c": 10338,
+  "d": 9866,
+  "e": 44300,
+  "f": 3466,
+  "g": 4354,
+  "h": 3402,
+  "i": 18990,
+  "k": 6,
+  "l": 19681,
+  "m": 10021,
+  "n": 21800,
+  "o": 22712,
+  "p": 7099,
+  "q": 3787,
+  "r": 25234,
+  "s": 30444,
+  "t": 19954,
+  "u": 15027,
+  "w": 72,
+  "x": 96,
+  "y": 57,
+  "z": 6349
+ },
+ "sources": [
+  {
+   "id": "oc_chanson_croisade",
+   "status": "ok",
+   "file": "raw/oc_chanson_croisade.jsonl.gz",
+   "licence": "Wikisource page text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); underlying edition public domain",
+   "author": "Guilhem de Tudela and anonymous continuator",
+   "title": "La Chanson de la croisade albigeoise (ed. P. Meyer 1875)",
+   "century": "13th",
+   "genre": "verse chronicle",
+   "medical": false,
+   "dialect": null,
+   "in_norm_txt": true,
+   "tokens": 78826,
+   "characters": 321004,
+   "lines": 10733,
+   "sha256": "21514f9d485a9a5d2a3f1131effe695dd8bfe236b6427440e2650c16c3a4ad19",
+   "raw_bytes": 281891,
+   "url": "https://fr.wikisource.org/wiki/La_Chanson_de_la_croisade_contre_les_albigeois/Chanson",
+   "pages_fetched": 1,
+   "pages_missing": [],
+   "fetched": "2026-12-02T02:06:22Z"
+  }
+ ]
+}

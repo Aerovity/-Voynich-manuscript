@@ -1,0 +1,42 @@
+{
+ "language": "ar",
+ "folder": "arabic",
+ "generated": "2026-12-02T02:11:13+00:00",
+ "script": "scripts/fetch_corpora_other.py",
+ "normaliser": "voynich.lm.normalise_nonlatin.normalise(text, lang)",
+ "alphabet": "DHSTVXZabcdefghjklmnpqrstvwxyz",
+ "alphabet_size": 30,
+ "alphabet_observed": "DHSTVXZabcdefghjklmnpqrstvwxyz",
+ "alphabet_novowel": null,
+ "total_tokens": 703654,
+ "total_characters": 3806326,
+ "lines": 39378,
+ "medical_tokens": 703654,
+ "medical_share": 1.0,
+ "norm_sha256": "a5ec71f09cd8d903648672a8be2cf724975d699454de6faa32765904c51a44bd",
+ "norm_novowel_sha256": null,
+ "norm_novowel_tokens": null,
+ "sources": [
+  "OpenITI 0450AH repository on GitHub"
+ ],
+ "selection": "Whole Qanun (OpenITI 'completed' cleaned version); mARkdown header, page and milestone tags removed; '~~' continuation lines joined. No norm_novowel.txt: consonantal script (harakat stripped).",
+ "files": [
+  {
+   "id": "OpenITI/0428IbnSina.QanunFiTibb.Shamela0010706-ara1",
+   "url": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed",
+   "metadata_url": "https://raw.githubusercontent.com/OpenITI/0450AH/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.yml",
+   "metadata_sha256": "b740ee7b11c115f14182ee6d1ca25bcc899b584875aff0f5f148d47e909afacd",
+   "licence": "OpenITI: no LICENSE in the GitHub repo; OpenITI corpus releases are distributed for research under CC BY-NC-SA 4.0 (not re-verified in this task); source edition digitised by al-Maktaba al-Shamela",
+   "author": "Ibn Sina (Avicenna), d. 428 AH / 1037 CE",
+   "title": "al-Qanun fi al-tibb",
+   "date": "c. 1025 CE",
+   "century": "11th c.",
+   "genre": "medicine (incl. materia medica, book II)",
+   "medical": true,
+   "astrological": false,
+   "sha256": "a843a44f24b786911edb6b4993fdec4b8fb6d68403ea84f047d69a7e2f1df15b",
+   "tokens": 703654,
+   "characters": 3806326
+  }
+ ]
+}

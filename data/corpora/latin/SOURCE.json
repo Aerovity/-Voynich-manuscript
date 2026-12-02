@@ -1,0 +1,275 @@
+{
+ "language": "latin",
+ "task": "W1-c1",
+ "script": "scripts/fetch_corpora_west.py",
+ "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+ "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+ "outputs": {
+  "norm.txt": {
+   "sha256": "95494d2847791f19e3d76e383cc4f4908878c2ae97eb623c3c5cc43cab6b117e",
+   "tokens": 745347,
+   "characters": 4272825,
+   "lines": 83230
+  },
+  "norm_novowel.txt": {
+   "sha256": "1c6943a4146d2f17adccdc9e03a31eb38929e03211694f1d68fe034066e13ee5"
+  },
+  "norm_medical.txt": {
+   "sha256": "6292141287db18c84f983bedb741610c96d93d7fa8742f88855abe8c7a539766",
+   "tokens": 311735,
+   "characters": 1801327,
+   "lines": 48568
+  },
+  "norm_medical_novowel.txt": {
+   "sha256": "9526a2fc47e0e758599cea160a2f852922bdd76cd0cc73c3d178f21b97418c70"
+  }
+ },
+ "char_inventory_norm_txt": {
+  "a": 361105,
+  "b": 53957,
+  "c": 168229,
+  "d": 139601,
+  "e": 483672,
+  "f": 41771,
+  "g": 40851,
+  "h": 32090,
+  "i": 498355,
+  "k": 87,
+  "l": 129022,
+  "m": 226812,
+  "n": 289569,
+  "o": 242016,
+  "p": 119281,
+  "q": 70462,
+  "r": 258159,
+  "s": 319517,
+  "t": 370279,
+  "u": 404137,
+  "x": 19537,
+  "y": 3844,
+  "z": 472
+ },
+ "sources": [
+  {
+   "id": "la_pliny_nh_12_32",
+   "status": "ok",
+   "file": "raw/la_pliny_nh_12_32.conllu.gz",
+   "licence": "CC BY-SA 4.0 (PerseusDL canonical-latinLit README)",
+   "author": "Plinius Maior",
+   "title": "Naturalis Historia, libri XII-XXXII (botany, medicinal plants, materia medica)",
+   "century": "1st (copied and used throughout the middle ages)",
+   "genre": "natural history / materia medica",
+   "medical": true,
+   "dialect": null,
+   "in_norm_txt": true,
+   "tokens": 209241,
+   "characters": 1233018,
+   "lines": 39721,
+   "sha256": "d63ae8df1d6dccef382e144db5c706bc99e80996d1430a8a854428fc59dccf82",
+   "raw_bytes": 2963857,
+   "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml",
+   "files": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml"
+   ],
+   "fetched": "2026-12-02T02:13:12Z",
+   "books_found": [
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32"
+   ]
+  },
+  {
+   "id": "la_celsus_de_medicina",
+   "status": "ok",
+   "file": "raw/la_celsus_de_medicina.conllu.gz",
+   "licence": "CC BY-SA 4.0 (PerseusDL canonical-latinLit README)",
+   "author": "A. Cornelius Celsus",
+   "title": "De medicina (Perseus; books deduplicated across the 3 files)",
+   "century": "1st (rediscovered 15th)",
+   "genre": "medicine",
+   "medical": true,
+   "dialect": null,
+   "in_norm_txt": true,
+   "tokens": 102494,
+   "characters": 568309,
+   "lines": 8847,
+   "sha256": "ed927154e6819b7cd6881433e4e83dd9e0f5f3f9ab0c5ec83a4f0e5a55ce405c",
+   "raw_bytes": 820353,
+   "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0836/phi002/phi0836.phi002.perseus-lat4.xml",
+   "files": [
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0836/phi002/phi0836.phi002.perseus-lat4.xml",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0836/phi002/phi0836.phi002.perseus-lat5.xml",
+    "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0836/phi002/phi0836.phi002.perseus-lat6.xml"
+   ],
+   "fetched": "2026-12-02T02:13:17Z",
+   "books_found": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "id": "la_macer_floridus",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Odo Magdunensis (Macer Floridus)",
+   "title": "De viribus herbarum",
+   "century": "11th"
+  },
+  {
+   "id": "la_isidore_etym_med",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Isidorus Hispalensis",
+   "title": "Etymologiae IV (De medicina) and XVII (De rebus rusticis: plants)",
+   "century": "7th (medieval school text)"
+  },
+  {
+   "id": "la_isidore_etym_rest",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Isidorus Hispalensis",
+   "title": "Etymologiae (other books)",
+   "century": "7th (medieval school text)"
+  },
+  {
+   "id": "la_albertus_de_animalibus",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Albertus Magnus",
+   "title": "De animalibus",
+   "century": "13th"
+  },
+  {
+   "id": "la_legenda_aurea",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Iacobus de Voragine",
+   "title": "Legenda aurea",
+   "century": "13th"
+  },
+  {
+   "id": "la_gesta_romanorum",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "anonymous",
+   "title": "Gesta Romanorum (ed. Oesterley)",
+   "century": "14th"
+  },
+  {
+   "id": "la_petrarca_familiares",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Francesco Petrarca",
+   "title": "Epistolae familiares",
+   "century": "14th"
+  },
+  {
+   "id": "la_boccaccio_genealogiae",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Giovanni Boccaccio",
+   "title": "De genealogiis deorum gentilium",
+   "century": "14th"
+  },
+  {
+   "id": "la_boccaccio_casibus",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Giovanni Boccaccio",
+   "title": "De casibus virorum illustrium",
+   "century": "14th"
+  },
+  {
+   "id": "la_boccaccio_mulieribus",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Giovanni Boccaccio",
+   "title": "De mulieribus claris",
+   "century": "14th"
+  },
+  {
+   "id": "la_boccaccio_epistolae",
+   "status": "not_fetched",
+   "reason": "offline",
+   "author": "Giovanni Boccaccio",
+   "title": "Epistolae",
+   "century": "14th"
+  },
+  {
+   "id": "la_ud_ittb",
+   "status": "ok",
+   "file": "raw/la_ud_ittb.conllu.gz",
+   "licence": "CC BY-NC-SA 3.0",
+   "author": "Thomas de Aquino",
+   "title": "UD Latin-ITTB (Summa contra gentiles, Scriptum super Sententiis)",
+   "century": "13th",
+   "genre": "scholastic theology",
+   "medical": false,
+   "dialect": null,
+   "in_norm_txt": true,
+   "tokens": 386964,
+   "characters": 2204065,
+   "lines": 31576,
+   "sha256": "d5757180b4f37b788909ace3c490b0c6b9352be7defbc91369861feeec71a693",
+   "raw_bytes": 5845446,
+   "url": "https://github.com/UniversalDependencies/UD_Latin-ITTB",
+   "files": [
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-ITTB/master/la_ittb-ud-train.conllu",
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-ITTB/master/la_ittb-ud-dev.conllu",
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-ITTB/master/la_ittb-ud-test.conllu"
+   ],
+   "licence_detail": "CC BY-NC-SA 3.0",
+   "fetched": "2026-12-02T02:12:48Z"
+  },
+  {
+   "id": "la_ud_udante",
+   "status": "ok",
+   "file": "raw/la_ud_udante.conllu.gz",
+   "licence": "CC BY-NC-SA 3.0",
+   "author": "Dante Alighieri",
+   "title": "UD Latin-UDante (Latin works)",
+   "century": "14th",
+   "genre": "letters, treatises",
+   "medical": false,
+   "dialect": null,
+   "in_norm_txt": true,
+   "tokens": 46648,
+   "characters": 267433,
+   "lines": 3086,
+   "sha256": "b1ce7572202d065d11bae051e180a88a594de06f0058efa0612f333344b9db62",
+   "raw_bytes": 834589,
+   "url": "https://github.com/UniversalDependencies/UD_Latin-UDante",
+   "files": [
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-UDante/master/la_udante-ud-train.conllu",
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-UDante/master/la_udante-ud-dev.conllu",
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-UDante/master/la_udante-ud-test.conllu"
+   ],
+   "licence_detail": "CC BY-NC-SA 3.0",
+   "fetched": "2026-12-02T02:12:58Z"
+  }
+ ]
+}

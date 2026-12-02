@@ -1,0 +1,94 @@
+{
+ "language": "old_french",
+ "task": "W1-c1",
+ "script": "scripts/fetch_corpora_west.py",
+ "normaliser": "src/voynich/lm/normalise.py (normalise_lines)",
+ "notes": "tokens = whitespace tokens in norm output; characters = letters excluding spaces/newlines; sha256 of raw file as stored (Wikisource raw = gzipped JSONL of parse API responses).",
+ "outputs": {
+  "norm.txt": {
+   "sha256": "6b623e552438e2f2402747991fbc02305ec1dc923e949e37a23104860f06f98a",
+   "tokens": 205906,
+   "characters": 836509,
+   "lines": 23361
+  },
+  "norm_novowel.txt": {
+   "sha256": "746a13e08c41a4aae0a9c6f9a36b67326a5744bef5566d5867d3e08d65fab07f"
+  }
+ },
+ "char_inventory_norm_txt": {
+  "a": 60512,
+  "b": 6345,
+  "c": 23439,
+  "d": 22775,
+  "e": 146478,
+  "f": 9963,
+  "g": 7941,
+  "h": 7443,
+  "i": 77224,
+  "k": 1035,
+  "l": 49177,
+  "m": 21846,
+  "n": 62001,
+  "o": 45659,
+  "p": 17375,
+  "q": 11881,
+  "r": 57725,
+  "s": 71860,
+  "t": 66387,
+  "u": 60323,
+  "w": 244,
+  "x": 1453,
+  "y": 606,
+  "z": 6817
+ },
+ "sources": [
+  {
+   "id": "fro_ud_profiterole",
+   "status": "ok",
+   "file": "raw/fro_ud_profiterole.conllu.gz",
+   "licence": "CC BY-NC-SA 3.0",
+   "author": "various",
+   "title": "UD Old_French-PROFITEROLE (from SRCMF / BFM texts)",
+   "century": "9th-13th (mostly 12th-13th)",
+   "genre": "mixed: epic, romance, hagiography, chronicle",
+   "medical": false,
+   "dialect": null,
+   "in_norm_txt": true,
+   "tokens": 196557,
+   "characters": 800147,
+   "lines": 21958,
+   "sha256": "2a161c3f39b125e2547de77c80255a3482ed462552c02a71230283d7e27c6c86",
+   "raw_bytes": 2938719,
+   "url": "https://github.com/UniversalDependencies/UD_Old_French-PROFITEROLE",
+   "files": [
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-train.conllu",
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-dev.conllu",
+    "https://raw.githubusercontent.com/UniversalDependencies/UD_Old_French-PROFITEROLE/master/fro_profiterole-ud-test.conllu"
+   ],
+   "licence_detail": "CC BY-NC-SA 3.0",
+   "fetched": "2026-12-02T02:06:05Z"
+  },
+  {
+   "id": "fro_aucassin",
+   "status": "ok",
+   "file": "raw/fro_aucassin.jsonl.gz",
+   "licence": "Wikisource page text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); underlying edition public domain",
+   "author": "anonymous",
+   "title": "Aucassin et Nicolette (ed. M. Roques)",
+   "century": "13th",
+   "genre": "chantefable",
+   "medical": false,
+   "dialect": null,
+   "in_norm_txt": true,
+   "tokens": 9349,
+   "characters": 36362,
+   "lines": 1403,
+   "sha256": "9e08f2fceff2a3841d70e47add9775fa3277f90523eaa50492e2b85f6d2ae638",
+   "raw_bytes": 26220,
+   "url": "https://fr.wikisource.org/wiki/Aucassin_et_Nicolette_%28Mario_Roques%29/Aucassin_et_Nicolette",
+   "pages_fetched": 1,
+   "pages_missing": [],
+   "fetched": "2026-12-02T02:06:09Z"
+  }
+ ]
+}
