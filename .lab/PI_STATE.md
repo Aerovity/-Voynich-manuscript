@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 08:40Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 09:25Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -37,7 +37,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| A4c-dev round 2: split-half key agreement (kappa) under configs A and o4, plants in all candidate languages, size cuts. Round 1 (committed fe75d3b): only kappa separates true partial keys (Italian plants 0.75-0.87, nulls <= 0.50, wrong language <= 0.56; Latin fails on halves). PLANTS AND NULLS ONLY; Modal up to 6 USD | ae2cb47a85c621ca9 | `experiments/A4c-dev/results2.md`: one config, one threshold, margins, power per language and size |
+| A4c-run: prereg/A4c.yaml (16c4042). Fresh controls first (3 new plants seed 410; 5 new nulls x 13 models x 2 cells), power.json, THEN 26 manuscript cells. Statistic: fold-pair key agreement K (experiments/A4c-dev/foldpair.py), pass if K > 0.575. Dev calibration: nulls <= 0.354, wrong language <= 0.392, true latin/italian/german/greek/old_french/italian_nv 0.758-0.886. Modal up to 6 USD | ae2cb47a85c621ca9 | `experiments/A4c/{power.json,verdict.json,summary.md,table.jsonl}` |
 
 A6-dev is finished and committed (9327d1b): solver `voynich.solvers.wordint` validated on plants only (spaced order-4 reads 10 of 12; order-3 not identifiable); manuscript NOT run (decision in log.md 06:58Z).
 
@@ -60,7 +60,10 @@ Workers often hit the 40-turn cap without reporting: check what is on disk, then
 
 ## Next steps, in order
 
-1. A4c-dev round 2 returns (`experiments/A4c-dev/results2.md`): check the kappa tables, the chosen config and threshold, margins, power per language and size. If at least Italian-type plants pass on both folds with a clear margin and no null or wrong-language run passes: write `prereg/A4c.yaml` (pipeline pinned by SHA-256 of hard2.py, robust.py, classes.py; statistic = split-half kappa of the chosen config; threshold; cells = 13 models x scope (all / A / B, only sizes with power) x line edges, folds 0 and 1; controls rerun first; manuscript-derived nulls incl. token-Markov through every model; state that A4b manuscript D values are known but no manuscript kappa has been computed). Commit, then dispatch the run (resume ae2cb47a85c621ca9). Anything passing goes to validation (key fitted on fit, second key fitted independently on validation pages: agreement), then red-team (high effort) and replicator.
-2. If round 2 gives no usable rule: Naibbe type at manuscript difficulty is "not testable with these tools" in the report.
-3. Final report: no key found unless A4c shows life; excluded families with limits (A1, A3 fixed-unit families, A4b/A5 easy-regime Naibbe, A7 word codes for 4 languages); open: Naibbe type at manuscript difficulty, one-token-one-Latin-word, Currier B for A4b, lists or reordered text; what would be needed next (A8). Update README.md, REPORT.md, RESULTS.md, REGISTRY.md, QUEUE.md; final push.
+1. A4c-run returns: check power.json (fresh plants and nulls) was judged before the manuscript batch; check the 26 K values; recompute K for 2 cells from the stored keys with foldpair.key_kappa. Log, RESULTS.md, REGISTRY.md (H1-VH), QUEUE.md, ledger, commit, push.
+   - No cell passes and controls hold: Naibbe type killed at manuscript difficulty for latin, italian, german, greek, old_french, vowel-less italian, whole text as one system. Then the final report (step 3).
+   - A cell passes: confirmation per prereg (dev split, inner split seed 409; validation call 1 of 3), then red-team (high effort) and replicator; no decoded text before review.
+   - no_power: state it; consider one more calibration round only if the failure is narrow.
+2. Open after A4c whatever happens: Currier A or B alone (no power at 40-56 pages), hebrew / arabic / vowel-less latin, one-token-one-Latin-word (A8 deferred), lists or reordered text.
+3. Final report: update README.md, REPORT.md, RESULTS.md, REGISTRY.md, QUEUE.md, docs/ATTACK_PLAN.md; final push.
 4. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
