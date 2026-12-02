@@ -1,0 +1,59 @@
+# Pre-registration A1: is Currier B the Currier A system under a different glyph key?
+# Written by the PI on 2026-12-02 before any A-to-B mapping was computed.
+id: A1
+kind: decoder            # the "language" is Currier A itself; no natural language is involved
+hypothesis: >
+  The two dialects are one writing system under two keys: there is a one-to-one relabelling of
+  glyphs that turns Currier B text into text with Currier A's statistics.
+data:
+  tokenisation: prereg/TOKENISATION.yaml
+  loci: paragraph only
+  glyph_view: composite (primary), atomic (secondary, reported)
+  stream: glyphs of each line in order, with the token boundary kept as a fixed symbol that always maps to itself
+  A_fit: Currier A pages of the fit split        # trains the A model
+  B_fit: Currier B pages of the fit split        # the key is searched here
+  A_val: Currier A pages of the validation split
+  B_val: Currier B pages of the validation split # the key is scored here
+  pages with no Currier label are not used
+seed: 408
+model: >
+  voynich.lm.ngram.CharNgramLM, order 4, modified Kneser-Ney, trained on A_fit lines. The same
+  class and order trained on B_fit gives the reference H_self.
+key_space: one-to-one maps (permutations) of the glyph inventory; the boundary symbol is fixed. Glyphs of B absent from A map to unused glyph labels, one-to-one.
+solver: >
+  Swap-based simulated annealing maximising the A-model log-likelihood of mapped B_fit; 50 restarts,
+  half started from the identity and half from frequency-rank matching; the best fit-likelihood key
+  is the result. Fixed before running: 20,000 proposed swaps per restart, geometric cooling 1.0 -> 0.01.
+metrics:
+  H_id:   bits per glyph of B_val under the A model, identity map
+  H_perm: bits per glyph of B_val under the A model after the fitted key
+  H_self: bits per glyph of B_val under the B_fit model
+  closure: (H_id - H_perm) / (H_id - H_self)       # share of the A-B gap removed by the key
+  key_change: number of glyphs moved by the key and the share of B glyph occurrences they carry
+  ci: 95 percent interval by bootstrap over B_val bifolios (500 resamples; the key is not refitted)
+  reverse: the same with roles of A and B exchanged (reported; the decision uses B onto A)
+controls:
+  plant: >
+    Split A_fit by bifolio into two halves (seed 408). Relabel half 2 and A_val with a random
+    permutation; solve half 2 onto a model of half 1; score on relabelled A_val. Repeated for 10
+    random permutations. Required: at least 90 percent of glyph occurrences mapped correctly and
+    closure at least 0.9 in at least 9 of 10; otherwise the attack has no power and is reported so.
+  shuffled: B_fit with glyphs shuffled within each line (token boundaries left in place), solved and scored the same way on B_val; 10 shuffles
+  unrelated_source: >
+    Latin (data/corpora/latin/norm.txt) relabelled with random glyph labels and cut to the size of
+    B_fit / B_val, mapped onto the A model: the closure an unrelated system reaches.
+  related_not_substituted: >
+    Italian mapped onto a Latin character model of the same order and training size as A_fit:
+    the closure two related systems reach when no substitution separates them.
+  overfit: closure on B_fit versus closure on B_val
+decision:
+  shows_life: >
+    plant passes AND the key moves at least 3 glyphs carrying at least 5 percent of B glyph
+    occurrences AND closure on B_val >= 0.50 with the lower CI bound > 0.30 AND closure exceeds each
+    of the shuffled, unrelated_source and related_not_substituted controls by at least 0.20.
+  killed: plant passes AND (the key is the identity up to glyphs carrying under 5 percent, OR closure < 0.20)
+  weakened_or_indeterminate: anything in between; plant failure = "no power"
+flexibility: log2(q!) bits for the key (q = glyph inventory size); the total gain (H_id - H_perm) x glyphs in B_val must exceed it to count
+follow_up_only_if_closure_at_least_0.20: the same test on grouped units (chunk level), under a new pre-registration
+validation_calls: planned 1, maximum 3, each logged in experiments/A1/result.json
+locked_uses: 0
