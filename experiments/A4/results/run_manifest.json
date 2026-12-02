@@ -1,0 +1,75 @@
+{
+ "prereg": "prereg/A4.yaml",
+ "git_commit": "8434fad9fe3808a0ef85679a74a5adb0e63d8eb8",
+ "rows": 97,
+ "jobs": [
+  {
+   "job_id": "A4-controls-b01",
+   "status": "done",
+   "n_inputs": 349,
+   "est_usd": 0.122303,
+   "actual_usd": 0.131796,
+   "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+   "wall_clock_s": 181.232,
+   "containers_used": 50,
+   "error": null
+  },
+  {
+   "job_id": "A4-controls-m01",
+   "status": "done",
+   "n_inputs": 9,
+   "est_usd": 0.008753,
+   "actual_usd": 0.004873,
+   "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+   "wall_clock_s": 53.231,
+   "containers_used": 8,
+   "error": null
+  },
+  {
+   "job_id": "A4-diag-d01",
+   "status": "done",
+   "n_inputs": 33,
+   "est_usd": 0.03343,
+   "actual_usd": 0.019936,
+   "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+   "wall_clock_s": 61.429,
+   "containers_used": 32,
+   "error": null
+  },
+  {
+   "job_id": "A4-smoke-001",
+   "status": "failed",
+   "n_inputs": 2,
+   "est_usd": 0.0057,
+   "actual_usd": 0.00018,
+   "actual_basis": "UPPER BOUND: per-container seconds unknown; wall-clock x max_containers x rates",
+   "wall_clock_s": 5.12,
+   "containers_used": null,
+   "error": "UnicodeEncodeError: 'charmap' codec can't encode character '\\u2713' in position 0: character maps to <undefined>"
+  },
+  {
+   "job_id": "A4-smoke-002",
+   "status": "failed",
+   "n_inputs": 2,
+   "est_usd": 0.0057,
+   "actual_usd": 0.000362,
+   "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+   "wall_clock_s": 12.979,
+   "containers_used": 2,
+   "error": "smoke failed: RuntimeError: pyproject.toml not found above /root/voynich"
+  },
+  {
+   "job_id": "A4-smoke-003",
+   "status": "done",
+   "n_inputs": 2,
+   "est_usd": 0.0057,
+   "actual_usd": 0.000629,
+   "actual_basis": "measured per-container span (module import -> last output) + scaledown_window 5s + 5s boot allowance, x rates (no 1.3 factor)",
+   "wall_clock_s": 23.223,
+   "containers_used": 2,
+   "error": null
+  }
+ ],
+ "task_cost_usd": 0.1578,
+ "collected": "2026-12-02T04:24:15Z"
+}

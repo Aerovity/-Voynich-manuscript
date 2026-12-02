@@ -1,0 +1,115 @@
+{
+ "prereg": "prereg/A4.yaml",
+ "rule": {
+  "D_upper_lt": -0.15,
+  "nativeness_le": 1.15,
+  "acc_min": 0.9
+ },
+ "git_commit": "8434fad9fe3808a0ef85679a74a5adb0e63d8eb8",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "split_seed": 408,
+ "solver_seeds": [
+  408,
+  409,
+  410,
+  411
+ ],
+ "written": "2026-12-02T04:24:34Z",
+ "plant_full": {
+  "n": 8,
+  "pass_with_acc": 6,
+  "pass_rule_only": 6,
+  "D": [
+   -0.6,
+   0.111
+  ],
+  "nativeness": [
+   1.032,
+   1.227
+  ],
+  "acc": [
+   0.146,
+   0.976
+  ]
+ },
+ "wrong_language": {
+  "n": 8,
+  "pass": 0,
+  "D": [
+   0.073,
+   0.247
+  ],
+  "nativeness": [
+   1.177,
+   1.278
+  ]
+ },
+ "null": {
+  "n": 65,
+  "pass": 0,
+  "D": [
+   -0.078,
+   0.497
+  ],
+  "nativeness": [
+   1.008,
+   1.33
+  ]
+ },
+ "controls_complete": true,
+ "full_scope_power": false,
+ "plant_scope_A": {
+  "n": 4,
+  "pass": 0,
+  "D": [
+   -0.047,
+   0.161
+  ],
+  "nativeness": [
+   1.231,
+   1.277
+  ],
+  "acc": [
+   0.034,
+   0.079
+  ]
+ },
+ "scope_A_power": false,
+ "plant_scope_B": {
+  "n": 4,
+  "pass": 0,
+  "D": [
+   -0.004,
+   0.093
+  ],
+  "nativeness": [
+   1.201,
+   1.275
+  ],
+  "acc": [
+   0.038,
+   0.095
+  ]
+ },
+ "scope_B_power": false,
+ "scope_all_power": false,
+ "diag_plant_allloci_NOT_PREREG": {
+  "n": 8,
+  "pass_with_acc": 8,
+  "D": [
+   -0.588,
+   -0.448
+  ],
+  "nativeness": [
+   1.03,
+   1.093
+  ],
+  "acc": [
+   0.949,
+   0.976
+  ]
+ }
+}

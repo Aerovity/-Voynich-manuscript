@@ -1,0 +1,13 @@
+{
+  "job_id": "A4-smoke-001",
+  "hypothesis_id": "A4",
+  "fn": "voynich.modal_jobs.a4_twopart:run_one",
+  "git_commit": "8434fad9fe3808a0ef85679a74a5adb0e63d8eb8",
+  "meta": {
+    "seed": 408,
+    "purpose": "A4 smoke, 1 restart, 40 pages"
+  },
+  "n_inputs": 2,
+  "finished": "2026-12-02T04:14:10Z",
+  "outputs": []
+}

@@ -1,3 +1,4 @@
 job_id,hypothesis_id,gpu,containers,est_usd,actual_usd,start,end,approved_by,result_path
 W0-hello,W0,none,1,0.0002,0.0002,2026-12-02T01:58Z,2026-12-02T01:59Z,PI,src/voynich/modal_jobs/hello.py
 W1-f-smoke,W1-f,none,2,0.001294,0.000343,2026-12-02T01:58Z,2026-12-02T01:59Z,auto(<$3),experiments/W1-f/modal/W1-f-smoke/results.json
+A4-controls(6 jobs),A4,none,50,0.181586,0.157776,2026-12-02T04:12Z,2026-12-02T04:25Z,PI,experiments/A4/results/run_manifest.json

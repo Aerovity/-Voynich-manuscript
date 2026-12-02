@@ -368,3 +368,20 @@ Step 1 is development on plants and nulls only (A5-dev): Naibbe plants, a plant 
 **2026-12-02 04:11Z · DISPATCH · A5-dev: class-induction solver on plants and nulls** Worker: cryptanalyst (Opus, medium). Owns src/voynich/solvers/classes.py, tests/test_classes.py, experiments/A5-dev/. No manuscript pages. Local compute under 5 minutes per run, Modal only if needed and under 3 USD.
 
 **2026-12-02 04:13Z · USAGE · reading 04:14Z** Weekly all-models 17 percent (baseline 13, cap 42, wind-down 38). Fable 6 percent (cap 30). PI context 43 percent of the window.
+
+**2026-12-02 04:25Z · RETURN · A4-run: controls fail the power check, manuscript NOT run** Agent ad45f6ddf62cde690: 101,355 tokens, 33 tool calls, 14 min. Report received.
+Controls at the pre-registered settings (paragraph loci only, 4 runs of 8 restarts, key chosen by training objective):
+full Naibbe plants 6 of 8 pass (0.95 to 0.98 of held-out letters right, D -0.60 to -0.50, nativeness 1.03 to 1.10); both folds of plant_naibbe_latin fail (D +0.07 / +0.11, accuracy 0.15 to 0.19, 0 of 64 restarts found the key).
+Wrong language 0 of 8 pass (D +0.07 to +0.25). Nulls 0 of 65 pass (D -0.08 to +0.50, nativeness 1.01 to 1.33).
+Scope-size plants: Currier A size 0 of 4, Currier B size 0 of 4 (accuracy 0.03 to 0.10).
+Power rule needs 7 of 8: got 6. Verdict by the prereg: no_power; all three scopes "not tested". The worker stopped; no manuscript page was solved.
+Diagnostic outside the prereg (kept out of the decision): the same code on all loci of the plants passes 8 of 8. So about 10 percent less text is enough to make the search miss the Latin plant.
+Deviations: worker wrote a wrapper pipeline() in src/voynich/modal_jobs/a4_twopart.py repeating run_pipeline's steps (split seed fixed at 408, solver seed varied, vowel-less models loadable); identical numbers to run_pipeline at seed 408. A stub pyproject.toml is written inside the Modal container only.
+Cost: 0.158 USD.
+
+**2026-12-02 04:25Z · VERIFY · A4 no_power accepted; search robustness is the bottleneck** PI checks: experiments/A4/results/runs holds only null and plant runs (260 null, 128 plant files), no manuscript run; table.jsonl 97 rows; power.json matches the report (plant_full 6 of 8, wrong language 0 of 8, nulls 0 of 65); Modal job files sum to 0.1578 USD.
+Reading: the rule itself is safe (no false pass in 73 control runs), the two-part model is right for the plants, but the annealing search is fragile: it misses a plant when the text is 10 percent shorter and fails on every plant cut to Currier A or B size. A key that exists would be missed, so running the manuscript under this design would prove nothing.
+One more point: the closest null now has D -0.08 (A4-dev: +0.09), still far from passing with nativeness and the interval rule, but the margin is smaller than in development.
+Decision: A4 is reported as no_power, manuscript not tested. Next: make the search robust on plants only (task A4-search), then a new pre-registration (A4b) before any manuscript run. Nothing in prereg/A4.yaml is changed after the fact.
+
+**2026-12-02 04:25Z · MODAL · A4 controls: 0.158 USD** Jobs A4-smoke-001..003, A4-controls-m01, A4-controls-b01, A4-diag-d01: actual 0.1578 USD in total (estimates 0.18). Folded into .lab/ledger/modal.csv as one row.
