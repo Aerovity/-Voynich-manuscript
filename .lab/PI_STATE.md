@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 10:00Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 10:15Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -38,7 +38,8 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 | Task | Agent id | Expecting |
 |---|---|---|
 | A4d-dev: power of the A4c pipeline (config o4, statistic K = fold-pair key agreement, `experiments/A4c-dev/foldpair.py`) at about 80 pages and on a matched plant written with TWO keys (one per half of the pages). PLANTS AND NULLS ONLY. If there is power at dialect size on the dev split, the PI pre-registers A4d (Currier A alone, B alone, pages from load_pages("dev"); counts as validation call 1 for that leaf) | ae2cb47a85c621ca9 (resumed) | `experiments/A4d-dev/results.md` |
-| A6c-dev: word-internal cipher with manuscript-like tokens (one glyph per letter with position tables; vowel-less with 1-2 glyph codes), existing `voynich.solvers.wordint` solver, decision by fold-pair key agreement K. PLANTS AND NULLS ONLY, ONE round; stop if plants are not read | a66cf41c104fa5ea5 | `experiments/A6c-dev/results.md` |
+
+A6c-dev is DONE (e171c30): NO POWER (glyph-Markov nulls reach K 0.86-0.95, wrong language 0.91-0.98; true 0.39-1.00); no manuscript run; one-token-one-word under a word-internal cipher stays open, A8 not started for the same reason.
 
 A4c is DONE (5b83575): killed. Fresh plants K 0.721-0.831, fresh nulls <= 0.286, manuscript 26 cells -0.074 to 0.225, threshold 0.575. Within reach: latin, italian, german, greek, old_french, vowel-less italian; whole text only.
 
@@ -63,7 +64,7 @@ Workers often hit the 40-turn cap without reporting: check what is on disk, then
 ## Next steps, in order
 
 1. A4d-dev returns: if plants at about 80 pages are read and K separates (same threshold logic: midpoint between highest null/wrong and lowest true), write prereg/A4d.yaml: Currier A pages alone and Currier B pages alone from the dev split (state that this uses validation pages as training material = validation call 1 of 3; fresh controls first; 13 models x 2 dialects x line edges). If no power at that size: Currier A / B alone stays "not testable". The two-key plant result goes into the limits of A4c either way (does the whole-text test still see a text written with two keys?).
-2. A6c-dev returns: if a config reads the manuscript-like word-internal plants and K separates them from glyph-Markov nulls and wrong language: write prereg/A6c.yaml (unit schemes x spaced order-4 models, fresh controls first), run. Otherwise: one-token-one-Latin-word stays open, stated as not testable with these tools. ONE round only.
+2. (A6c-dev done: no power, recorded in RESULTS.md and log.md 10:08Z.)
 3. Then the final report: README.md, REPORT.md (what was tested, with power; what is excluded; what is open; what would be needed next), RESULTS.md, REGISTRY.md, QUEUE.md, docs/ATTACK_PLAN.md; final push. Tell the user plainly: no key found.
 4. Anything that passes a pre-registered rule: confirmation per its prereg, red-team (high effort), replicator; no decoded text before review.
 5. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.
