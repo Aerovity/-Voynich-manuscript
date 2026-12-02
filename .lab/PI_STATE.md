@@ -37,7 +37,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| A3-val: validation step for the 3 stable A3 schemes (bpe64/bpe16/bpe32, drop-lm-spaced, edges keep); call 1 of at most 3; approval up to 2 USD logged 05:11Z | a4386823ee716d2b5 (resumed) | `experiments/A3/validation/result.json`, `summary.md` |
+| R-A3: red-team review (high effort) of the 3 A3 schemes that met the validation rule by the letter (null_excess 0.12-0.17 with interval above 0; G negative). PI position: not readings. No locked pages. | (new red-team agent, id in the task list) | `reviews/A3.md` |
 | A5-run: class-structure test, prereg/A5.yaml at 8c05d12, step 1 only, controls first (approval up to 3 USD logged 05:15Z) | ae7bfd45f94c75ae6 (resumed A5-dev worker) | `experiments/A5/{table.jsonl,power.json,verdict.json,summary.md}` |
 
 State at 05:12Z (origin/main 608722e):
@@ -49,7 +49,7 @@ Workers often hit the 40-turn cap without reporting: check what is on disk, then
 
 ## Next steps, in order
 
-1. A3-val returns: verify (dry-run check, one validation call, numbers), log verdict for A3 limited to homophonic / nomenclator / verbose families; REGISTRY + RESULTS.
+1. R-A3 returns: read reviews/A3.md; set the A3 registry status accordingly (expected: killed for homophonic / nomenclator / verbose families with fixed units, the 3 passes recorded as artefacts of a rule that lacked an absolute criterion); RESULTS + REGISTRY. Only if the red-team upholds a candidate: replicator, then PI decision on the locked test.
 2. A5-run returns: verify power and the rule; if a cell passes step 1, the PI runs step 2 (letters against 13 models) per prereg/A5.yaml; otherwise verdict killed for Naibbe-type homophonic ciphers in any language.
 3. Next new attack (design after A5): three-part / syllable model (token = onset + middle + coda, parts map to 0-2 letters), i.e. joint segmentation with multi-letter values; nomenclator with second key.
 4. Anything that shows life: red-team (high effort) + replicator. If a key survives: keys/<id>.json, translate.py, decoded text of every page.

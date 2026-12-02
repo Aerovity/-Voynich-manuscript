@@ -27,7 +27,8 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | A3-analysis | A3 | statistician | Blind rule script for the grid (`experiments/A3/analyze.py`) | done |
 | A3-run | A3 | modal-runner | Unit scheme x language grid on Modal | done: 24,840 solves, 2.01 USD; fold 0: 6 of 72 manuscript schemes pass the screen (PI: not readings) |
 | A3-stability | A3 | modal-runner | Top-20 schemes on folds 1-4 (pre-registered stability rule) | done: 3 schemes stable |
-| A3-val | A3 | modal-runner | Validation step for the 3 stable schemes (call 1 of at most 3) | todo |
+| A3-val | A3 | modal-runner | Validation step for the 3 stable schemes (call 1 of at most 3) | done: all 3 meet the rule by the letter (null_excess 0.12 to 0.17), G negative |
+| R-A3 | A3 | red-team | Adversarial review of the 3 A3 candidates (no locked pages) | running |
 | A3-acc | A3 | cryptanalyst | Plant decode accuracy of passing schemes (power statement) | done: homophonic, nomenclator, verbose within reach; Naibbe and slotted passes decode nothing |
 | A4-dev | A4 | cryptanalyst | Two-part token solver, developed on plants and nulls only | done: reads Naibbe plants blind, 0.95 to 0.97 of letters |
 | A4-run | A4 | modal-runner | Two-part token cipher (`prereg/A4.yaml`): controls first | done: no_power (6 of 8 plants; search misses shorter texts); manuscript NOT run |
