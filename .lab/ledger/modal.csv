@@ -9,3 +9,4 @@ A4b(controls+manuscript),A4b,none,50,0.35,0.414111,2026-12-02T04:53Z,2026-12-02T
 A3-val(step0+validation),A3,none,100,0.28,0.300101,2026-12-02T05:14Z,2026-12-02T05:35Z,PI,experiments/A3/validation/result.json
 A5(controls+manuscript),A5,none,40,0.6,0.509981,2026-12-02T05:27Z,2026-12-02T06:05Z,PI,experiments/A5/verdict.json
 P-hard(a4b+a5 on hard plants),P-hard,none,50,0.3,0.21,2026-12-02T07:09Z,2026-12-02T07:25Z,PI,experiments/P-hard/collected.json
+A4c-dev(var+main+tm),A4c,none,100,2.5,2.19,2026-12-02T07:38Z,2026-12-02T08:15Z,PI,experiments/A4c-dev/analysis.json

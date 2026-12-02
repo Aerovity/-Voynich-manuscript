@@ -1,0 +1,36 @@
+{"job": "A4c-dev-smoke-083025", "n": 2}
+✓ Initialized. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-a6UzEefVczP70yGxSMVh5c
+✓ Created objects.
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\old_french.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\latin.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\italian.nospace-novowel.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\hebrew.nospace.o3.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace.o4.npz
+├── ✓ Uploaded C:\Users\House Computer\Desktop\Voynich 
+│   manuscript\data\processed\lm_dense\german.nospace.o3.npz
+├── ✓ Uploaded PythonPackage:voynich
+└── ✓ Created Function invoke.
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zizoubrahmi7/main/ap-a6UzEefVczP70yGxSMVh5c
+{"run_id": "SMOKE__plant_naibbe_hard_latin_m1__latin__f0__s408__A", "seconds_wall": 17.005, "gap_to_ngram": 0.39033456970913605, "text_acc_dev": 0.10414201183431952, "split_half": {"agree": 0.11120996441281139, "chance": 0.08176847853159577, "kappa": 0.032063248965940316, "n_units": 122, "n_occ": 3372}}
+{"run_id": "SMOKE__plant_naibbe_hard_italian_m2_s409__italian__f1__s409__all", "seconds_wall": 2.533, "gap_to_ngram": 1.836830367987921, "text_acc_dev": 0.19700460829493088, "split_half": null}
+{'smoke': 2}

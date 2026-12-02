@@ -1,0 +1,34 @@
+{
+ "job": {
+  "id": "half__null_tokmarkov__latin",
+  "text": "null_tokmarkov",
+  "lang": "latin",
+  "kind": "half",
+  "method": "anneal",
+  "order": 4
+ },
+ "pages_sha256": "8b97fde51155d6e4aec81bf18ec496acf4e4bbf2edb7652e8de85320d98d7741",
+ "n_pages": 111,
+ "lm_spec": {
+  "lang": "latin",
+  "variant": "spaced",
+  "order": 4
+ },
+ "lm_ref_bits": 2.276254642362138,
+ "seed": 408,
+ "git_commit": "2ffd8c3960fe7934ea457fdf2f933d0f0af08f23",
+ "data_hashes": {
+  "ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "split_manifest.assignment": "474d5a353bbdae26ace0af4d00da86029e010f98b1c5d3b8e78d03fa6b9a2423"
+ },
+ "split_half": {
+  "agree": 0.6923680025089044,
+  "chance": 0.10758260624890179,
+  "kappa": 0.6552823828343081,
+  "n_units": 434,
+  "weight_share": 0.9990376868677826,
+  "n_pages_A": 48,
+  "n_pages_B": 63
+ },
+ "wall_seconds": 109.24529504776001
+}
