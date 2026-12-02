@@ -1,0 +1,2 @@
+timestamp,wave,event,weekly_pct,fable_pct,delta_weekly,delta_fable,note
+2026-12-02T01:41:53Z,W0,baseline,13,1,0,0,"launch baseline; cap 42 weekly cumulative across reset 2026-12-06T16:59Z; fable cap 30"

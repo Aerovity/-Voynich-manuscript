@@ -1,0 +1,32 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data: not committed (data/MANIFEST.json records URL, size, SHA-256)
+data/raw/*
+!data/raw/.gitkeep
+data/corpora/*
+!data/corpora/.gitkeep
+data/images/*
+!data/images/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Lab secrets and local usage
+.lab/locked/
+.lab/usage/
+*.key
+
+# Credentials
+.modal.toml
+.env
+
+# Vendored repos keep their content, not their git metadata
+vendor/*/.git
+
+# third-party clones are recorded in vendor/MANIFEST.json, not committed
+vendor/*
+!vendor/.gitkeep
+!vendor/MANIFEST.json

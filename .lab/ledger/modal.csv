@@ -1,0 +1,2 @@
+job_id,hypothesis_id,gpu,containers,est_usd,actual_usd,start,end,approved_by,result_path
+W0-hello,W0,none,1,0.0002,0.0002,2026-12-02T01:58Z,2026-12-02T01:59Z,PI,src/voynich/modal_jobs/hello.py
