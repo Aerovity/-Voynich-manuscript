@@ -1,0 +1,8 @@
+{
+ "variant": "global token shuffle null (100), lag 1, all/composite",
+ "mi": 6.21419348947588,
+ "null_mean": 6.392045508074399,
+ "excess": -0.17785201859851885,
+ "share": -0.01755442374095278,
+ "token_entropy": 10.131464366079259
+}

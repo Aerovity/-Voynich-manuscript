@@ -1,0 +1,7 @@
+all composite 177.7 s, flags: 7
+all atomic 190.4 s, flags: 0
+currier_A composite 174.9 s, flags: 0
+currier_A atomic 113.0 s, flags: 0
+currier_B composite 157.9 s, flags: 6
+currier_B atomic 112.1 s, flags: 0
+wrote C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A2-order\result_manuscript.json

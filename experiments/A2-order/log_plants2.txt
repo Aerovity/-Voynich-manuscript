@@ -1,0 +1,5 @@
+columnar5_latin 110.6 s, flagged: True False
+columnar7_latin 137.1 s, flagged: True False
+columnar5_italian 162.8 s, flagged: True False
+columnar7_italian 181.5 s, flagged: False False
+wrote C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A2-order\result_plants_2.json

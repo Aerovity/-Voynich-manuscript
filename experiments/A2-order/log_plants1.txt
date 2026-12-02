@@ -1,0 +1,5 @@
+mono_latin 97.6 s, flagged: False False
+mono_italian 89.8 s, flagged: False False
+interleave_token 162.1 s, flagged: True True
+interleave_glyph 196.2 s, flagged: True True
+wrote C:\Users\House Computer\Desktop\Voynich manuscript\experiments\A2-order\result_plants_1.json
