@@ -19,6 +19,7 @@
 11. **Write as you go.** You have at most 40 turns. Save each output file as soon as it has content and keep 5 turns in reserve for your report; a worker that reads for 40 turns and writes nothing has produced nothing.
 12. **No real text in code.** Never paste passages of real literary text into code or tests (it has tripped an output filter); build test data programmatically.
 13. **Honesty.** Report failures, skipped steps and doubts plainly. A negative result is a result. If you could not finish, say exactly where you stopped.
+14. **Never kill processes by name.** No `taskkill /IM`, `pkill`, `killall` or `Stop-Process -Name`: other workers share this machine and you would kill their runs. Stop only a process you started, by its own PID; if you cannot, leave it and report it. Give every long run its own time limit inside the script (check the clock in the loop) instead of relying on an outer `timeout`, which does not stop child processes here.
 
 ## What you return
 

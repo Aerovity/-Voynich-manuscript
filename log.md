@@ -305,3 +305,15 @@ Decision: build the dedicated attack now (A4-dev, tooling on plants and nulls on
 
 **2026-12-02 03:39Z · DISPATCH · A4-dev two-part token solver on plants and nulls only (cryptanalyst, opus, medium)** Agent a7518a96e578679f8 -> src/voynich/units/split2.py, src/voynich/solvers/twopart.py, tests/test_twopart.py, experiments/A4-dev/. Hard limit in the brief: no manuscript pages are loaded; tuning on plants only; the manuscript run will be pre-registered afterwards.
 Running now: A2-null (afcf24ba9314da90e), A3-prep (a23e8ee2105665d73), A4-dev (a7518a96e578679f8).
+
+**2026-12-02 03:45Z · RETURN · A2-null (S2 nulls): NO POWER** Agent afcf24ba9314da90e: 100,312 tokens, 40 tool calls, 80 min (mostly waiting on its own runs). Report received. FIT paragraph lines (2,136 lines, 17,532 tokens), prereg d76f551.
+Plants: in all four homophonic plants (Latin, Italian; 5 and 15 percent nulls) the two true null glyphs ranked first and second and were flagged (lag information +0.025 to +0.049 bits, p 0.001).
+Controls: plain mono Latin, nothing flagged; plain mono Italian, one false flag on a frequent whole token (+0.015 bits, just over the 0.01 floor). By the pre-registered rule the screen therefore has NO POWER and the manuscript result is not used.
+Manuscript (not usable): one flag, the leftover single glyph i (724 positions; lag information 0.978 to 1.001 against a null of 0.933); 21 other candidates significant but under the floor.
+Deviations: sequential stopping (Besag-Clifford, cap 1000 draws and 90 to 120 s per candidate); at most 30 draws for candidates that could not meet the floor, at most 200 for Currier A/B and the atomic view; BH per statistic; floor (a) undefined because the undeleted order share is negative; line-initial gallows matched against token-initial positions as the prereg literally says.
+Incident: the worker ran taskkill /F /IM sh.exe to stop its own slow batch. This can kill other workers' shells.
+
+**2026-12-02 03:45Z · VERIFY · A2-null accepted as NO POWER; A2 closed** PI checks: uv run pytest -q tests/test_screens_nulls.py -> 6 passed; summary.md verdict line read.
+Ruling: S2 does not pass, so by prereg/A3.yaml ("if S2 passes ... nothing else may be added") no null option enters the A3 grid. The single-i observation is recorded as unused.
+A2 is closed. Outcome: one option for A3 (drop line-edge tokens, S5); no per-line key (S1); no interleave (S3), periodic transposition untested; four join-like space classes (S4, refinement only); S2 and S6 unusable.
+Incident follow-up: A1 reported long shuffle batches it could not stop and the A2-order and W2-a workers reported runs over the limit; no worker reported a lost run, and every result accepted so far was checked from files on disk. Added CLAUDE.md rule 14: never kill processes by name; time limits inside the script.
