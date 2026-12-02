@@ -37,7 +37,7 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| A6-dev: word-internal cipher (each token = one word, position-dependent tables, homophones, vowel-less), PLANTS ONLY | (cryptanalyst agent dispatched 05:57Z; id in the task list) | `experiments/A6-dev/results.md`, `src/voynich/solvers/wordint.py` |
+| A6-dev: word-internal cipher (each token = one word, position-dependent tables, homophones, vowel-less), PLANTS ONLY | aabddb92deb26d776 | `experiments/A6-dev/results.md`, `src/voynich/solvers/wordint.py` |
 
 ## Verdicts so far (origin/main ecc8df4)
 
