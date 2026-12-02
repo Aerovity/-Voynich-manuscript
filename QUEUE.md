@@ -13,14 +13,15 @@ Status: `todo / running / done / rejected / cut`. Focus since 2026-12-02: decodi
 | W1-e | W1 | cryptanalyst | Cipher-family library, 16 registered families, 228 tests | done (accepted from disk) |
 | W1-f | W1 | modal-runner | Modal gateway with cost guard | done |
 | W1-g | W1 | data-engineer | `data.py`, glyph views, bifolio split, encrypted locked pages | done |
-| W2-a | W2 | statistician | Core statistics, check against published numbers, fit fingerprint | running |
-| W2-u | W2 | cryptanalyst | Unit schemes + scheme table on FIT | running |
-| W2-s | W2 | cryptanalyst | Homophonic solver + power curve on plants | running |
-| A2-line | A2 | statistician | Screens S1 line key, S5 line edges, S6 vertical (`prereg/A2.yaml`) | running |
+| W2-a | W2 | statistician | Core statistics, check against published numbers, fit fingerprint | done |
+| W2-u | W2 | cryptanalyst | Unit schemes + scheme table on FIT | done |
+| W2-s | W2 | cryptanalyst | Homophonic solver + power curve on plants | done (accepted from disk) |
+| A2-line | A2 | statistician | Screens S1 line key, S5 line edges, S6 vertical (`prereg/A2.yaml`) | done: S1 no key, S5 passes, S6 confounded |
 | A2-null | A2 | statistician | Screen S2 nulls | running |
-| A2-order | A2 | statistician | Screens S3 lag structure, S4 space reliability | running |
-| A1 | A1 | cryptanalyst | Currier B as Currier A under a one-to-one glyph key (`prereg/A1.yaml`) | todo (pre-registered, waiting for a free slot) |
-| W2-h | W2 | cryptanalyst | Lean harness: solver on FIT, held-out score vs controls, flexibility charge, matched plants, Modal grid entry | todo (after W2-s, W2-u, W2-a) |
+| A2-order | A2 | statistician | Screens S3 lag structure, S4 space reliability | done: no interleave; columnar untested |
+| A1 | A1 | cryptanalyst | Currier B as Currier A under a one-to-one glyph key (`prereg/A1.yaml`) | done: killed at glyph level |
+| W2-h1 | W2 | cryptanalyst | Held-out scorer (bits per cipher unit), controls, grid entry | done |
+| W2-h2 | W2 | cryptanalyst | Matched plants (4 families x 2 languages) and nulls | running |
 | A3 | A3 | cryptanalyst + modal-runner | Unit scheme x language grid on Modal | todo |
 | A4 | A4 | cryptanalyst + modal-runner | Nomenclator with second key and miscopying | todo |
 | A5 | A5 | cryptanalyst | Fractionation and positional-numeral readings | todo |
