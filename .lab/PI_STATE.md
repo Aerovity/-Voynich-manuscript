@@ -1,6 +1,6 @@
 # PI state — read this first after any context compaction or restart
 
-Last updated: 2026-12-02 06:50Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
+Last updated: 2026-12-02 07:05Z. Overwritten by the PI at each wave boundary; history is in `log.md`.
 
 ## Standing instructions from the user
 
@@ -37,8 +37,10 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 
 | Task | Agent id | Expecting |
 |---|---|---|
-| A6-dev: word-internal cipher, PLANTS ONLY. Reported partial at 06:40Z; its local batch (74 jobs) may still be running; resume once more to finalise tables, rule, failing tests. Findings: order-3 model not identifiable for position tables, order-4 reads variants a/b/c in most cases; plants far from the manuscript (distance 22-63, two glyphs per letter). | aabddb92deb26d776 | `experiments/A6-dev/results.md`, `tables.md` |
 | P-hard: power of A4b and A5 on Naibbe-type plants as hard as the manuscript (hapax 0.716), PLANTS ONLY | ae5d25bc7c231529d | `experiments/P-hard/results.md` |
+| A7: token-order test (`prereg/A7.yaml`, committed 3d51a00), controls and references before the manuscript | ad245d45798034cdd | `experiments/A7/{power.json,verdict.json,summary.md,table.jsonl}` |
+
+A6-dev is finished and committed (9327d1b): solver `voynich.solvers.wordint` validated on plants only (spaced order-4 reads 10 of 12; order-3 not identifiable); manuscript NOT run (decision in log.md 06:58Z).
 
 ## Verdicts so far (origin/main ecc8df4)
 
@@ -50,14 +52,16 @@ A2 closed (S2 no power; only option carried: line_edges). A3-prep committed d4f8
 - Method lessons now standard: token-order-preserving null in every decoder prereg; split-half key agreement on any candidate; power stated by decode accuracy; controls run before the manuscript.
 - Tools built: `voynich.solvers.classes` (language-free class induction), `voynich.solvers.robust` (class-start search), `voynich.solvers.twopart`, `voynich.units.split2`.
 
-Budget: usage 06:52Z all-models 19, Fable 8 (cap 42 / 30). Modal about 5.2 USD of 100 (ledger `.lab/ledger/modal.csv`).
+Budget: usage 07:03Z all-models 19, Fable 8 (cap 42 / 30). Modal about 5.2 USD of 100 (ledger `.lab/ledger/modal.csv`).
 
 Workers often hit the 40-turn cap without reporting: check what is on disk, then resume the same agent with SendMessage and a narrowed, write-first instruction.
 
 ## Next steps, in order
 
-1. A6-dev returns: check plants (round trip, fingerprint distance), decode accuracy, rule and margins, token-Markov null. If at least one variant is within reach at manuscript size: write prereg/A6.yaml (cells = unit tagging x 13 spaced models incl. vowel-less x scope all / A / B; controls first; rule from A6-dev; token-Markov null in the rule), commit, dispatch the Modal run (resume the A6-dev worker or the A4b worker ad45f6ddf62cde690).
-2. A7 (each token a code group) is probably NOT testable: exact words cannot be recovered without the code book, and an alignment of code order with a reference lexicon has enormous freedom; PI view at 06:50Z: state it as a limit in the report instead of spending budget, unless a sharper idea appears. Original idea for the record: Readable only if the code is systematic. Idea: numbers in dictionary order (one-part code): the order of code groups correlates with the alphabetical order of plaintext words; test by monotone alignment of token "numeric" order (slot digits) with a language's alphabetically sorted lexicon, scored on held-out pages with a word n-gram model; plants first.
-3. If A6 and A7 are both negative: write the report honestly: no key found; list of excluded families with their limits; what would be needed next. Update README.md, REPORT.md, RESULTS.md, REGISTRY.md; final push.
+1. A7 returns: check power.json was written before the manuscript numbers, check r_L per language in cell drop, spot-check one reference text and the code of `t_stat`. Log, RESULTS.md, REGISTRY.md, commit, push.
+   - If some candidate language is compatible (r_L >= 1) or indeterminate: develop A8 (lexicon-and-channel decoder: token = word of L through a channel where each letter, by position class, writes a glyph string of length 0 to 2; EM against the lexicon of L with word frequencies, then word bigram; scored on held-out pages against glyph-Markov pseudo-word inventories and wrong languages; plants first: A6-dev plants plus a one-glyph-per-letter and an abbreviation variant). Prereg before any manuscript run.
+   - If every testable language is excluded: the family one-token-one-word of running text is closed (A6, code books, nomenclators included). Then go to step 3.
+2. P-hard returns: verify, fold Modal cost into `.lab/ledger/modal.csv`, state whether A4b / A5 verdicts hold at manuscript-level hapax.
+3. Final report if nothing shows life: no key found; excluded families with limits (A1, A3, A4b, A5, A7); what was not testable (Currier B for A4b; lists or reordered text; code with no system); what would be needed next. Update README.md, REPORT.md, RESULTS.md, REGISTRY.md, QUEUE.md; final push.
 4. Anything that shows life: red-team (high effort) + replicator, split-half key agreement, token-Markov null. If a key survives: keys/<id>.json, translate.py, decoded text of every page.
 5. Usage reading at each wave boundary; stop at 42 percent all-models / 30 Fable / Modal 100 USD and wait for the user.

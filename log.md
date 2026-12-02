@@ -515,3 +515,9 @@ Findings (plants and nulls only, no manuscript page loaded):
 
 **2026-12-02 06:58Z · DECISION · A6 is not run on the manuscript; next is the token-order test A7** Reasons. (1) The plants built are far from the manuscript (two glyphs per letter, distance 22 to 63), the decision rule is fold-0 only and wrong-language runs overlap readings on one of its two numbers: a manuscript negative would carry little weight. (2) A lossless letter-by-letter word-internal cipher with one glyph per letter cannot produce the manuscript's low conditional glyph entropy (about 2 bits against 3.2 to 3.5 for the candidate languages); this is the classical argument and holds for position tables too, because mixing tables can only raise the entropy seen without the position. (3) Every word-internal cipher that keeps word identity makes the token sequence a word sequence of the language. That can be tested for all such ciphers at once, without a solver: compare how much token ORDER helps prediction in the manuscript against real texts of the candidate languages at the same size (prereg/A7.yaml, next). If the manuscript is language-like there, a lexicon-and-channel decoder (A8) is the follow-up; if not, the whole family "one token = one word of running text" is excluded, A6 included.
 A6 status in the registry: tool built and validated on plants; manuscript not tested.
+
+**2026-12-02 06:59Z · DISPATCH · A7 token-order test (statistician, Opus medium)** prereg/A7.yaml committed before any evaluation (hash in git log, commit after 9327d1b). Worker writes src/voynich/modal_jobs/a7_order.py, experiments/A7/. Controls and references are run and the power conditions judged before the manuscript value is read.
+
+**2026-12-02 07:01Z · PUSH · origin main 61fd8d8** A6-dev (9327d1b), prereg A7 (3d51a00), docs (61fd8d8) pushed.
+
+**2026-12-02 07:01Z · USAGE · all-models 19, Fable 8 (07:03Z)** Unchanged since 06:52Z. Caps 42 / 30. Modal about 5 USD of 100.
