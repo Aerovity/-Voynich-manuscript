@@ -198,6 +198,62 @@ def stage_final(group, lang, top=3):
           round(rec["collision_share"], 4), "line recovery", round(rec["true_key_line_recovery"], 4))
 
 
+# ---- collision-free rebuild (follow-up) -------------------------------------------------------------------
+
+def stage_refix(group, lang):
+    """Rebuild the final plant with the already-chosen draw, using the collision-free inventory (no new search).
+    Shaping parameters are re-drawn from the original inventory (same RNG stream, identical params); the key is
+    drawn from the same key seed over the collision-free inventory, n_glyphs clamped to its size."""
+    gi, li = GROUPS.index(group), LANGS.index(lang)
+    fp = EXP / f"final_{group}_{lang}.json"
+    old = rjson(fp)
+    bp = EXP / f"before_fix_{group}_{lang}.json"
+    if not bp.exists():
+        wjson(bp, old)
+    else:
+        old = rjson(bp)
+    c = corpus(lang)
+    fit = load_pages("fit")
+    inv = [g for g, _ in P.glyph_inventory(fit, 20)]
+    cf, dropped = P.collision_free_inventory(inv)
+    d = old["draw"]
+    draw = P.sample_params(group, np.random.default_rng([SEED, gi, li, d, 0]), inv, c["alphabet"],
+                           c["letter_freqs"], c["vocab"])
+    assert draw["params"] == old["params"], "parameter re-draw mismatch"
+    draw["n_glyphs"] = min(draw["n_glyphs"], len(cf))
+    fam, key = P.make_key(draw, np.random.default_rng([SEED, gi, li, d, 1]), cf, c["alphabet"], c["vocab"])
+    counts = P.skeleton_counts(fit)
+    enc = P.encode_on_skeleton(fam, key, c["words"], counts, np.random.default_rng([SEED, gi, li, d, 3]))
+    sc = score(enc["eva"], 50)
+    name = f"plant_{group}_{lang}"
+    pages = P.fill_skeleton(fit, enc["eva"], name)
+    pp = PLANT_DIR / f"{name}.pages.json"
+    pp.write_bytes(pages_to_json(pages))
+    seen = [[P.eva_to_cipher_token(t) for t in l] for l in enc["eva"]]
+    dec = fam.decode(seen, key)
+    rt = fam.recoverable(enc["plain"], key)
+    kp = PLANT_DIR / f"{name}.key.json"
+    wjson(kp, {"name": name, "family": draw["family"], "language": lang, "key": key.to_dict(),
+               "glyph_view": "composite", "composite_to_eva": P.COMPOSITE_TO_EVA, "inventory": cf,
+               "inventory_dropped": dropped,
+               "plaintext_source": {k: c[k] for k in ("path", "sha256", "line_range_1based")},
+               "plaintext_words_used": [0, enc["next"]], "plain_lines": enc["plain"], "cipher_lines": enc["cipher"]})
+    rec = {"name": name, "group": group, "family": draw["family"], "language": lang, "draw": d,
+           "n_glyphs": draw["n_glyphs"], "inventory": "collision_free", "inventory_dropped": dropped,
+           "params": draw["params"], "key_bits": float(fam.key_bits(key)), "seed": [SEED, gi, li, d],
+           "tokens": sum(len(l) for l in enc["eva"]), "fit_tokens": sum(counts), "plain_words": enc["next"],
+           "ratio": enc["ratio"], "collision_share": P.collision_share(enc["cipher"], enc["eva"]),
+           "true_key_line_recovery": sum(a == b for a, b in zip(dec, rt)) / max(1, len(dec)),
+           "decodable": bool(fam.decodable(key)), "lossy": bool(fam.lossy(key)),
+           "pages_path": str(pp.relative_to(ROOT)), "pages_sha256": sha256(pp),
+           "key_path": str(kp.relative_to(ROOT)), "key_sha256": sha256(kp), "git_commit": git_commit(),
+           "before_fix": {k: old.get(k) for k in ("distance", "z", "collision_share", "true_key_line_recovery",
+                                                   "n_glyphs", "key_bits", "tokens")}, **sc}
+    wjson(fp, rec)
+    print(name, "dist", round(sc["distance"], 2), "before", round(old["distance"], 2), "coll",
+          rec["collision_share"], "rec", round(rec["true_key_line_recovery"], 4), "decodable", rec["decodable"])
+
+
 # ---- nulls ----------------------------------------------------------------------------------------------
 
 def stage_nulls():
@@ -224,12 +280,17 @@ def stage_manifest():
                                   "target": "experiments/W2-a/fit_fingerprint.json", "components": list(COMPONENTS),
                                   "inventory": prep["inventory"],
                                   "plaintext": {l: prep[l] for l in LANGS}, "sets": recs})
-    rows = ["| set | family | tokens | key bits | distance (RMS z) | worst three components (z) |",
-            "|---|---|---|---|---|---|"]
+    rows = ["| set | family | tokens | key bits | distance (RMS z) | before fix | collision share | true-key line "
+            "recovery | worst three components (z) |", "|---|---|---|---|---|---|---|---|---|"]
     for r in recs:
         worst = sorted(r["z"].items(), key=lambda kv: -abs(kv[1]))[:3]
         kb = "-" if r.get("key_bits") is None else f"{r['key_bits']:.0f}"
-        rows.append(f"| {r['name']} | {r['family']} | {r['tokens']} | {kb} | {r['distance']:.2f} | "
+        bf = r.get("before_fix") or {}
+        bfd = "-" if bf.get("distance") is None else f"{bf['distance']:.2f}"
+        cs = r.get("collision_share")
+        tr = r.get("true_key_line_recovery")
+        extra = ("-" if cs is None else f"{cs:.3f}") + " | " + ("-" if tr is None else f"{tr:.3f}")
+        rows.append(f"| {r['name']} | {r['family']} | {r['tokens']} | {kb} | {r['distance']:.2f} | {bfd} | {extra} | "
                     + ", ".join(f"{k} {v:+.1f}" for k, v in worst) + " |")
     (EXP / "summary.md").write_text("# W2-h2 matched plants and nulls\n\n" + "\n".join(rows) + "\n",
                                     encoding="utf-8", newline="")
@@ -245,6 +306,8 @@ if __name__ == "__main__":
             stage_search(a[1], a[2], int(a[3]) if len(a) > 3 else 200, float(a[4]) if len(a) > 4 else 240.0)
         elif a[0] == "final":
             stage_final(a[1], a[2], int(a[3]) if len(a) > 3 else 3)
+        elif a[0] == "refix":
+            stage_refix(a[1], a[2])
         elif a[0] == "nulls":
             stage_nulls()
         elif a[0] == "manifest":

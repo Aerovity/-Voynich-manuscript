@@ -111,3 +111,15 @@ def test_markov_model_only_observed_bigrams():
     for _ in range(200):
         g = N.sample_markov_token(model, rng)
         assert all((a, b) in seen for a, b in zip(g, g[1:]))
+
+
+def test_collision_free_inventory_roundtrips():
+    inv = "o y a d C e l k r t q S E N s i p I m K T f P g n F x".split()
+    assert P.reparse_failures(inv, 2)  # the full inventory does collide (e+e, i+n)
+    cf, dropped = P.collision_free_inventory(inv)
+    assert set(dropped) == {"e", "i"}
+    assert P.reparse_failures(cf, 3) == []
+    rng = np.random.default_rng(408)
+    for _ in range(500):  # longer random strings too
+        tok = "".join(cf[int(x)] for x in rng.integers(len(cf), size=int(rng.integers(1, 12))))
+        assert P.eva_to_cipher_token(P.cipher_token_to_eva(tok)) == tok

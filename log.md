@@ -284,3 +284,7 @@ Next: A3-prep (scheme options line_edges and rare-unit pooling, vowel-less dense
 
 **2026-12-02 03:33Z · DISPATCH · A3-prep grid inputs (cryptanalyst, opus, medium)** Agent a23e8ee2105665d73 -> src/voynich/units/scheme.py (two additions: nulls=line_edges, min_count pooling), tests/test_units_scheme.py, experiments/A3/{make_inputs.py, cells.py, cells.json, models.json, inputs_index.json, sanity.json}, data/processed/{a3_inputs, lm_dense, nulls}. Prereg prereg/A3.yaml at 05aef27. No grid run, no Modal, fit pages only.
 Running now: A2-null (afcf24ba9314da90e), W2-h2 collision fix (a4b193f0091f2bb07), W2-h3 Naibbe plants (a1e1dec445a56f1d6), A3-prep (a23e8ee2105665d73), PI background build of dense models.
+
+**2026-12-02 03:33Z · RETURN · W2-h2 follow-up: plants are collision-free** Agent a4b193f0091f2bb07 (resumed, 3 more tool calls). Bare e and i dropped from the plant inventory (25 glyphs); all pairs and triples checked by brute force; same draws and parameters, no new search. collision_share 0 and true-key line recovery 1.000 for all eight plants. Distances slightly worse (verbose_it 9.67 from 8.66; numeral_la 31.03 from 26.46), nulls unchanged. Caveat: nomenclator keys use code_marking=none (not strictly decodable in general; no collision in these texts). 10 tests pass.
+
+**2026-12-02 03:33Z · VERIFY · W2-h2 follow-up accepted** PI checks: uv run pytest -q tests/test_harness_plants.py -> 10 passed; manifest.json read: collision_share 0 and recovery 1.0 on every plant.

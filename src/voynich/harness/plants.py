@@ -259,3 +259,32 @@ def collision_share(cipher: Sequence[Sequence[str]], eva: Sequence[Sequence[str]
 
 
 __all__ += ["collision_share", "CipherError"]
+
+
+def reparse_failures(glyphs: Sequence[str], order: int = 3) -> list[tuple[str, ...]]:
+    """All glyph tuples of length 2..order whose joined EVA string re-parses to a different composite sequence."""
+    import itertools
+
+    bad = []
+    for n in range(2, order + 1):
+        for tup in itertools.product(glyphs, repeat=n):
+            if to_glyphs("".join(COMPOSITE_TO_EVA.get(g, g) for g in tup), "composite") != list(tup):
+                bad.append(tup)
+    return bad
+
+
+def collision_free_inventory(glyphs: Sequence[str]) -> tuple[list[str], list[str]]:
+    """Drop glyphs (greedily, the one in most failing pairs/triples first) until every pair and triple of the
+    remaining inventory survives the EVA -> composite re-parse. Returns (kept in input order, dropped)."""
+    keep, dropped = list(glyphs), []
+    while True:
+        bad = reparse_failures(keep, 3)
+        if not bad:
+            return keep, dropped
+        c = Counter(g for tup in bad for g in tup)
+        worst = max(keep, key=lambda g: (c[g], -keep.index(g)))
+        keep.remove(worst)
+        dropped.append(worst)
+
+
+__all__ += ["reparse_failures", "collision_free_inventory"]

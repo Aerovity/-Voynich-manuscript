@@ -46,3 +46,7 @@ Seed 408 throughout (per-draw RNGs: `default_rng([408, group_idx, lang_idx, draw
 - Not done: no draw-level CI; search does not see hapax/types_10k+ (should search at full size or add a
   hapax-at-8k proxy); EVA collisions not suppressed (fix: forbid e->e/E and i->n/I emissions, or a collision-free
   inventory). Search budgets: 91-300 draws per family x language, ~270 s each, local, 1 core each. Modal $0.
+- Follow-up (collision fix): plants.collision_free_inventory drops e, i (brute-force pairs+triples clean).
+  `build.py refix <g> <lang>` re-draws the same params (asserted identical), key from same seed over the 25-glyph
+  inventory (n_glyphs clamped), full-size encode, shuffles=50. Old final records kept as before_fix_<g>_<lang>.json.
+  All eight: collision_share 0, true-key line recovery 1.0. Test added (10 tests pass).

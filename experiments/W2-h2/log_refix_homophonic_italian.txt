@@ -1,0 +1,1 @@
+plant_homophonic_italian dist 18.08 before 17.7 coll 0.0 rec 1.0 decodable True

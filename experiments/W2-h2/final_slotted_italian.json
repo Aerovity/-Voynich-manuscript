@@ -5,6 +5,11 @@
  "language": "italian",
  "draw": 162,
  "n_glyphs": 25,
+ "inventory": "collision_free",
+ "inventory_dropped": [
+  "e",
+  "i"
+ ],
  "params": {
   "radices": [
    16,
@@ -59,120 +64,41 @@
  "fit_tokens": 19432,
  "plain_words": 12456,
  "ratio": 1.56,
- "collision_share": 0.003036385157737636,
- "true_key_line_recovery": 0.9793553060485332,
+ "collision_share": 0.0,
+ "true_key_line_recovery": 1.0,
+ "decodable": true,
+ "lossy": false,
  "pages_path": "data\\processed\\plants\\plant_slotted_italian.pages.json",
- "pages_sha256": "44225651e8de15fc7f9e98e83e1ee647ac18afe641e4206c3e74444601b064f8",
+ "pages_sha256": "5b29d3fdafe787dbda450e8d178e6397897ea7918475bbca31ff25facaecbb4a",
  "key_path": "data\\processed\\plants\\plant_slotted_italian.key.json",
- "key_sha256": "eb9fa5992526f23444b652d79ca6c01cbd7ad83fa6e3da4151a140d8efee4a1a",
- "rerank": [
-  {
-   "draw": 162,
-   "distance_full_s10": 22.34468152132023
+ "key_sha256": "ab12003e8a04757db5172d73252042b295ab902d808089b6190456ba7b51eafa",
+ "git_commit": "05aef2771fa3128e53ef5d58095394e38b84024f",
+ "before_fix": {
+  "distance": 22.362824116612074,
+  "z": {
+   "h1": -6.285675226333661,
+   "h2": 1.1395434959690987,
+   "len_mean": 23.083955433617586,
+   "len_sd": -13.414934092990363,
+   "types_5k": -6.290377161918876,
+   "types_10k": -12.537900626421038,
+   "types_15k": -22.23007487178691,
+   "hapax_15k": -47.98202753149303,
+   "order_share": 39.5722957656668,
+   "edge_coupling": -9.179219011877054,
+   "repeat3": 10.19674231979517
   },
-  {
-   "draw": 3,
-   "distance_full_s10": 26.1023747126093
-  },
-  {
-   "draw": 73,
-   "distance_full_s10": 27.462393237021846
-  },
-  {
-   "draw": 186,
-   "distance_full_s10": 28.222432547944784
-  },
-  {
-   "draw": 111,
-   "distance_full_s10": 28.511685778703868
-  },
-  {
-   "draw": 60,
-   "distance_full_s10": 29.677325130176275
-  },
-  {
-   "draw": 173,
-   "distance_full_s10": 33.01199196007708
-  },
-  {
-   "draw": 10,
-   "distance_full_s10": 46.87351785492881
-  },
-  {
-   "draw": 65,
-   "distance_full_s10": 47.010197322050985
-  },
-  {
-   "draw": 183,
-   "distance_full_s10": 47.466573367647534
-  },
-  {
-   "draw": 58,
-   "distance_full_s10": 47.85184785818785
-  },
-  {
-   "draw": 222,
-   "distance_full_s10": 47.92769809911421
-  },
-  {
-   "draw": 115,
-   "distance_full_s10": 48.255999927153034
-  },
-  {
-   "draw": 211,
-   "distance_full_s10": 48.39018087748471
-  },
-  {
-   "draw": 47,
-   "distance_full_s10": 48.47383198322224
-  },
-  {
-   "draw": 195,
-   "distance_full_s10": 48.51837383383935
-  },
-  {
-   "draw": 37,
-   "distance_full_s10": 48.5280264932841
-  },
-  {
-   "draw": 187,
-   "distance_full_s10": 48.70702452376283
-  },
-  {
-   "draw": 4,
-   "distance_full_s10": 48.902696824316784
-  },
-  {
-   "draw": 149,
-   "distance_full_s10": 49.161727277065324
-  },
-  {
-   "draw": 66,
-   "distance_full_s10": 49.27487474887817
-  },
-  {
-   "draw": 128,
-   "distance_full_s10": 49.42058974408241
-  },
-  {
-   "draw": 170,
-   "distance_full_s10": 49.603588894049636
-  },
-  {
-   "draw": 18,
-   "distance_full_s10": 49.91016419086953
-  },
-  {
-   "draw": 68,
-   "distance_full_s10": 50.01920491216492
-  }
- ],
- "git_commit": "8be7c3caf82a8fcee187eef5737c68acbc9c5913",
+  "collision_share": 0.003036385157737636,
+  "true_key_line_recovery": 0.9793553060485332,
+  "n_glyphs": 25,
+  "key_bits": 56206.49086346724,
+  "tokens": 19431
+ },
  "fingerprint": {
-  "h1": 3.9203128985923446,
-  "h2": 2.8303856206492815,
-  "len_mean": 5.338685605475786,
-  "len_sd": 1.088775006079118,
+  "h1": 3.9205175859386387,
+  "h2": 2.8267828310178986,
+  "len_mean": 5.339920745200968,
+  "len_sd": 1.0887209644229894,
   "types_5k": 918.0,
   "types_10k": 1393.0,
   "types_15k": 1730.0,
@@ -181,13 +107,13 @@
   "edge_coupling": 0.04086991975142954,
   "repeat3": 0.03623076527198806
  },
- "distance": 22.362824116612074,
+ "distance": 22.364328313433965,
  "max_abs_z": 47.98202753149303,
  "z": {
-  "h1": -6.285675226333661,
-  "h2": 1.1395434959690987,
-  "len_mean": 23.083955433617586,
-  "len_sd": -13.414934092990363,
+  "h1": -6.270469085667735,
+  "h2": 1.0736549106525088,
+  "len_mean": 23.106280286791257,
+  "len_sd": -13.416634613171084,
   "types_5k": -6.290377161918876,
   "types_10k": -12.537900626421038,
   "types_15k": -22.23007487178691,

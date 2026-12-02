@@ -1,0 +1,1 @@
+plant_slotted_italian dist 22.36 before 22.36 coll 0.0 rec 1.0 decodable True

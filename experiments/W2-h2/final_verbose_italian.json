@@ -4,7 +4,12 @@
  "family": "verbose",
  "language": "italian",
  "draw": 126,
- "n_glyphs": 27,
+ "n_glyphs": 25,
+ "inventory": "collision_free",
+ "inventory_dropped": [
+  "e",
+  "i"
+ ],
  "params": {
   "n_tables": 4,
   "code_len_probs": {
@@ -21,7 +26,7 @@
    "3": 0.2335
   }
  },
- "key_bits": 1208.0361504586551,
+ "key_bits": 1184.4975122322417,
  "seed": [
   408,
   1,
@@ -32,81 +37,62 @@
  "fit_tokens": 19432,
  "plain_words": 6279,
  "ratio": 3.095,
- "collision_share": 0.00086819686363883,
- "true_key_line_recovery": 0.9942049981890619,
+ "collision_share": 0.0,
+ "true_key_line_recovery": 1.0,
+ "decodable": true,
+ "lossy": false,
  "pages_path": "data\\processed\\plants\\plant_verbose_italian.pages.json",
- "pages_sha256": "9c71d93dc63b19ddae6d3cd16f47954820d8bf36da95eb0dc338844a6707a367",
+ "pages_sha256": "3f44793f8aa9740b66bca01fea67cb2e9cfc5857d974d19d0a8d74aeacdb1f04",
  "key_path": "data\\processed\\plants\\plant_verbose_italian.key.json",
- "key_sha256": "78c9c9804bf3c5e03680420a4271e31d8482b62a25416ac5ddcece67cf2abd84",
- "rerank": [
-  {
-   "draw": 126,
-   "distance_full_s10": 8.656687805422228
+ "key_sha256": "e8cad9ec67be80daf5b0d477f15d4ab325fc05b42cc2e24ddcaf1129feb75014",
+ "git_commit": "13510e02bd51a63e1f5d78d18e103a543ed45d5f",
+ "before_fix": {
+  "distance": 8.6553408962009,
+  "z": {
+   "h1": -19.98240259310799,
+   "h2": 0.6392788108426922,
+   "len_mean": 1.4601163081203525,
+   "len_sd": 13.040489715601957,
+   "types_5k": 3.758968491466407,
+   "types_10k": 4.685030654242483,
+   "types_15k": 6.826012065585758,
+   "hapax_15k": -8.13631139508363,
+   "order_share": 0.5436421795276092,
+   "edge_coupling": -7.3841682749181485,
+   "repeat3": -6.962609838051876
   },
-  {
-   "draw": 154,
-   "distance_full_s10": 10.628198830161482
-  },
-  {
-   "draw": 78,
-   "distance_full_s10": 12.74902377235106
-  },
-  {
-   "draw": 3,
-   "distance_full_s10": 13.47142923839059
-  },
-  {
-   "draw": 99,
-   "distance_full_s10": 16.762304890955168
-  },
-  {
-   "draw": 108,
-   "distance_full_s10": 19.279140682083128
-  },
-  {
-   "draw": 11,
-   "distance_full_s10": 22.78496225362618
-  },
-  {
-   "draw": 141,
-   "distance_full_s10": 23.026821676220322
-  },
-  {
-   "draw": 112,
-   "distance_full_s10": 23.11243017146615
-  },
-  {
-   "draw": 102,
-   "distance_full_s10": 25.076850524203508
-  }
- ],
- "git_commit": "8be7c3caf82a8fcee187eef5737c68acbc9c5913",
+  "collision_share": 0.00086819686363883,
+  "true_key_line_recovery": 0.9942049981890619,
+  "n_glyphs": 27,
+  "key_bits": 1208.0361504586551,
+  "tokens": 18429
+ },
  "fingerprint": {
-  "h1": 3.7359435152482487,
-  "h2": 2.80303113410415,
-  "len_mean": 4.142330023332791,
-  "len_sd": 1.929514758777678,
-  "types_5k": 2367.0,
-  "types_10k": 3845.0,
-  "types_15k": 5080.0,
-  "hapax_15k": 0.6763779527559055,
-  "order_share": 0.007161953528191622,
-  "edge_coupling": 0.06817619201108245,
+  "h1": 3.6764709465998435,
+  "h2": 2.8152171150030534,
+  "len_mean": 4.14298117098052,
+  "len_sd": 1.92955098363627,
+  "types_5k": 2369.0,
+  "types_10k": 3848.0,
+  "types_15k": 5085.0,
+  "hapax_15k": 0.6766961651917404,
+  "order_share": 0.007294288308372381,
+  "edge_coupling": 0.06108594853205258,
   "repeat3": 0.002713115198871344
  },
- "distance": 8.6553408962009,
- "max_abs_z": 19.98240259310799,
+ "distance": 9.665031268234506,
+ "max_abs_z": 24.400595808294348,
  "z": {
-  "h1": -19.98240259310799,
-  "h2": 0.6392788108426922,
-  "len_mean": 1.4601163081203525,
-  "len_sd": 13.040489715601957,
-  "types_5k": 3.758968491466407,
-  "types_10k": 4.685030654242483,
-  "types_15k": 6.826012065585758,
-  "hapax_15k": -8.13631139508363,
-  "order_share": 0.5436421795276092,
-  "edge_coupling": -7.3841682749181485,
+  "h1": -24.400595808294348,
+  "h2": 0.8621386290040883,
+  "len_mean": 1.471885645089733,
+  "len_sd": 13.041629597454081,
+  "types_5k": 3.7728392239072424,
+  "types_10k": 4.7061027561356275,
+  "types_15k": 6.869379359522135,
+  "hapax_15k": -8.070662956319302,
+  "order_share": 0.5898611411582932,
+  "edge_coupling": -7.850264366732786,
   "repeat3": -6.962609838051876
  },
  "n": 11
